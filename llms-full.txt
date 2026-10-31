@@ -19,11 +19,11 @@ IngrediLens is an iPhone and iPad app that reads the ingredient list on food and
 - Account: None. There is no sign-up
 - Privacy: Filters, scan history and diary stay on the device. No ads, no tracking. The only optional online request is a barcode lookup
 - Ingredient database: More than 24,000 entries, built into the app and usable offline
-- Developer: Enescan İşler, independent developer
+- Developer: Independent developer
 - First release: 12 October 2026
 - Current version: 1.4 (28 October 2026)
 - Download: https://apps.apple.com/app/id6806595642
-- Contact: enescanisler@icloud.com
+- Contact: https://www.instagram.com/ingredilensapp/
 
 ## Who it is for
 
@@ -89,7 +89,7 @@ The ingredient database ships inside the app and is updated with App Store relea
 
 ## Author
 
-IngrediLens is designed and built by Enescan İşler, an independent app developer. He also writes the food allergy and label guides on this site, which cite official sources such as EU regulations, the FDA and national food agencies. He is not a doctor; the app and the guides are general information, not medical advice.
+IngrediLens is designed and built by an independent app developer, who also writes the food allergy and label guides on this site, citing official sources such as EU regulations, the FDA and national food agencies. The developer is not a doctor; the app and the guides are general information, not medical advice.
 
 ## FAQ
 
@@ -130,7 +130,12 @@ A: No. IngrediLens is available for iPhone and iPad with iOS or iPadOS 17 or lat
 - [How to choose an allergen scanner app, a checklist](https://ingredilensapp.com/guides/en/allergen-scanner-app-checklist/): Allergen scanner apps either look up a barcode in a database or read the ingredient list printed on the pack. Check which allergens and countries an app covers, how it shows “may contain” warnings, whether it tells you when it is unsure, which label languages it reads and what it does with your data. Test it on products you know before relying on it, and keep reading the label.
 - [How to keep a food reaction diary to find triggers](https://ingredilensapp.com/guides/en/food-reaction-diary/): A reaction diary records what you ate or used, when symptoms started, what they were and how bad they were, plus foods you tolerated. It helps your doctor or allergist choose the right tests. Do not cut out many foods on your own or rely on unvalidated home allergy tests, and use your adrenaline auto-injector and call emergency services for signs of anaphylaxis.
 - [Allergy and ingredient scanner apps compared](https://ingredilensapp.com/guides/en/allergy-scanner-apps-compared/): Scanner apps fall into four groups: barcode scorers (such as Yuka), diet and allergy filters (such as Fig), cosmetic ingredient apps (such as INCI Beauty and Think Dirty) and label readers (such as IngrediLens). Each answers a different question, and none replaces reading the label. For allergies, choose an app that checks your own allergens, shows "may contain" separately and says when it is unsure.
+- [Can natural flavors contain allergens?](https://ingredilensapp.com/guides/en/can-natural-flavors-contain-allergens/): They can. In the US, the nine major allergens must be declared even inside flavorings, and the EU has a similar rule for its 14 allergens. Allergens outside those lists may not be named, so a word like "natural flavor" can hide them. If you react to something less common, ask the manufacturer what the flavoring contains.
+- [Does maltodextrin contain gluten?](https://ingredilensapp.com/guides/en/does-maltodextrin-contain-gluten/): Maltodextrin is a processed starch, often made from corn, rice or potato, but it can also be made from wheat. Wheat-based maltodextrin is highly processed, and the EU exempts it from allergen labelling, so an EU label may not name wheat. People with coeliac disease can check for a gluten-free claim or ask the manufacturer or their dietitian.
 - [IngrediLens: questions and answers](https://ingredilensapp.com/guides/en/ingredilens-faq/): IngrediLens reads food and cosmetic ingredient lists with the iPhone camera, a photo, typed text or a barcode, and highlights the allergens you choose plus "may contain" statements. It works in six languages, needs no account and keeps your data on the device. The free tier has 2 filters; Premium is monthly (3-day trial) or yearly (7-day trial), with prices that vary by country.
+- [Is coconut a tree nut on food labels?](https://ingredilensapp.com/guides/en/is-coconut-a-tree-nut/): Since January 2025, the US FDA no longer lists coconut as a tree nut that must be declared as a major allergen. Coconut still has to appear by name in the ingredient list, and the change does not mean it cannot cause an allergic reaction. Older packs may still say "Contains: tree nuts (coconut)". Ask your allergist whether you need to avoid it.
+- [Does soy lecithin count as a soy allergen?](https://ingredilensapp.com/guides/en/is-soy-lecithin-an-allergen/): Soy lecithin is made from soybeans, so labels in the US and EU declare it as soy. It contains very little protein, and some people with a soy allergy are told they can tolerate it, but that is a decision to make with your allergist. Lecithin or E322 without a source can also come from sunflower or egg, so read the whole label.
+- [Is whey dairy? Whey and casein on labels](https://ingredilensapp.com/guides/en/is-whey-dairy/): Yes. Whey and casein are the main proteins in milk, so both are dairy. They are the proteins that people with a milk allergy react to. Lactose-free products and many whey isolates can still contain milk protein, so they are not suitable for a milk allergy. In the US and EU, milk has to be declared on the label.
 - [Yuka alternative for food allergies: what to use](https://ingredilensapp.com/guides/en/yuka-alternative-food-allergies/): Yuka rates the overall health impact of food and cosmetics, which is useful for healthier shopping. People with food allergies or coeliac disease also need a check of their own allergens, "may contain" statements and products missing from databases, which is what a label-reading allergen app like IngrediLens is for. Many people use both, and still read the pack.
 
 ### Español (es) — https://ingredilensapp.com/guides/es/

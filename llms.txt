@@ -2,7 +2,7 @@
 
 > IngrediLens is an iPhone and iPad app that reads the ingredient list on food and cosmetic labels and highlights the allergens and ingredients you chose to avoid, including “may contain” warnings. It reads labels in English, Spanish, Portuguese, German, French and Italian, works without an account, and keeps your data on your device. It is free to download, with an optional Premium subscription.
 
-Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; optional Premium subscription (monthly with 3-day free trial, yearly with 7-day free trial). No account; data stays on the device; no ads or tracking. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Built-in database of more than 24,000 ingredients with cited sources (EU Regulations 1169/2011, 1223/2009, 1333/2008, CosIng, US FDA FALCPA/FASTER Act). Not a medical device: it never says a product is safe, cannot detect cross-contact, and users must always read the pack. Developer: Enescan İşler (independent). Current version 1.4 (28 October 2026). Contact: enescanisler@icloud.com
+Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; optional Premium subscription (monthly with 3-day free trial, yearly with 7-day free trial). No account; data stays on the device; no ads or tracking. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Built-in database of more than 24,000 ingredients with cited sources (EU Regulations 1169/2011, 1223/2009, 1333/2008, CosIng, US FDA FALCPA/FASTER Act). Not a medical device: it never says a product is safe, cannot detect cross-contact, and users must always read the pack. Developer: independent developer. Current version 1.4 (28 October 2026). Contact: https://www.instagram.com/ingredilensapp/
 
 - About / fact page (canonical facts, method, sources): https://ingredilensapp.com/about/
 - App Store: https://apps.apple.com/app/id6806595642
@@ -31,7 +31,12 @@ Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; opt
 - [How to choose an allergen scanner app, a checklist](https://ingredilensapp.com/guides/en/allergen-scanner-app-checklist/): Allergen scanner apps either look up a barcode in a database or read the ingredient list printed on the pack.
 - [How to keep a food reaction diary to find triggers](https://ingredilensapp.com/guides/en/food-reaction-diary/): A reaction diary records what you ate or used, when symptoms started, what they were and how bad they were, plus foods you tolerated.
 - [Allergy and ingredient scanner apps compared](https://ingredilensapp.com/guides/en/allergy-scanner-apps-compared/): Scanner apps fall into four groups: barcode scorers (such as Yuka), diet and allergy filters (such as Fig), cosmetic ingredient apps (such as INCI Beauty and Think Dirty) and label readers (such as IngrediLens).
+- [Can natural flavors contain allergens?](https://ingredilensapp.com/guides/en/can-natural-flavors-contain-allergens/): They can.
+- [Does maltodextrin contain gluten?](https://ingredilensapp.com/guides/en/does-maltodextrin-contain-gluten/): Maltodextrin is a processed starch, often made from corn, rice or potato, but it can also be made from wheat.
 - [IngrediLens: questions and answers](https://ingredilensapp.com/guides/en/ingredilens-faq/): IngrediLens reads food and cosmetic ingredient lists with the iPhone camera, a photo, typed text or a barcode, and highlights the allergens you choose plus "may contain" statements.
+- [Is coconut a tree nut on food labels?](https://ingredilensapp.com/guides/en/is-coconut-a-tree-nut/): Since January 2025, the US FDA no longer lists coconut as a tree nut that must be declared as a major allergen.
+- [Does soy lecithin count as a soy allergen?](https://ingredilensapp.com/guides/en/is-soy-lecithin-an-allergen/): Soy lecithin is made from soybeans, so labels in the US and EU declare it as soy.
+- [Is whey dairy? Whey and casein on labels](https://ingredilensapp.com/guides/en/is-whey-dairy/): Yes.
 - [Yuka alternative for food allergies: what to use](https://ingredilensapp.com/guides/en/yuka-alternative-food-allergies/): Yuka rates the overall health impact of food and cosmetics, which is useful for healthier shopping.
 
 ## Other languages
