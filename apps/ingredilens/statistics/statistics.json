@@ -1,0 +1,690 @@
+{
+ "title": "Food allergy, intolerance and diet statistics",
+ "publisher": "IngrediLens",
+ "url": "https://ingredilensapp.com/statistics/",
+ "updated": "2026-12-02",
+ "license": "https://creativecommons.org/licenses/by/4.0/",
+ "count": 52,
+ "statistics": [
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "6.7%",
+   "statistic": "of US adults had a diagnosed food allergy in 2024",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS Data Brief No. 545: Diagnosed Allergic Conditions in Adults, United States, 2024 (Jan 2026)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db545.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "5.3%",
+   "statistic": "of US children (0–17) had a diagnosed food allergy in 2024",
+   "note": "About 1 in 20.",
+   "sources": [
+    {
+     "name": "CDC/NCHS Data Brief No. 546: Diagnosed Allergic Conditions in Children Ages 0–17, United States, 2024 (Jan 2026)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db546.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "8.3% vs 5.1%",
+   "statistic": "women vs men with a diagnosed food allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS Data Brief No. 545: Diagnosed Allergic Conditions in Adults, United States, 2024 (Jan 2026)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db545.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "31.7%",
+   "statistic": "of adults had a diagnosed seasonal allergy, eczema or food allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS Data Brief No. 545: Diagnosed Allergic Conditions in Adults, United States, 2024 (Jan 2026)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db545.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "10.8%",
+   "statistic": "of US adults have a convincing food allergy",
+   "note": "Over 26 million adults; survey of 40,443 adults, 2015–2016.",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "19%",
+   "statistic": "of US adults believe they have a food allergy",
+   "note": "Many have an intolerance or another reaction instead.",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "7.6%",
+   "statistic": "of US children have a current food allergy",
+   "note": "Parent-reported, 38,408 children.",
+   "sources": [
+    {
+     "name": "Gupta RS et al. The Public Health Impact of Parent-Reported Childhood Food Allergies in the United States. Pediatrics. 2018;142(6):e20181235",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317772/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in the United States: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-united-states/",
+   "value": "48%",
+   "statistic": "of food-allergic adults developed at least one allergy as adults",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "The most common food allergens, by the numbers",
+   "page": "https://ingredilensapp.com/statistics/most-common-food-allergens/",
+   "value": "0.49%",
+   "statistic": "of the US population report a current sesame allergy",
+   "note": "Self-reported; 0.23% met criteria for a convincing allergy.",
+   "sources": [
+    {
+     "name": "Warren CM et al. Prevalence and Severity of Sesame Allergy in the United States. JAMA Netw Open. 2019;2(8):e199144",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6681546/"
+    }
+   ]
+  },
+  {
+   "topic": "The most common food allergens, by the numbers",
+   "page": "https://ingredilensapp.com/statistics/most-common-food-allergens/",
+   "value": "9",
+   "statistic": "major food allergens in the US since 1 January 2023",
+   "note": "Sesame was added by the FASTER Act.",
+   "sources": [
+    {
+     "name": "U.S. FDA: FASTER Act — Sesame Is the Ninth Major Food Allergen",
+     "url": "https://www.fda.gov/food/food-allergies/faster-act-sesame-ninth-major-food-allergen"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "19.9%",
+   "statistic": "lifetime self-reported food allergy in Europe",
+   "note": "Pooled from 110 studies.",
+   "sources": [
+    {
+     "name": "Spolidoro GCI et al. Frequency of food allergy in Europe: An updated systematic review and meta-analysis. Allergy. 2023;78:351–368",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099188/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "13.1%",
+   "statistic": "self-reported food allergy at the time of the study",
+   "note": "",
+   "sources": [
+    {
+     "name": "Spolidoro GCI et al. Frequency of food allergy in Europe: An updated systematic review and meta-analysis. Allergy. 2023;78:351–368",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099188/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "0.8%",
+   "statistic": "food allergy confirmed by a positive food challenge",
+   "note": "",
+   "sources": [
+    {
+     "name": "Spolidoro GCI et al. Frequency of food allergy in Europe: An updated systematic review and meta-analysis. Allergy. 2023;78:351–368",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10099188/"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "17 million+",
+   "statistic": "Europeans live with food allergy, 3.5 million of them under 25",
+   "note": "EAACI/EFA campaign figure, about 2012–2015.",
+   "sources": [
+    {
+     "name": "European Federation of Allergy and Airways Diseases Patients' Associations (EFA) / EAACI: Food allergy, a burden carried by more than 17 million Europeans",
+     "url": "https://efanet.org/news/2639-press-release-beware-of-allergy-campaign"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "~6%",
+   "statistic": "of UK adults have a clinically confirmed food allergy",
+   "note": "About 2.4 million adults.",
+   "sources": [
+    {
+     "name": "UK Food Standards Agency et al. Patterns and Prevalence of Adult Food Allergy (PAFA). FSA Research and Evidence, May 2024",
+     "url": "https://doi.org/10.46756/sci.fsa.ehu454"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "~30%",
+   "statistic": "of UK adults report adverse reactions to food",
+   "note": "Allergy, intolerance or coeliac disease, self-reported.",
+   "sources": [
+    {
+     "name": "UK Food Standards Agency et al. Patterns and Prevalence of Adult Food Allergy (PAFA). FSA Research and Evidence, May 2024",
+     "url": "https://doi.org/10.46756/sci.fsa.ehu454"
+    }
+   ]
+  },
+  {
+   "topic": "Food allergy in Europe and the UK: the numbers",
+   "page": "https://ingredilensapp.com/statistics/food-allergy-europe-uk/",
+   "value": "3×",
+   "statistic": "rise in UK hospital admissions for food anaphylaxis, 1998–2018",
+   "note": "1.23 to 4.04 per 100,000 people per year.",
+   "sources": [
+    {
+     "name": "Baseggio Conrado A et al. Food anaphylaxis in the United Kingdom: analysis of national data, 1998–2018. BMJ. 2021;372:n251",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7885259/"
+    }
+   ]
+  },
+  {
+   "topic": "Severe reactions, anaphylaxis and emergency visits",
+   "page": "https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/",
+   "value": "51.1%",
+   "statistic": "of US adults with a food allergy have had a severe reaction",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "Severe reactions, anaphylaxis and emergency visits",
+   "page": "https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/",
+   "value": "38.3%",
+   "statistic": "of US adults with a food allergy have been to the emergency department for it at least once",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "Severe reactions, anaphylaxis and emergency visits",
+   "page": "https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/",
+   "value": "~203,000",
+   "statistic": "US emergency department visits a year for food allergic reactions",
+   "note": "About 90,000 of them probable anaphylaxis; data 2001–2005.",
+   "sources": [
+    {
+     "name": "Clark S et al. Frequency of US emergency department visits for food-related acute allergic reactions. J Allergy Clin Immunol. 2011;127(3):682–683",
+     "url": "https://doi.org/10.1016/j.jaci.2010.10.040"
+    }
+   ]
+  },
+  {
+   "topic": "Severe reactions, anaphylaxis and emergency visits",
+   "page": "https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/",
+   "value": "3×",
+   "statistic": "rise in UK food anaphylaxis hospital admissions, 1998–2018",
+   "note": "While the death rate per admission fell.",
+   "sources": [
+    {
+     "name": "Baseggio Conrado A et al. Food anaphylaxis in the United Kingdom: analysis of national data, 1998–2018. BMJ. 2021;372:n251",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7885259/"
+    }
+   ]
+  },
+  {
+   "topic": "Celiac disease: how common is it?",
+   "page": "https://ingredilensapp.com/statistics/celiac-disease/",
+   "value": "1.4%",
+   "statistic": "of people worldwide test positive on celiac blood tests",
+   "note": "275,818 people pooled.",
+   "sources": [
+    {
+     "name": "Singh P et al. Global Prevalence of Celiac Disease: Systematic Review and Meta-analysis. Clin Gastroenterol Hepatol. 2018;16(6):823–836",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29551598/"
+    }
+   ]
+  },
+  {
+   "topic": "Celiac disease: how common is it?",
+   "page": "https://ingredilensapp.com/statistics/celiac-disease/",
+   "value": "0.7%",
+   "statistic": "have celiac disease confirmed by biopsy",
+   "note": "138,792 people pooled.",
+   "sources": [
+    {
+     "name": "Singh P et al. Global Prevalence of Celiac Disease: Systematic Review and Meta-analysis. Clin Gastroenterol Hepatol. 2018;16(6):823–836",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29551598/"
+    }
+   ]
+  },
+  {
+   "topic": "Celiac disease: how common is it?",
+   "page": "https://ingredilensapp.com/statistics/celiac-disease/",
+   "value": "96",
+   "statistic": "studies from around the world in the meta-analysis",
+   "note": "Published 1991–2016.",
+   "sources": [
+    {
+     "name": "Singh P et al. Global Prevalence of Celiac Disease: Systematic Review and Meta-analysis. Clin Gastroenterol Hepatol. 2018;16(6):823–836",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29551598/"
+    }
+   ]
+  },
+  {
+   "topic": "Lactose intolerance: how many people are affected?",
+   "page": "https://ingredilensapp.com/statistics/lactose-intolerance/",
+   "value": "~65%",
+   "statistic": "of people have a reduced ability to digest lactose after infancy",
+   "note": "",
+   "sources": [
+    {
+     "name": "MedlinePlus Genetics (U.S. National Library of Medicine): Lactose intolerance",
+     "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+    }
+   ]
+  },
+  {
+   "topic": "Lactose intolerance: how many people are affected?",
+   "page": "https://ingredilensapp.com/statistics/lactose-intolerance/",
+   "value": "~68%",
+   "statistic": "of the world's population has lactose malabsorption",
+   "note": "",
+   "sources": [
+    {
+     "name": "NIDDK (National Institutes of Health): Definition & Facts for Lactose Intolerance",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts"
+    }
+   ]
+  },
+  {
+   "topic": "Lactose intolerance: how many people are affected?",
+   "page": "https://ingredilensapp.com/statistics/lactose-intolerance/",
+   "value": "~36%",
+   "statistic": "of people in the United States have lactose malabsorption",
+   "note": "",
+   "sources": [
+    {
+     "name": "NIDDK (National Institutes of Health): Definition & Facts for Lactose Intolerance",
+     "url": "https://www.niddk.nih.gov/health-information/digestive-diseases/lactose-intolerance/definition-facts"
+    }
+   ]
+  },
+  {
+   "topic": "Lactose intolerance: how many people are affected?",
+   "page": "https://ingredilensapp.com/statistics/lactose-intolerance/",
+   "value": "70–100%",
+   "statistic": "of people of East Asian descent are affected",
+   "note": "",
+   "sources": [
+    {
+     "name": "MedlinePlus Genetics (U.S. National Library of Medicine): Lactose intolerance",
+     "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+    }
+   ]
+  },
+  {
+   "topic": "Undeclared allergens and food recalls",
+   "page": "https://ingredilensapp.com/statistics/allergen-food-recalls/",
+   "value": "27%",
+   "statistic": "of US food recall events in 2004–2013 were for undeclared allergens",
+   "note": "4,900 recalls; pathogens were 41%.",
+   "sources": [
+    {
+     "name": "USDA Economic Research Service: Chart of Note — Undeclared allergens among leading causes of food recalls (2004–2013)",
+     "url": "https://www.ers.usda.gov/data-products/charts-of-note/89526"
+    }
+   ]
+  },
+  {
+   "topic": "Undeclared allergens and food recalls",
+   "page": "https://ingredilensapp.com/statistics/allergen-food-recalls/",
+   "value": "~2×",
+   "statistic": "rise in undeclared allergen recalls over 2004–2013",
+   "note": "Pathogen recalls did not rise significantly.",
+   "sources": [
+    {
+     "name": "USDA Economic Research Service: Chart of Note — Undeclared allergens among leading causes of food recalls (2004–2013)",
+     "url": "https://www.ers.usda.gov/data-products/charts-of-note/89526"
+    }
+   ]
+  },
+  {
+   "topic": "Eating out with a food allergy: the numbers",
+   "page": "https://ingredilensapp.com/statistics/eating-out-restaurants/",
+   "value": "44.4%",
+   "statistic": "of restaurant managers had food allergy training",
+   "note": "277 managers.",
+   "sources": [
+    {
+     "name": "Radke TJ et al. Restaurant Food Allergy Practices — Six Selected Sites, United States, 2014. MMWR. 2017;66(15):404–407",
+     "url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6615a2.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Eating out with a food allergy: the numbers",
+   "page": "https://ingredilensapp.com/statistics/eating-out-restaurants/",
+   "value": "40.8%",
+   "statistic": "of food workers had food allergy training",
+   "note": "211 workers.",
+   "sources": [
+    {
+     "name": "Radke TJ et al. Restaurant Food Allergy Practices — Six Selected Sites, United States, 2014. MMWR. 2017;66(15):404–407",
+     "url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6615a2.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Eating out with a food allergy: the numbers",
+   "page": "https://ingredilensapp.com/statistics/eating-out-restaurants/",
+   "value": "33.3%",
+   "statistic": "of servers had food allergy training",
+   "note": "156 servers.",
+   "sources": [
+    {
+     "name": "Radke TJ et al. Restaurant Food Allergy Practices — Six Selected Sites, United States, 2014. MMWR. 2017;66(15):404–407",
+     "url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6615a2.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Eating out with a food allergy: the numbers",
+   "page": "https://ingredilensapp.com/statistics/eating-out-restaurants/",
+   "value": "10.3%",
+   "statistic": "of restaurants had a separate fryer for allergen-free food",
+   "note": "7.6% had a separate prep area.",
+   "sources": [
+    {
+     "name": "Radke TJ et al. Restaurant Food Allergy Practices — Six Selected Sites, United States, 2014. MMWR. 2017;66(15):404–407",
+     "url": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6615a2.htm"
+    }
+   ]
+  },
+  {
+   "topic": "How many people are vegetarian or vegan?",
+   "page": "https://ingredilensapp.com/statistics/vegetarian-vegan/",
+   "value": "4%",
+   "statistic": "of US adults identify as vegetarian",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gallup: Snapshot — Few Americans Vegetarian or Vegan (Consumption Habits poll, July 2023)",
+     "url": "https://news.gallup.com/poll/510038/identify-vegetarian-vegan.aspx"
+    }
+   ]
+  },
+  {
+   "topic": "How many people are vegetarian or vegan?",
+   "page": "https://ingredilensapp.com/statistics/vegetarian-vegan/",
+   "value": "1%",
+   "statistic": "of US adults identify as vegan",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gallup: Snapshot — Few Americans Vegetarian or Vegan (Consumption Habits poll, July 2023)",
+     "url": "https://news.gallup.com/poll/510038/identify-vegetarian-vegan.aspx"
+    }
+   ]
+  },
+  {
+   "topic": "How many people are vegetarian or vegan?",
+   "page": "https://ingredilensapp.com/statistics/vegetarian-vegan/",
+   "value": "6% vs 2%",
+   "statistic": "women vs men who are vegetarian",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gallup: Snapshot — Few Americans Vegetarian or Vegan (Consumption Habits poll, July 2023)",
+     "url": "https://news.gallup.com/poll/510038/identify-vegetarian-vegan.aspx"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "20.1%",
+   "statistic": "of the general population has a contact allergy",
+   "note": "28 studies, 20,107 people patch tested.",
+   "sources": [
+    {
+     "name": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019;80(2):77–85",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "27.9% vs 13.2%",
+   "statistic": "women vs men with a contact allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019;80(2):77–85",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "11.4%",
+   "statistic": "are allergic to nickel, the most common contact allergen",
+   "note": "",
+   "sources": [
+    {
+     "name": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019;80(2):77–85",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "3.5%",
+   "statistic": "are allergic to fragrance mix I, the second most common",
+   "note": "",
+   "sources": [
+    {
+     "name": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019;80(2):77–85",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "7.3%",
+   "statistic": "of US adults had eczema",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS: More Than a Quarter of U.S. Adults and Children Have at Least One Allergy (2021 NHIS data)",
+     "url": "https://www.cdc.gov/nchs/pressroom/releases/20230126.html"
+    }
+   ]
+  },
+  {
+   "topic": "Contact allergy and eczema: the numbers",
+   "page": "https://ingredilensapp.com/statistics/contact-allergy-cosmetics/",
+   "value": "10.8%",
+   "statistic": "of US children had eczema",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS: More Than a Quarter of U.S. Adults and Children Have at Least One Allergy (2021 NHIS data)",
+     "url": "https://www.cdc.gov/nchs/pressroom/releases/20230126.html"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "110,000+",
+   "statistic": "suspected US cases identified from 2010 to 2022",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC press release: Emerging Tick Bite-Associated Meat Allergy Potentially Affects Thousands (July 27, 2023)",
+     "url": "https://www.cdc.gov/media/releases/2023/p0727-emerging-tick-bites.html"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "up to 450,000",
+   "statistic": "people in the US may have been affected since 2010",
+   "note": "An estimate, because many people are never tested.",
+   "sources": [
+    {
+     "name": "CDC: About Alpha-gal Syndrome",
+     "url": "https://www.cdc.gov/alpha-gal-syndrome/about/index.html"
+    },
+    {
+     "name": "CDC press release: Emerging Tick Bite-Associated Meat Allergy Potentially Affects Thousands (July 27, 2023)",
+     "url": "https://www.cdc.gov/media/releases/2023/p0727-emerging-tick-bites.html"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "13,371 → 18,885",
+   "statistic": "positive alpha-gal tests per year, 2017 to 2021",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC press release: Emerging Tick Bite-Associated Meat Allergy Potentially Affects Thousands (July 27, 2023)",
+     "url": "https://www.cdc.gov/media/releases/2023/p0727-emerging-tick-bites.html"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "6.7%",
+   "statistic": "of US adults have a diagnosed food allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "CDC/NCHS Data Brief No. 545: Diagnosed Allergic Conditions in Adults, United States, 2024 (Jan 2026)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db545.htm"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "10.8%",
+   "statistic": "of US adults have a convincing food allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "Gupta RS et al. Prevalence and Severity of Food Allergies Among US Adults. JAMA Netw Open. 2019;2(1):e185630",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6324316/"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "~6%",
+   "statistic": "of UK adults have a clinically confirmed food allergy",
+   "note": "",
+   "sources": [
+    {
+     "name": "UK Food Standards Agency et al. Patterns and Prevalence of Adult Food Allergy (PAFA). FSA Research and Evidence, May 2024",
+     "url": "https://doi.org/10.46756/sci.fsa.ehu454"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "1.4%",
+   "statistic": "of people worldwide test positive for celiac disease",
+   "note": "",
+   "sources": [
+    {
+     "name": "Singh P et al. Global Prevalence of Celiac Disease: Systematic Review and Meta-analysis. Clin Gastroenterol Hepatol. 2018;16(6):823–836",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/29551598/"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "~65%",
+   "statistic": "of people digest lactose poorly after infancy",
+   "note": "",
+   "sources": [
+    {
+     "name": "MedlinePlus Genetics (U.S. National Library of Medicine): Lactose intolerance",
+     "url": "https://medlineplus.gov/genetics/condition/lactose-intolerance/"
+    }
+   ]
+  },
+  {
+   "topic": "Alpha-gal syndrome: the tick-related red meat allergy",
+   "page": "https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/",
+   "value": "20.1%",
+   "statistic": "of people have a contact allergy, most often to nickel",
+   "note": "",
+   "sources": [
+    {
+     "name": "Alinaghi F et al. Prevalence of contact allergy in the general population: A systematic review and meta-analysis. Contact Dermatitis. 2019;80(2):77–85",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/30370565/"
+    }
+   ]
+  }
+ ]
+}

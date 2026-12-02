@@ -2,12 +2,13 @@
 
 > IngrediLens is an iPhone and iPad app that reads the ingredient list on food and cosmetic labels and highlights the allergens and ingredients you chose to avoid, including “may contain” warnings. It reads labels in English, Spanish, Portuguese, German, French and Italian, works without an account, and keeps your data on your device. It is free to download, with an optional Premium subscription.
 
-Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; optional Premium subscription (monthly with 3-day free trial, yearly with 7-day free trial). No account; data stays on the device; no ads or tracking. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Built-in database of more than 24,000 ingredients with cited sources (EU Regulations 1169/2011, 1223/2009, 1333/2008, CosIng, US FDA FALCPA/FASTER Act). Not a medical device: it never says a product is safe, cannot detect cross-contact, and users must always read the pack. Developer: independent developer. Current version 1.4 (28 October 2026). Contact: https://www.instagram.com/ingredilensapp/
+Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters and 3 label checks a day; optional Premium subscription (monthly, or yearly with a 3-day free trial). No account; filters, scans and diary stay on the device; no ads or tracking. Subscription records (never health data) are kept with RevenueCat; barcode lookups are optional. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Built-in database of more than 24,000 ingredients with cited sources (EU Regulations 1169/2011, 1223/2009, 1333/2008, CosIng, US FDA FALCPA/FASTER Act). Not a medical device: it never says a product is safe, cannot detect cross-contact, and users must always read the pack. Developer: independent developer. Current version 1.5. Contact: https://www.instagram.com/ingredilensapp/
 
 - About / fact page (canonical facts, method, sources): https://ingredilensapp.com/about/
+- Home page: https://ingredilensapp.com/ (also in de: https://ingredilensapp.com/de/, es: https://ingredilensapp.com/es/, fr: https://ingredilensapp.com/fr/, it: https://ingredilensapp.com/it/, pt: https://ingredilensapp.com/pt/)
 - App Store: https://apps.apple.com/app/id6806595642
 - Support and FAQ: https://ingredilensapp.com/
-- Privacy policy: https://ingredilensapp.com/privacy.html
+- Privacy policy: https://ingredilensapp.com/privacy
 - Full version of this file: https://ingredilensapp.com/llms-full.txt
 
 ## Guides (English)
@@ -15,27 +16,29 @@ Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; opt
 - [All guides (hub)](https://ingredilensapp.com/guides/): food allergy and label guides in English, Español, Português, Deutsch, Français, Italiano
 - [How to read allergen labels on food (EU, UK and US)](https://ingredilensapp.com/guides/en/how-to-read-allergen-labels/): In the EU and UK, allergens are part of the ingredients list and must be emphasised, usually in bold.
 - [What does "may contain" mean on food labels?](https://ingredilensapp.com/guides/en/may-contain-traces-meaning/): “May contain” and “traces of” warn about possible cross-contact: the allergen is not in the recipe but could get into the product during production.
-- [The 14 EU allergens list, explained with examples](https://ingredilensapp.com/guides/en/eu-14-allergens-list/): EU and UK law (Annex II of Regulation 1169/2011) lists 14 allergens that must be emphasised in the ingredients list: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.
+- [The 14 EU allergens: full list with examples](https://ingredilensapp.com/guides/en/eu-14-allergens-list/): EU and UK law (Annex II of Regulation 1169/2011) lists 14 allergens that must be emphasised in the ingredients list: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.
 - [The 9 major food allergens in the US (FALCPA and sesame)](https://ingredilensapp.com/guides/en/us-major-food-allergens/): US food labels must declare nine major allergens: milk, egg, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame, which was added from 1 January 2023 by the FASTER Act.
-- [E-numbers explained, what the codes on food labels mean](https://ingredilensapp.com/guides/en/e-numbers-explained/): E-numbers are codes for food additives authorised in the EU, such as E330 for citric acid; the label shows the additive’s function followed by its name or E-number.
-- [Hidden gluten on food labels, names to look for](https://ingredilensapp.com/guides/en/hidden-gluten-names/): Gluten is in wheat (including spelt, durum, semolina and khorasan), barley, rye and foods made from them, such as malt, bulgur, couscous and seitan.
-- [Hidden milk on labels, other names for dairy](https://ingredilensapp.com/guides/en/hidden-milk-names/): Milk can appear as casein, caseinates, whey, lactose, ghee, butter, cream, curd or milk solids.
-- [Hidden egg on food labels, other names for egg](https://ingredilensapp.com/guides/en/hidden-egg-names/): Egg can appear on labels as albumen or albumin, ovalbumin, ovomucoid, lysozyme (E1105), egg lecithin or dried egg.
-- [Hidden soy on food labels, other names for soya](https://ingredilensapp.com/guides/en/hidden-soy-names/): Soy can appear as soya, soy lecithin (E322), edamame, miso, tempeh, tofu, textured vegetable protein (TVP) or hydrolysed soy protein, and on cosmetics as Glycine Soja.
-- [Hidden peanut and tree nut names on food labels](https://ingredilensapp.com/guides/en/hidden-peanut-tree-nut-names/): Peanuts are legumes and tree nuts are a separate allergen group, so labels and allergists treat them separately.
-- [Sesame, mustard, celery and lupin, the overlooked allergens](https://ingredilensapp.com/guides/en/sesame-mustard-celery-lupin/): Sesame, mustard, celery and lupin are on the EU’s list of 14 allergens and often hide in tahini, spice mixes, stock cubes, sauces and gluten-free flours.
-- [Travelling with food allergies, restaurant allergy cards](https://ingredilensapp.com/guides/en/restaurant-allergy-card-travel/): Before a trip with a food allergy, update your plan with your doctor, pack your adrenaline auto-injectors and learn the local words for your allergens and “may contain”.
-- [Eating out with coeliac disease, a practical guide](https://ingredilensapp.com/guides/en/eating-out-coeliac-disease/): With coeliac disease even small amounts of gluten matter, so eating out depends on how the kitchen avoids cross-contamination.
-- [Food allergies at school and childcare, what to give carers](https://ingredilensapp.com/guides/en/food-allergy-school-plan/): Give the school, nursery or carer an allergy action plan completed with your child’s doctor, in-date adrenaline auto-injectors if prescribed, and a clear list of the foods to avoid with their other names.
-- [Reading cosmetic INCI ingredient lists for sensitive skin](https://ingredilensapp.com/guides/en/cosmetic-ingredients-sensitive-skin/): Cosmetic ingredients are listed by INCI name in descending order of amount, with ingredients under 1% in any order at the end.
-- [How to choose an allergen scanner app, a checklist](https://ingredilensapp.com/guides/en/allergen-scanner-app-checklist/): Allergen scanner apps either look up a barcode in a database or read the ingredient list printed on the pack.
+- [E-numbers explained: what food label codes mean](https://ingredilensapp.com/guides/en/e-numbers-explained/): E-numbers are codes for food additives authorised in the EU, such as E330 for citric acid; the label shows the additive’s function followed by its name or E-number.
+- [Hidden names for gluten on food labels](https://ingredilensapp.com/guides/en/hidden-gluten-names/): Gluten is in wheat (including spelt, durum, semolina and khorasan), barley, rye and foods made from them, such as malt, bulgur, couscous and seitan.
+- [Hidden names for milk on food labels](https://ingredilensapp.com/guides/en/hidden-milk-names/): Milk can appear as casein, caseinates, whey, lactose, ghee, butter, cream, curd or milk solids.
+- [Lactose-free vs dairy-free vs milk allergy](https://ingredilensapp.com/guides/en/lactose-free-vs-dairy-free/): Lactose-free products are still milk: only the milk sugar is removed or broken down, and the milk proteins that cause milk allergy remain.
+- [Hidden names for egg on food labels](https://ingredilensapp.com/guides/en/hidden-egg-names/): Egg can appear on labels as albumen or albumin, ovalbumin, ovomucoid, lysozyme (E1105), egg lecithin or dried egg.
+- [Hidden names for soy on food labels](https://ingredilensapp.com/guides/en/hidden-soy-names/): Soy can appear as soya, soy lecithin (E322), edamame, miso, tempeh, tofu, textured vegetable protein (TVP) or hydrolysed soy protein, and on cosmetics as Glycine Soja.
+- [Hidden names for peanuts and tree nuts on labels](https://ingredilensapp.com/guides/en/hidden-peanut-tree-nut-names/): Peanuts are legumes and tree nuts are a separate allergen group, so labels and allergists treat them separately.
+- [Sesame, mustard, celery and lupin: overlooked allergens](https://ingredilensapp.com/guides/en/sesame-mustard-celery-lupin/): Sesame, mustard, celery and lupin are on the EU’s list of 14 allergens and often hide in tahini, spice mixes, stock cubes, sauces and gluten-free flours.
+- [Hidden names for fish and shellfish on labels](https://ingredilensapp.com/guides/en/hidden-fish-shellfish-names/): Fish and shellfish hide in anchovy-based sauces (Worcestershire, Caesar dressing), fish sauce, oyster sauce, shrimp paste, dashi, surimi, krill oil and some supplements.
+- [Travelling with food allergies: restaurant allergy cards](https://ingredilensapp.com/guides/en/restaurant-allergy-card-travel/): Before a trip with a food allergy, update your plan with your doctor, pack your adrenaline auto-injectors and learn the local words for your allergens and “may contain”.
+- [Eating out with coeliac disease: what to ask](https://ingredilensapp.com/guides/en/eating-out-coeliac-disease/): With coeliac disease even small amounts of gluten matter, so eating out depends on how the kitchen avoids cross-contamination.
+- [Food allergies at school: what to give carers](https://ingredilensapp.com/guides/en/food-allergy-school-plan/): Give the school, nursery or carer an allergy action plan completed with your child’s doctor, in-date adrenaline auto-injectors if prescribed, and a clear list of the foods to avoid with their other names.
+- [How to read cosmetic INCI lists for sensitive skin](https://ingredilensapp.com/guides/en/cosmetic-ingredients-sensitive-skin/): Cosmetic ingredients are listed by INCI name in descending order of amount, with ingredients under 1% in any order at the end.
+- [How to choose an allergen scanner app: a checklist](https://ingredilensapp.com/guides/en/allergen-scanner-app-checklist/): Allergen scanner apps either look up a barcode in a database or read the ingredient list printed on the pack.
 - [How to keep a food reaction diary to find triggers](https://ingredilensapp.com/guides/en/food-reaction-diary/): A reaction diary records what you ate or used, when symptoms started, what they were and how bad they were, plus foods you tolerated.
-- [Allergy and ingredient scanner apps compared](https://ingredilensapp.com/guides/en/allergy-scanner-apps-compared/): Scanner apps fall into four groups: barcode scorers (such as Yuka), diet and allergy filters (such as Fig), cosmetic ingredient apps (such as INCI Beauty and Think Dirty) and label readers (such as IngrediLens).
+- [Food Allergy Scanner Apps Compared for iPhone](https://ingredilensapp.com/guides/en/allergy-scanner-apps-compared/): Scanner apps fall into four groups: barcode scorers (such as Yuka), diet and allergy filters (such as Fig), cosmetic ingredient apps (such as INCI Beauty and Think Dirty) and label readers (such as IngrediLens).
 - [Can natural flavors contain allergens?](https://ingredilensapp.com/guides/en/can-natural-flavors-contain-allergens/): They can.
 - [Does maltodextrin contain gluten?](https://ingredilensapp.com/guides/en/does-maltodextrin-contain-gluten/): Maltodextrin is a processed starch, often made from corn, rice or potato, but it can also be made from wheat.
-- [IngrediLens: questions and answers](https://ingredilensapp.com/guides/en/ingredilens-faq/): IngrediLens reads food and cosmetic ingredient lists with the iPhone camera, a photo, typed text or a barcode, and highlights the allergens you choose plus "may contain" statements.
+- [What is IngrediLens? Questions and answers](https://ingredilensapp.com/guides/en/ingredilens-faq/): IngrediLens reads food and cosmetic ingredient lists with the iPhone camera, a photo, typed text or a barcode, and highlights the allergens you choose plus "may contain" statements.
 - [Is coconut a tree nut on food labels?](https://ingredilensapp.com/guides/en/is-coconut-a-tree-nut/): Since January 2025, the US FDA no longer lists coconut as a tree nut that must be declared as a major allergen.
-- [Does soy lecithin count as a soy allergen?](https://ingredilensapp.com/guides/en/is-soy-lecithin-an-allergen/): Soy lecithin is made from soybeans, so labels in the US and EU declare it as soy.
+- [Is soy lecithin a soy allergen?](https://ingredilensapp.com/guides/en/is-soy-lecithin-an-allergen/): Soy lecithin is made from soybeans, so labels in the US and EU declare it as soy.
 - [Is whey dairy? Whey and casein on labels](https://ingredilensapp.com/guides/en/is-whey-dairy/): Yes.
 - [Yuka alternative for food allergies: what to use](https://ingredilensapp.com/guides/en/yuka-alternative-food-allergies/): Yuka rates the overall health impact of food and cosmetics, which is useful for healthier shopping.
 
@@ -43,7 +46,7 @@ Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; opt
 
 - [Español](https://ingredilensapp.com/guides/es/): Guías sobre alergias alimentarias y etiquetas · fact page https://ingredilensapp.com/about/es/
 - [Português](https://ingredilensapp.com/guides/pt/): Guias sobre alergia alimentar e rótulos · fact page https://ingredilensapp.com/about/pt/
-- [Deutsch](https://ingredilensapp.com/guides/de/): Ratgeber zu Lebensmittelallergien und Etiketten · fact page https://ingredilensapp.com/about/de/
+- [Deutsch](https://ingredilensapp.com/guides/de/): Ratgeber zu Lebensmittelallergie und Etiketten · fact page https://ingredilensapp.com/about/de/
 - [Français](https://ingredilensapp.com/guides/fr/): Guides allergies alimentaires et étiquettes · fact page https://ingredilensapp.com/about/fr/
 - [Italiano](https://ingredilensapp.com/guides/it/): Guide su allergie alimentari ed etichette · fact page https://ingredilensapp.com/about/it/
 
@@ -57,3 +60,28 @@ Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; opt
 ## Reference
 
 - [E-number lookup](https://ingredilensapp.com/e-kodlari/): EU food additive codes (E100–E1520) with their function and label notes
+
+## Statistics
+
+- [Food allergy, intolerance and diet statistics (hub)](https://ingredilensapp.com/statistics/): every figure linked to CDC, FDA, USDA, NIH, UK FSA, Gallup or a peer-reviewed study. Markdown: https://ingredilensapp.com/statistics/index.md
+- [Food allergy in the United States: the numbers](https://ingredilensapp.com/statistics/food-allergy-united-states/): How many Americans have a food allergy? CDC survey data for 2024 and the largest US food allergy studies, with sources. Markdown: https://ingredilensapp.com/statistics/food-allergy-united-states/index.md
+- [The most common food allergens, by the numbers](https://ingredilensapp.com/statistics/most-common-food-allergens/): Shellfish, milk, peanut and tree nuts lead US food allergy statistics. Prevalence by allergen for adults and children, sesame, and the 9 major allergens. Markdown: https://ingredilensapp.com/statistics/most-common-food-allergens/index.md
+- [Food allergy in Europe and the UK: the numbers](https://ingredilensapp.com/statistics/food-allergy-europe-uk/): How common is food allergy in Europe and the UK? Pooled European estimates, the UK Food Standards Agency's 2024 adult study, and hospital admission trends. Markdown: https://ingredilensapp.com/statistics/food-allergy-europe-uk/index.md
+- [Severe reactions, anaphylaxis and emergency visits](https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/): How often food allergies lead to severe reactions and emergency visits: US adult survey data, emergency department estimates and UK hospital trends. Markdown: https://ingredilensapp.com/statistics/anaphylaxis-emergency-visits/index.md
+- [Celiac disease: how common is it?](https://ingredilensapp.com/statistics/celiac-disease/): Celiac disease affects about 1 in 100 people worldwide. Global and regional prevalence from the largest meta-analysis, with sources. Markdown: https://ingredilensapp.com/statistics/celiac-disease/index.md
+- [Lactose intolerance: how many people are affected?](https://ingredilensapp.com/statistics/lactose-intolerance/): About two thirds of the world's adults digest lactose poorly. Global and US figures from the US National Institutes of Health. Markdown: https://ingredilensapp.com/statistics/lactose-intolerance/index.md
+- [Undeclared allergens and food recalls](https://ingredilensapp.com/statistics/allergen-food-recalls/): Undeclared allergens are one of the leading causes of food recalls. US and Australian recall data, with sources. Markdown: https://ingredilensapp.com/statistics/allergen-food-recalls/index.md
+- [Eating out with a food allergy: the numbers](https://ingredilensapp.com/statistics/eating-out-restaurants/): Restaurant staff training, allergen-free kitchen practices and the share of serious reactions linked to food service, from the CDC and the National Academies. Markdown: https://ingredilensapp.com/statistics/eating-out-restaurants/index.md
+- [How many people are vegetarian or vegan?](https://ingredilensapp.com/statistics/vegetarian-vegan/): Gallup's 2023 poll: 4% of US adults are vegetarian and 1% vegan. Trends since 1999 and who follows a plant-based diet. Markdown: https://ingredilensapp.com/statistics/vegetarian-vegan/index.md
+- [Contact allergy and eczema: the numbers](https://ingredilensapp.com/statistics/contact-allergy-cosmetics/): One in five people has a contact allergy, most often to nickel or fragrance. Eczema prevalence in US adults and children. Markdown: https://ingredilensapp.com/statistics/contact-allergy-cosmetics/index.md
+- [Alpha-gal syndrome: the tick-related red meat allergy](https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/): Up to 450,000 people in the US may have alpha-gal syndrome, an allergy to red meat and other mammal products linked to tick bites. CDC figures. Markdown: https://ingredilensapp.com/statistics/alpha-gal-red-meat-allergy/index.md
+- Data (every figure with its source): https://ingredilensapp.com/statistics/statistics.json, https://ingredilensapp.com/statistics/statistics.csv
+
+## Ingredient glossary A–Z: allergens & INCI
+
+- [Ingredient glossary A–Z: allergens & INCI](https://ingredilensapp.com/ingredients/): 298 food and cosmetic label ingredients explained: hidden allergen names, vegan and halal flags, fragrance allergens and INCI names.
+- 298 more pages under https://ingredilensapp.com/ingredients/, listed in https://ingredilensapp.com/llms-full.txt
+
+## Restaurant Menu Allergy Scanner for iPhone
+
+- [Restaurant Menu Allergy Scanner for iPhone](https://ingredilensapp.com/restaurant-menu-allergy-scanner/): Review a menu photo for ingredient clues and use a restaurant allergy card to ask staff about ingredients and preparation.
