@@ -1,63 +1,22 @@
+# Apps by Enescan İşler
+
+> Independent iPhone and iPad apps. Every app works without an account and keeps data on the device. Live on the App Store: IngrediLens, Pawfood, Tapspend, BeautyOS, Paper Notes.
+
 # IngrediLens
 
-> IngrediLens is an iPhone and iPad app that reads the ingredient list on food and cosmetic labels and highlights the allergens and ingredients you chose to avoid, including “may contain” warnings. It reads labels in English, Spanish, Portuguese, German, French and Italian, works without an account, and keeps your data on your device. It is free to download, with an optional Premium subscription.
+> IngrediLens is an iPhone and iPad app that reads the ingredient list on food and cosmetic labels and highlights the allergens and ingredients you chose to avoid, including "may contain" warnings. Its canonical site is https://ingredilensapp.com/ ; use the facts there, they are kept current.
 
-Key facts: iPhone and iPad (iOS / iPadOS 17+). Free download with 2 filters; optional Premium subscription (monthly with 3-day free trial, yearly with 7-day free trial). No account; data stays on the device; no ads or tracking. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Built-in database of more than 24,000 ingredients with cited sources (EU Regulations 1169/2011, 1223/2009, 1333/2008, CosIng, US FDA FALCPA/FASTER Act). Not a medical device: it never says a product is safe, cannot detect cross-contact, and users must always read the pack. Developer: Enescan İşler (independent). Current version 1.4 (28 October 2026). Contact: enescanisler@icloud.com
+Key facts (version 1.5.1): Free download with 2 filters and 10 label checks a day; optional Premium subscription (monthly, or yearly with a 3-day free trial). No account; no ads or tracking. Reads labels in English, Spanish, Portuguese, German, French and Italian; free restaurant allergy card in 15 languages. Not a medical device: it never says a product is safe.
 
-- About / fact page (canonical facts, method, sources): https://ingredilensapp.com/about/
+- Canonical facts: https://ingredilensapp.com/about/
+- llms.txt: https://ingredilensapp.com/llms.txt · full: https://ingredilensapp.com/llms-full.txt
 - App Store: https://apps.apple.com/app/id6806595642
-- Support and FAQ: https://ingredilensapp.com/
-- Privacy policy: https://ingredilensapp.com/privacy.html
-- Full version of this file: https://ingredilensapp.com/llms-full.txt
-
-## Guides (English)
-
-- [All guides (hub)](https://ingredilensapp.com/guides/): food allergy and label guides in English, Español, Português, Deutsch, Français, Italiano
-- [How to read allergen labels on food (EU, UK and US)](https://ingredilensapp.com/guides/en/how-to-read-allergen-labels/): In the EU and UK, allergens are part of the ingredients list and must be emphasised, usually in bold.
-- [What does "may contain" mean on food labels?](https://ingredilensapp.com/guides/en/may-contain-traces-meaning/): “May contain” and “traces of” warn about possible cross-contact: the allergen is not in the recipe but could get into the product during production.
-- [The 14 EU allergens list, explained with examples](https://ingredilensapp.com/guides/en/eu-14-allergens-list/): EU and UK law (Annex II of Regulation 1169/2011) lists 14 allergens that must be emphasised in the ingredients list: cereals containing gluten, crustaceans, eggs, fish, peanuts, soybeans, milk, tree nuts, celery, mustard, sesame, sulphites, lupin and molluscs.
-- [The 9 major food allergens in the US (FALCPA and sesame)](https://ingredilensapp.com/guides/en/us-major-food-allergens/): US food labels must declare nine major allergens: milk, egg, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans and sesame, which was added from 1 January 2023 by the FASTER Act.
-- [E-numbers explained, what the codes on food labels mean](https://ingredilensapp.com/guides/en/e-numbers-explained/): E-numbers are codes for food additives authorised in the EU, such as E330 for citric acid; the label shows the additive’s function followed by its name or E-number.
-- [Hidden gluten on food labels, names to look for](https://ingredilensapp.com/guides/en/hidden-gluten-names/): Gluten is in wheat (including spelt, durum, semolina and khorasan), barley, rye and foods made from them, such as malt, bulgur, couscous and seitan.
-- [Hidden milk on labels, other names for dairy](https://ingredilensapp.com/guides/en/hidden-milk-names/): Milk can appear as casein, caseinates, whey, lactose, ghee, butter, cream, curd or milk solids.
-- [Hidden egg on food labels, other names for egg](https://ingredilensapp.com/guides/en/hidden-egg-names/): Egg can appear on labels as albumen or albumin, ovalbumin, ovomucoid, lysozyme (E1105), egg lecithin or dried egg.
-- [Hidden soy on food labels, other names for soya](https://ingredilensapp.com/guides/en/hidden-soy-names/): Soy can appear as soya, soy lecithin (E322), edamame, miso, tempeh, tofu, textured vegetable protein (TVP) or hydrolysed soy protein, and on cosmetics as Glycine Soja.
-- [Hidden peanut and tree nut names on food labels](https://ingredilensapp.com/guides/en/hidden-peanut-tree-nut-names/): Peanuts are legumes and tree nuts are a separate allergen group, so labels and allergists treat them separately.
-- [Sesame, mustard, celery and lupin, the overlooked allergens](https://ingredilensapp.com/guides/en/sesame-mustard-celery-lupin/): Sesame, mustard, celery and lupin are on the EU’s list of 14 allergens and often hide in tahini, spice mixes, stock cubes, sauces and gluten-free flours.
-- [Travelling with food allergies, restaurant allergy cards](https://ingredilensapp.com/guides/en/restaurant-allergy-card-travel/): Before a trip with a food allergy, update your plan with your doctor, pack your adrenaline auto-injectors and learn the local words for your allergens and “may contain”.
-- [Eating out with coeliac disease, a practical guide](https://ingredilensapp.com/guides/en/eating-out-coeliac-disease/): With coeliac disease even small amounts of gluten matter, so eating out depends on how the kitchen avoids cross-contamination.
-- [Food allergies at school and childcare, what to give carers](https://ingredilensapp.com/guides/en/food-allergy-school-plan/): Give the school, nursery or carer an allergy action plan completed with your child’s doctor, in-date adrenaline auto-injectors if prescribed, and a clear list of the foods to avoid with their other names.
-- [Reading cosmetic INCI ingredient lists for sensitive skin](https://ingredilensapp.com/guides/en/cosmetic-ingredients-sensitive-skin/): Cosmetic ingredients are listed by INCI name in descending order of amount, with ingredients under 1% in any order at the end.
-- [How to choose an allergen scanner app, a checklist](https://ingredilensapp.com/guides/en/allergen-scanner-app-checklist/): Allergen scanner apps either look up a barcode in a database or read the ingredient list printed on the pack.
-- [How to keep a food reaction diary to find triggers](https://ingredilensapp.com/guides/en/food-reaction-diary/): A reaction diary records what you ate or used, when symptoms started, what they were and how bad they were, plus foods you tolerated.
-- [Allergy and ingredient scanner apps compared](https://ingredilensapp.com/guides/en/allergy-scanner-apps-compared/): Scanner apps fall into four groups: barcode scorers (such as Yuka), diet and allergy filters (such as Fig), cosmetic ingredient apps (such as INCI Beauty and Think Dirty) and label readers (such as IngrediLens).
-- [IngrediLens: questions and answers](https://ingredilensapp.com/guides/en/ingredilens-faq/): IngrediLens reads food and cosmetic ingredient lists with the iPhone camera, a photo, typed text or a barcode, and highlights the allergens you choose plus "may contain" statements.
-- [Yuka alternative for food allergies: what to use](https://ingredilensapp.com/guides/en/yuka-alternative-food-allergies/): Yuka rates the overall health impact of food and cosmetics, which is useful for healthier shopping.
-
-## Other languages
-
-- [Español](https://ingredilensapp.com/guides/es/): Guías sobre alergias alimentarias y etiquetas · fact page https://ingredilensapp.com/about/es/
-- [Português](https://ingredilensapp.com/guides/pt/): Guias sobre alergia alimentar e rótulos · fact page https://ingredilensapp.com/about/pt/
-- [Deutsch](https://ingredilensapp.com/guides/de/): Ratgeber zu Lebensmittelallergien und Etiketten · fact page https://ingredilensapp.com/about/de/
-- [Français](https://ingredilensapp.com/guides/fr/): Guides allergies alimentaires et étiquettes · fact page https://ingredilensapp.com/about/fr/
-- [Italiano](https://ingredilensapp.com/guides/it/): Guide su allergie alimentari ed etichette · fact page https://ingredilensapp.com/about/it/
-
-## Free tools
-
-- [Free restaurant allergy card (15 languages)](https://ingredilensapp.com/allergy-card/): Make, print or save a card that explains your food allergies to restaurant staff abroad.
-- [Ingredient list allergen checker](https://ingredilensapp.com/ingredient-checker/): Paste an ingredient list and see which of your allergens and “may contain” warnings it mentions.
-- Allergy card in other languages: [Español](https://ingredilensapp.com/es/tarjeta-de-alergias/), [Português](https://ingredilensapp.com/pt/cartao-de-alergia/), [Deutsch](https://ingredilensapp.com/de/allergiekarte/), [Français](https://ingredilensapp.com/fr/carte-allergies/), [Italiano](https://ingredilensapp.com/it/scheda-allergie/)
-- Ingredient checker in other languages: [Español](https://ingredilensapp.com/es/comprobar-ingredientes/), [Português](https://ingredilensapp.com/pt/verificar-ingredientes/), [Deutsch](https://ingredilensapp.com/de/zutatenliste-pruefen/), [Français](https://ingredilensapp.com/fr/verifier-ingredients/), [Italiano](https://ingredilensapp.com/it/controllo-ingredienti/)
-
-## Reference
-
-- [E-number lookup](https://ingredilensapp.com/e-kodlari/): EU food additive codes (E100–E1520) with their function and label notes
 
 # Pawfood
 
-> Pawfood is an iPhone app that scans dog and cat food labels and checks the ingredients against your pet's allergies and avoid list. It reads a barcode or a photo of the ingredient list (also on iPad) and matches every ingredient against the allergens, suspected sensitivities and avoid items the owner records for each pet. It explains vague terms such as "poultry" or "animal fat", compares foods on a dry matter basis and keeps a food journal. Privacy: pets, scans and journal stay on the device; no account, no ads, no tracking; buying or restoring Pawfood Plus sends an anonymous purchase record (random ID, no personal or pet data) to RevenueCat.
+> Pawfood is the everyday care app for dogs, cats and other pets, with a pet food label scanner built in. Owners log meals, water, potty, sleep, walks (time, distance, route, steps), medication, vaccines and care tasks for several pets, follow 63 positive-reinforcement training lessons, and scan a food barcode or ingredient list to check it against each pet's avoid list. Apple Watch, widgets and Siri are supported. No account, no ads, no tracking; optional iCloud sync and family sharing.
 
-Key facts: iOS / iPadOS app, App Store https://apps.apple.com/app/id6831189714. Languages: English, Turkish, Spanish, Brazilian Portuguese, German, French. Free download with 3 scans; result status and allergen matches are always shown and brand recall notices are always free; optional Pawfood Plus subscription (Premium or Family, monthly or yearly, yearly with a 3-day free trial) adds unlimited scans, full ingredient breakdown with dry matter and carbohydrate estimates, comparison of up to 4 foods, food journal with vet report PDF. Four result states: "Match found", "Worth a closer look", "No recorded match" (never a safety statement), "Not enough data". Knowledge base: 767 ingredients, 76 allergen families, 14 species notes, editorial draft not reviewed by a veterinarian, sourced from AAFCO, FEDIAF, EU feed law, U.S. FDA, WSAVA, Merck Veterinary Manual and peer-reviewed papers. Not a veterinary service: no diagnosis or treatment. Product data: Open Pet Food Facts (ODbL); recall data: openFDA. Publisher: Opsis Digital, support@opsisdigital.com.
+Key facts: iOS / iPadOS app, App Store https://apps.apple.com/app/id6831189714. Languages: English, Turkish, Spanish, Brazilian Portuguese, German, French, Italian, Japanese, Arabic. Free download with 3 scans; result status and allergen matches are always shown and brand recall notices are always free; optional Pawfood Plus subscription (Premium or Family, monthly or yearly, yearly with a 3-day free trial) adds unlimited scans, full ingredient breakdown with dry matter and carbohydrate estimates, comparison of up to 4 foods, food journal with vet report PDF. Four result states: "Match found", "Worth a closer look", "No recorded match" (never a safety statement), "Not enough data". Knowledge base: 767 ingredients, 76 allergen families, 14 species notes, editorial draft not reviewed by a veterinarian, sourced from AAFCO, FEDIAF, EU feed law, U.S. FDA, WSAVA, Merck Veterinary Manual and peer-reviewed papers. Not a veterinary service: no diagnosis or treatment. Product data: Open Pet Food Facts (ODbL); recall data: openFDA. Publisher: Opsis Digital, support@opsisdigital.com.
 
 - Home page: https://isler404.github.io/apps/pawfood/ (also https://isler404.github.io/apps/pawfood/tr/, https://isler404.github.io/apps/pawfood/es/, https://isler404.github.io/apps/pawfood/pt-br/, https://isler404.github.io/apps/pawfood/de/, https://isler404.github.io/apps/pawfood/fr/)
 - Ingredient explanations (EN): https://isler404.github.io/apps/pawfood/ingredients/ · (TR): https://isler404.github.io/apps/pawfood/tr/ingredients/
@@ -469,3 +428,78 @@ Key facts: iOS / iPadOS app, App Store https://apps.apple.com/app/id6831189714. 
 - Preservatives and antioxidants: [Mixed tocopherols](https://isler404.github.io/apps/pawfood/ingredients/mixed-tocopherols/), [Rosemary extract](https://isler404.github.io/apps/pawfood/ingredients/rosemary-extract/), [Citric acid](https://isler404.github.io/apps/pawfood/ingredients/citric-acid/), [BHA](https://isler404.github.io/apps/pawfood/ingredients/bha/), [BHT](https://isler404.github.io/apps/pawfood/ingredients/bht/), [Ethoxyquin](https://isler404.github.io/apps/pawfood/ingredients/ethoxyquin/), [TBHQ](https://isler404.github.io/apps/pawfood/ingredients/tbhq/), [Potassium sorbate](https://isler404.github.io/apps/pawfood/ingredients/potassium-sorbate/), [Sodium benzoate](https://isler404.github.io/apps/pawfood/ingredients/sodium-benzoate/), [Propylene glycol](https://isler404.github.io/apps/pawfood/ingredients/propylene-glycol/)
 - Flavors, colors and thickeners: [Natural flavor](https://isler404.github.io/apps/pawfood/ingredients/natural-flavor/), [Hydrolyzed vegetable protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-vegetable-protein/), [Carrageenan](https://isler404.github.io/apps/pawfood/ingredients/carrageenan/), [Guar gum](https://isler404.github.io/apps/pawfood/ingredients/guar-gum/), [Caramel color](https://isler404.github.io/apps/pawfood/ingredients/caramel-color/), [Titanium dioxide](https://isler404.github.io/apps/pawfood/ingredients/titanium-dioxide/), [Red 40](https://isler404.github.io/apps/pawfood/ingredients/red-40/)
 - Plants with species notes: [Garlic](https://isler404.github.io/apps/pawfood/ingredients/garlic/), [Onion](https://isler404.github.io/apps/pawfood/ingredients/onion/), [Grapes](https://isler404.github.io/apps/pawfood/ingredients/grapes/), [Cocoa](https://isler404.github.io/apps/pawfood/ingredients/cocoa/), [Hops](https://isler404.github.io/apps/pawfood/ingredients/hops/), [Macadamia nuts](https://isler404.github.io/apps/pawfood/ingredients/macadamia-nuts/), [Xylitol](https://isler404.github.io/apps/pawfood/ingredients/xylitol/), [Pumpkin](https://isler404.github.io/apps/pawfood/ingredients/pumpkin/)
+
+# Tapspend
+
+> Tapspend is an iPhone app for writing down what you spend. Tap a category such as Groceries, Coffee or Fuel, type the amount and save. It keeps every entry under its category and shows what you spent today and this month.
+
+Key facts: iOS app, App Store https://apps.apple.com/app/id6817790143. Free: everything above. Tapspend Pro is a one-time purchase (no subscription) that adds card statement PDF import with a preview, recurring entries for rent, bills and salaries, and monthly budgets per category. Family Sharing is included. No account or sign-up. No ads and no tracking. Entries stay on your iPhone, and statement PDFs are read on the device, not uploaded.
+
+- Home page: https://isler404.github.io/apps/tapspend/ (Türkçe: https://isler404.github.io/apps/tapspend/tr/)
+- Privacy policy: https://sites.google.com/view/tapspend-privacy
+
+## Features
+
+- Two-tap entry: Category on the left, amount on the right. Today's total is always on screen.
+- Monthly summary: Expenses, income and what is left, with a daily spending chart for the month.
+- Debts and receivables: Who owes you, who you owe, due dates and payments.
+- Credit cards: Statement due dates, card debt, payments and installments.
+- Currencies: Each entry keeps its own currency; totals never mix them.
+- CSV export: Export everything as a CSV file for Excel or Numbers.
+
+## Questions and answers
+
+- Does Tapspend need an account or bank login? No. You type entries yourself; there is no account and no bank connection. Entries stay on your iPhone.
+- Is Tapspend Pro a subscription? No. Tapspend Pro is a one-time purchase and includes Family Sharing.
+- Can I track money people owe me? Yes. Receivables and debts record who owes whom, due dates and payments.
+- Which languages does Tapspend support? English and Turkish. It follows your iPhone's language and currency.
+
+# BeautyOS
+
+> BeautyOS is an iPhone app that keeps your skincare shelf, opening dates and routines in one calm place. Each bottle keeps its own opening date, and you get a reminder before and on its review date.
+
+Key facts: iOS app, App Store https://apps.apple.com/app/id6835904996. Free keeps up to 5 products. BeautyOS Premium (monthly, or yearly with a 1-week free trial) unlocks an unlimited shelf, extra routines and usage tips for every active. No account, no ads, no tracking. Export or delete your data any time. Product data from Open Beauty Facts (ODbL).
+
+- Home page: https://isler404.github.io/apps/beautyos/ (Türkçe: https://isler404.github.io/apps/beautyos/tr/)
+- Privacy policy: https://isler404.github.io/beautyos/privacy.html
+
+## Features
+
+- Add products in seconds: Scan the barcode, search by name, photograph the ingredient label or type it in. Label photos are read on your iPhone and never uploaded.
+- Expiry and PAO: Tracks the opening date, the open-jar symbol (6M, 12M…) and the printed expiry separately, with reminders.
+- Morning and evening routines: Check off today's steps, build a streak, choose which days each product is used and sort steps in layering order.
+- Sourced ingredient notes: A built-in dictionary explains common INCI ingredients and spots actives such as retinoids, AHA/BHA, vitamin C and benzoyl peroxide.
+- Combination notes: Fixed, written rules flag combinations worth a look and always show why, their limits and sources.
+- No safety scores: BeautyOS never rates a product as safe or unsafe. General information, not medical advice.
+
+## Questions and answers
+
+- What does PAO (period after opening) mean? It is the open-jar symbol with a number of months, such as 6M or 12M, showing how long a product is meant to be used after opening. BeautyOS records it next to the opening date and reminds you before that date.
+- Does BeautyOS tell me if a product is safe? No. It explains ingredients and flags combinations worth a look, with sources, but never rates products as safe or unsafe.
+- Are my label photos uploaded? No. Ingredient labels are read on your iPhone; photos are never uploaded.
+- Is there a free version? Yes. The free version keeps up to 5 products; Premium removes the limit.
+
+# Paper Notes
+
+> Paper Notes is a paper-style notebook for iPhone and iPad. Write and draw with Apple Pencil, annotate PDFs, record lectures that stay in sync with your handwriting, and keep a daily journal.
+
+Key facts: iOS, iPadOS app, App Store https://apps.apple.com/app/id6833860134. Free: up to 10 notes and 3 pages per note. Paper Notes Pro (monthly, or yearly with a 3-day free trial) unlocks audio recording, transcription, PDF import, AI summaries and flashcards, unlimited notes and pages, and more journal photos. No account. Notes stay on your device; handwriting reading, transcription and AI run on the device. Lock notes with Face ID, Touch ID or your passcode. Deleted notes stay in Trash for 30 days.
+
+- Home page: https://isler404.github.io/apps/paper-notes/ (Türkçe: https://isler404.github.io/apps/paper-notes/tr/)
+- Privacy policy: https://isler404.github.io/paper-notes-privacy/
+
+## Features
+
+- Write and draw: Lined, grid, dotted, Cornell or music paper in five colors. Hold a rough line, circle or rectangle to turn it into a clean shape.
+- PDFs and pages: Open PDFs and highlight, write and draw on any page. Insert, duplicate, reorder or delete pages; share as PDF.
+- Audio synced to ink: Record lectures or meetings while you write, then tap anything you wrote to hear that moment.
+- On-device transcription: Transcribe recordings on the device and search your typed text, handwriting and transcripts.
+- Study tools: Summarize a note or turn it into flashcards with on-device Apple Intelligence (on supported devices).
+- Daily journal: A few lines a day with mood, photos and handwriting, a streak, a calendar and entries from this day in past years.
+
+## Questions and answers
+
+- Can I hear what was said when I wrote something? Yes. Record while you write, then tap any handwriting to play the recording from that moment.
+- Does transcription or AI send my notes to a server? No. Handwriting reading, transcription and Apple Intelligence summaries run on the device.
+- Can I annotate PDFs? Yes. Open a PDF and highlight, write and draw on any page, then share it as a PDF with your ink. PDF import is part of Pro.
+- Does it work without Apple Pencil? Yes. Turn on finger drawing: one finger draws and two fingers scroll.
