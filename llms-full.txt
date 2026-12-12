@@ -656,28 +656,41 @@ Key facts: iOS app, App Store https://apps.apple.com/app/id6817790143. Free: eve
 
 # BeautyOS
 
-> BeautyOS is an iPhone app that keeps your skincare shelf, opening dates and routines in one calm place. Each bottle keeps its own opening date, and you get a reminder before and on its review date.
+> BeautyOS is an iPhone, iPad and Apple Watch app for skincare. Scan a product's barcode or photograph its ingredient label and BeautyOS reads the INCI list against your skin profile (skin type, sensitivity, goals, ingredients you avoid) and explains, with reasons, whether it is a good match. It also tracks when each product was opened and its PAO (period after opening), runs morning and evening routines, and keeps a skin journal.
 
-Key facts: iOS app, App Store https://apps.apple.com/app/id6835904996. Free keeps up to 5 products. BeautyOS Premium (monthly, or yearly with a 1-week free trial) unlocks an unlimited shelf, extra routines and usage tips for every active. No account, no ads, no tracking. Export or delete your data any time. Product data from Open Beauty Facts (ODbL).
+Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Store https://apps.apple.com/app/id6835904996. Free download; the free plan keeps up to 5 products. BeautyOS Premium removes the limit and adds extra routines and usage tips: monthly with a 3-day free trial, yearly with a 1-week free trial, or a one-time Lifetime purchase. Languages: English, Turkish, Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese. No account, no ads, no tracking; data stays on the device and optionally the user's own iCloud. Label photos are read on the device and never uploaded. Offline catalogue of about 19,500 products; product data from Open Beauty Facts (ODbL). BeautyOS never rates a product as safe or unsafe; it is general information, not medical advice.
 
 - Home page: https://isler404.github.io/apps/beautyos/ (Türkçe: https://isler404.github.io/apps/beautyos/tr/)
 - Privacy policy: https://isler404.github.io/beautyos/privacy.html
 
 ## Features
 
-- Add products in seconds: Scan the barcode, search by name, photograph the ingredient label or type it in. Label photos are read on your iPhone and never uploaded.
-- Expiry and PAO: Tracks the opening date, the open-jar symbol (6M, 12M…) and the printed expiry separately, with reminders.
-- Morning and evening routines: Check off today's steps, build a streak, choose which days each product is used and sort steps in layering order.
-- Sourced ingredient notes: A built-in dictionary explains common INCI ingredients and spots actives such as retinoids, AHA/BHA, vitamin C and benzoyl peroxide.
-- Combination notes: Fixed, written rules flag combinations worth a look and always show why, their limits and sources.
-- No safety scores: BeautyOS never rates a product as safe or unsafe. General information, not medical advice.
+- Skin match: Every ingredient list is read against your skin type, sensitivity, goals and avoid list. You see why, not just a score.
+- Scan in seconds: Barcode scanning with a 19,500-product offline catalogue, or photograph the ingredient label. Photos are read on the iPhone and never uploaded.
+- Opening dates and PAO: Tracks the open-jar symbol (6M, 12M…) and the printed date separately, with a reminder before a product needs a check.
+- Routines: AM and PM steps, skin cycling, weekday schedules and a step-by-step player. Widgets and Apple Watch included.
+- Skin journal: Log how your skin feels and see which products line up with your better days.
+- Sourced ingredient notes: A built-in dictionary explains common INCI ingredients and flags combinations worth a look, with sources. No safety scores.
 
 ## Questions and answers
 
-- What does PAO (period after opening) mean? It is the open-jar symbol with a number of months, such as 6M or 12M, showing how long a product is meant to be used after opening. BeautyOS records it next to the opening date and reminds you before that date.
-- Does BeautyOS tell me if a product is safe? No. It explains ingredients and flags combinations worth a look, with sources, but never rates products as safe or unsafe.
-- Are my label photos uploaded? No. Ingredient labels are read on your iPhone; photos are never uploaded.
-- Is there a free version? Yes. The free version keeps up to 5 products; Premium removes the limit.
+- What is BeautyOS? BeautyOS is an iPhone, iPad and Apple Watch app for skincare. Scan a product's barcode or photograph its ingredient label and BeautyOS reads the INCI list against your skin profile (skin type, sensitivity, goals, ingredients you avoid) and explains, with reasons, whether it is a good match. It also tracks when each product was opened and its PAO (period after opening), runs morning and evening routines, and keeps a skin journal.
+- How does skin match work? It compares the ingredient names on a list you confirmed with your profile: skin type, sensitivity, goals and avoid list. It cannot know concentrations or how your skin will react, so it explains its reasons and is not a safety rating.
+- What does PAO (period after opening) mean? PAO is the open-jar symbol with a number of months, such as 6M or 12M. It shows how long a cosmetic is meant to be used after it is first opened. BeautyOS saves it with the opening date and reminds you before that date.
+- Is BeautyOS free? Free download; the free plan keeps up to 5 products. BeautyOS Premium removes the limit and adds extra routines and usage tips: monthly with a 3-day free trial, yearly with a 1-week free trial, or a one-time Lifetime purchase.
+- Which languages and devices? English, Turkish, Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean and Simplified Chinese. iPhone and iPad, with an Apple Watch app, widgets and an App Clip.
+- Does BeautyOS tell me if a product is safe? No. It explains ingredients and flags combinations worth a look, with sources, but never rates products as safe or unsafe. It is general information, not medical advice.
+- Where is my data stored? Only on your device, and in your own iCloud if you turn sync on. BeautyOS has no account and no server of its own. Label photos are never uploaded.
+
+## Skincare guides
+
+- [PAO symbol (6M, 12M): what it means and how long skincare lasts after opening](https://isler404.github.io/apps/beautyos/guides/pao-symbol/): The open-jar PAO symbol shows how many months a cosmetic is meant to be used after opening. What 6M, 12M and 24M mean, typical periods by product type, and signs a product has turned.
+- [Skincare layering order: what goes first, morning and night](https://isler404.github.io/apps/beautyos/guides/skincare-layering-order/): The usual order to apply skincare: cleanser, toner, treatment serums, eye cream, moisturiser, then sunscreen in the morning or an oil at night. With the reasons behind it.
+- [Can you use retinol and vitamin C together?](https://isler404.github.io/apps/beautyos/guides/retinol-and-vitamin-c/): Yes, many people use both. The common approach is vitamin C in the morning and retinol at night, which lowers the chance of irritation. What to watch for.
+- [Skin cycling: the 4-night routine explained](https://isler404.github.io/apps/beautyos/guides/skin-cycling/): Skin cycling rotates exfoliation, a retinoid and two recovery nights in a four-night loop. How it works, who it suits and how to set it up.
+- [How to read a skincare ingredient list (INCI)](https://isler404.github.io/apps/beautyos/guides/how-to-read-ingredient-list/): Cosmetic ingredient lists use INCI names in descending order of amount, down to 1%. What that tells you, what it can't, and how to spot fragrance, actives and colourants.
+- [PAO simgesi (6M, 12M) ne demek? Cilt bakım ürünleri açıldıktan sonra ne kadar dayanır](https://isler404.github.io/apps/beautyos/tr/rehber/pao-simgesi/): Açık kavanoz PAO simgesi, kozmetiğin açıldıktan sonra kaç ay kullanılacağını gösterir. 6M, 12M ne demek, ürün tipine göre tipik süreler ve bozulma işaretleri.
+- [Cilt bakım sırası: sabah ve akşam hangi ürün önce sürülür](https://isler404.github.io/apps/beautyos/tr/rehber/cilt-bakim-sirasi/): Cilt bakımında olağan sıra: temizleyici, tonik, serum, göz kremi, nemlendirici; sabah en son güneş kremi, akşam en son yağ. Nedenleriyle.
 
 # Paper Notes
 
