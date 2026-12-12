@@ -779,6 +779,16 @@ Key facts: iOS app, App Store https://apps.apple.com/app/id6817790143. Free: eve
 - Can I track money people owe me? Yes. Receivables and debts record who owes whom, due dates and payments.
 - Which languages does Tapspend support? English and Turkish. It follows your iPhone's language and currency.
 
+
+## Tapspend guides
+
+- [How to track credit card due dates and installments](https://isler404.github.io/apps/tapspend/guides/credit-card-due-dates-installments/): Write down two dates for each card, the statement closing date and the payment due date, and put every installment purchase on the statements it will fall on. Then you always know what is due now and what is coming next month.
+- [Kredi kartı son ödeme tarihi ve taksit takibi nasıl yapılır?](https://isler404.github.io/apps/tapspend/tr/rehber/kredi-karti-son-odeme-taksit-takibi/): Her kart için iki tarihi not edin: hesap kesim tarihi ve son ödeme tarihi. Taksitli her alışverişi de düşeceği ekstrelere dağıtın. Böylece şimdi ne ödeyeceğinizi ve gelecek ay ne geleceğini her zaman bilirsiniz.
+- [How to keep track of money you lent or borrowed](https://isler404.github.io/apps/tapspend/guides/track-money-you-lent/): For every loan between people, write down who, how much, which currency, the date and an agreed due date. Record each repayment against it. The open amount is the total minus the payments, and anything past its due date needs a nudge.
+- [Borç alacak takibi nasıl yapılır?](https://isler404.github.io/apps/tapspend/tr/rehber/borc-alacak-takibi/): Kişiler arasındaki her borç için kim, ne kadar, hangi para birimi, tarih ve kararlaştırılan vadeyi yazın. Her geri ödemeyi o kaydın altına işleyin. Açık kalan tutar, toplam eksi ödemelerdir; vadesi geçenler hatırlatılmalıdır.
+- [Tracking expenses without an account or bank login](https://isler404.github.io/apps/tapspend/guides/expense-tracker-without-account/): You can track spending well without linking a bank: log each purchase yourself in a few seconds, review the month's summary once a week, and keep a backup file. Your data stays on your phone and no one else stores your transactions.
+- [Hesap açmadan harcama takibi](https://isler404.github.io/apps/tapspend/tr/rehber/hesap-acmadan-harcama-takibi/): Banka bağlamadan da harcamanızı iyi takip edebilirsiniz: her harcamayı birkaç saniyede kendiniz kaydedin, ay özetine haftada bir bakın ve bir yedek dosyası tutun. Verileriniz telefonunuzda kalır, işlemlerinizi başka kimse saklamaz.
+
 # BeautyOS
 
 > BeautyOS is an iPhone, iPad and Apple Watch app for skincare. Scan a product's barcode or photograph its ingredient label and BeautyOS reads the INCI list against your skin profile (skin type, sensitivity, goals, ingredients you avoid) and explains, with reasons, whether it is a good match. It also tracks when each product was opened and its PAO (period after opening), runs morning and evening routines, and keeps a skin journal.
