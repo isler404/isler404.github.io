@@ -670,3 +670,746 @@ A: No. IngrediLens is available for iPhone and iPad with iOS or iPadOS 17 or lat
 ## Restaurant Menu Allergy Scanner for iPhone
 
 - [Restaurant Menu Allergy Scanner for iPhone](https://ingredilensapp.com/restaurant-menu-allergy-scanner/): Review a menu photo for ingredient clues and use a restaurant allergy card to ask staff about ingredients and preparation.
+
+# Pawfood (full)
+
+> Pawfood is a pet food scanner for dogs and cats with an everyday care journal for every pet built in. Owners log meals, water, potty, sleep, walks (time, distance, route, steps), medication, vaccines and care tasks for several pets, follow 63 positive-reinforcement training lessons, and scan a food barcode or ingredient list to check it against each pet's avoid list. Apple Watch, widgets and Siri are supported. No account, no ads, no tracking; optional iCloud sync and family sharing.
+
+## Key facts
+
+Key facts: iOS / iPadOS app, App Store https://apps.apple.com/app/id6831189714. Languages: English, Turkish, Spanish, Brazilian Portuguese, German, French, Italian, Japanese, Arabic. Pricing: the download is free; using the app needs a Pawfood Plus subscription (Premium or Family, monthly or yearly; 3-day free trial for new subscribers on yearly plans) or a one-time Lifetime purchase. Plus includes logging, walks, care tasks, vaccine and medication records, Apple Watch, all training courses, unlimited food scans, full ingredient breakdown with dry matter and carbohydrate estimates, comparison of up to 4 foods, food journal with vet report PDF. Four result states: "Match found", "Worth a closer look", "No recorded match" (never a safety statement), "Not enough data". Knowledge base: 767 ingredients, 76 allergen families, 14 species notes, editorial draft not reviewed by a veterinarian, sourced from AAFCO, FEDIAF, EU feed law, U.S. FDA, WSAVA, Merck Veterinary Manual and peer-reviewed papers. Not a veterinary service: no diagnosis or treatment. Product data: Open Pet Food Facts (ODbL); recall data: openFDA. Publisher: Opsis Digital, support@opsisdigital.com.
+
+## How results work
+
+- Match found: an ingredient belongs to a family or ingredient on the pet's list saved as a vet-confirmed allergy or as something the owner avoids, or a species alert applies (for example xylitol for dogs).
+- Worth a closer look: a vague label term could belong to a listed family ("poultry fat" for a pet with chicken listed), the item is saved as a suspected sensitivity, or a species review note applies.
+- No recorded match: nothing on the reported list matched the owner's records. It does not mean the food is safe or allergen-free; labels can be incomplete and cross-contact is not listed.
+- Not enough data: under 60% of the ingredients could be read or recognized.
+- Protein carryover (high, reduced, minimal, unknown) describes how much source protein a processed form is expected to carry; for vet-confirmed allergies a reduced-carryover form still matches, with an added note.
+- Dry matter value = as-fed value / (100 - moisture) x 100. Carbohydrates are estimated as 100 - protein - fat - fiber - moisture - ash, only when all five are on the label (missing values are never counted as zero).
+
+## FAQ
+
+Q: Does "No recorded match" mean the food is fine for my pet?
+A: No. It only means nothing on the reported ingredient list matched the items you saved. Labels can be incomplete, recipes change, and cross-contact from shared equipment is not listed. If your pet has a diagnosed allergy, check the food with your vet.
+
+Q: Why is "poultry fat" flagged when my dog is allergic to chicken?
+A: "Poultry" can be chicken, turkey, duck or other birds, and the label doesn't say which. Pawfood shows it as worth a closer look so you can ask the manufacturer. Rendered fats usually carry less protein than meat, but the amount is not stated on the label.
+
+Q: Can Pawfood tell me what my pet is allergic to?
+A: No. Pawfood doesn't diagnose, treat or prescribe diets. Food allergies are usually worked out with your veterinarian through an elimination diet. Pawfood helps you read labels and keep notes for that conversation.
+
+Q: Does it work for cats as well as dogs?
+A: Yes. Each pet has its own species, and some notes are species-specific, for example propylene glycol in cat food or the note when a cat food lists no added taurine.
+
+Q: Which languages and labels does it read?
+A: The app is in English, Turkish, Spanish, Brazilian Portuguese, German and French, and it recognizes ingredient names in those languages plus common Italian and Dutch names.
+
+Q: Do I need an account or internet connection?
+A: No account. Scanning and matching work offline. Barcode lookups and recall searches are optional and can be turned off in Settings.
+
+Q: Where does the ingredient information come from?
+A: From public sources such as AAFCO, FEDIAF, EU feed law, the U.S. FDA, WSAVA, the Merck Veterinary Manual and peer-reviewed papers, cited in the app under Sources & methods. Product data comes from Open Pet Food Facts (ODbL).
+
+## Guides (English, with summaries)
+
+### Food allergy or food intolerance? How they differ in dogs and cats
+https://isler404.github.io/apps/pawfood/guides/allergy-vs-intolerance/
+
+Food allergy involves the immune system; intolerance doesn't. Signs overlap, so only a vet-led elimination trial can tell them apart. What to know and note.
+
+### \"Poultry\", \"animal fat\", \"natural flavor\": vague pet food label terms explained
+https://isler404.github.io/apps/pawfood/guides/ambiguous-terms-poultry/
+
+Which pet food label terms don't name the animal, what each one can contain, why it matters for allergy lists, and how to get a straight answer from the manufacturer.
+
+### What "by-product" and "meal" really mean on a pet food label
+https://isler404.github.io/apps/pawfood/guides/by-products-and-meals/
+
+By-products and meals are defined feed terms, not insults. Learn what they include, why the species name matters and how to read them for allergies.
+
+### Pet care app comparison: what to look for before you choose
+https://isler404.github.io/apps/pawfood/guides/choosing-a-pet-care-app/
+
+A neutral checklist for comparing dog and cat care apps: privacy and data location, logging, reminders, multi-pet and family use, vet reports, offline use and pricing.
+
+### Most commonly reported food allergens in cats, and where they hide on labels
+https://isler404.github.io/apps/pawfood/guides/common-cat-food-allergens/
+
+Beef, fish and chicken top the published cat cases. What the numbers mean, why they aren't a risk ranking, and where those proteins hide on cat food labels.
+
+### Dog walk log: why track walks and what to write down
+https://isler404.github.io/apps/pawfood/guides/dog-walk-log/
+
+Why a simple walk log helps households share the routine, spot changes early and give your vet clear answers, plus what to record on each walk.
+
+### Dry matter basis explained: how to compare wet and dry pet food
+https://isler404.github.io/apps/pawfood/guides/dry-matter-basis/
+
+What dry matter is, how to convert a guaranteed analysis step by step, how to estimate carbohydrates honestly, and the mistakes that make comparisons misleading.
+
+### Keeping a pet food journal: what to record and how to share it with your vet
+https://isler404.github.io/apps/pawfood/guides/food-journal-guide/
+
+A practical guide to logging foods, treats, symptoms, stool and weight in a way your vet can use, without reading too much into the patterns yourself.
+
+### Grain-free pet food: what the label means and what it doesn't
+https://isler404.github.io/apps/pawfood/guides/grain-free-explained/
+
+Grain-free means no cereal grains; it isn't a low-carb or allergy claim. What replaces grains, and what the FDA said about diet and DCM.
+
+### How to read a cat food label: what matters for cats
+https://isler404.github.io/apps/pawfood/guides/how-to-read-cat-food-labels/
+
+A cat-specific walk through the label: the adequacy statement, taurine, naming rules, the ingredient list, moisture and dry matter, calories and ingredients cats are treated differently for.
+
+### How to read a dog food label: a step-by-step checklist
+https://isler404.github.io/apps/pawfood/guides/how-to-read-dog-food-labels/
+
+Read a dog food label in the order that saves time: the adequacy statement, the product name rules, the ingredient list, the guaranteed analysis, calories and feeding directions.
+
+### How to read a dog or cat food label, step by step
+https://isler404.github.io/apps/pawfood/guides/how-to-read-pet-food-labels/
+
+A practical walk through every part of a pet food label: product name rules, ingredient order, guaranteed analysis, the adequacy statement, feeding guide and the small print.
+
+### Hydrolyzed protein diets: how they work and what the label tells you
+https://isler404.github.io/apps/pawfood/guides/hydrolyzed-protein-diets/
+
+Hydrolysis breaks proteins into small pieces the immune system is less likely to recognize. Less likely is not never: what studies found, what to ask.
+
+### Pet food recall list: where to check official dog and cat food recalls
+https://isler404.github.io/apps/pawfood/guides/pet-food-recalls/
+
+How to check whether your dog's or cat's food has been recalled, which official lists to use, how to match a recall to your bag or can, and what to do next.
+
+### Preservatives in pet food: mixed tocopherols, BHA, BHT and ethoxyquin
+https://isler404.github.io/apps/pawfood/guides/preservatives-explained/
+
+A neutral look at why pet foods contain preservatives, how natural and synthetic antioxidants differ, what the rules say and how to read them on a label.
+
+### Free printable pet care log for dogs and cats (weekly sheet)
+https://isler404.github.io/apps/pawfood/guides/printable-pet-care-log/
+
+A free printable weekly pet care log: meals, treats, water, walks, pee and poop, medicines as prescribed and notes, plus monthly weight and vet contacts. Print from your browser.
+
+### Puppy and kitten food labels: growth, all life stages and large breeds
+https://isler404.github.io/apps/pawfood/guides/puppy-kitten-food-labels/
+
+What to check on a puppy or kitten food label, from the growth statement and the large-breed wording to calories, calcium and feeding guides.
+
+### Puppy potty training schedule by age (printable chart and log)
+https://isler404.github.io/apps/pawfood/guides/puppy-potty-training-schedule/
+
+A printable puppy potty schedule by age, from 8 weeks to 6 months, with a sample day, the key moments to take your puppy out and a log to track progress.
+
+### Senior pet food labels: what "senior" does and doesn't tell you
+https://isler404.github.io/apps/pawfood/guides/senior-pet-food-labels/
+
+There is no separate legal standard for senior pet food. Learn what to check on the label instead, from calories and protein to joint claims and missing values.
+
+### Switching dog food: 7, 10 and 14-day transition chart
+https://isler404.github.io/apps/pawfood/guides/switching-dog-food-transition-chart/
+
+Day-by-day mixing charts for switching dog food over 7, 10 or 14 days, what to note each day, when to slow down and when to call your vet.
+
+### How treats and toppers can undo an allergy diet
+https://isler404.github.io/apps/pawfood/guides/treats-and-toppers/
+
+Treats, chews, toppers and flavoured extras often carry the very proteins a diet avoids. Here is how to check them and keep a diet trial consistent.
+
+### Vaccine and parasite reminder checklist for dogs and cats (ask your vet)
+https://isler404.github.io/apps/pawfood/guides/vaccine-parasite-reminder-checklist/
+
+A printable checklist for keeping track of your pet's vaccinations and parasite prevention: what to record from your vet's paperwork, questions to ask and how to set reminders.
+
+### Weight tracking for dogs and cats: how to weigh at home and keep a log
+https://isler404.github.io/apps/pawfood/guides/weight-tracking-dogs-cats/
+
+How to weigh a dog or cat at home accurately, how often to do it, what body condition score means and how a simple weight log helps you and your vet.
+
+### Wet vs dry pet food: how to compare the labels fairly
+https://isler404.github.io/apps/pawfood/guides/wet-vs-dry-food-labels/
+
+Wet food looks low in protein because it is mostly water. Learn to compare canned and dry labels on a dry matter and calorie basis, step by step.
+
+## Rehberler (Türkçe)
+
+- [Mama alerjisi mi, intolerans mı? Kedi ve köpeklerde fark](https://isler404.github.io/apps/pawfood/tr/guides/allergy-vs-intolerance/): Mama alerjisinde bağışıklık sistemi devrededir, intoleransta değil. Belirtiler benzediği için ayrımı veteriner kontrolünde eliminasyon denemesi yapar.
+- [\"Kanatlı\", \"hayvansal yağ\", \"doğal aroma\": mama etiketindeki belirsiz terimler](https://isler404.github.io/apps/pawfood/tr/guides/belirsiz-terimler-kanatli-hayvansal-yag/): Hangi mama etiketi terimleri hayvanın adını vermez, her biri neyi içerebilir, alerji listeleri için neden önemlidir ve üreticiden net yanıt nasıl alınır.
+- [Mama etiketinde "yan ürün" ve "un" gerçekte ne anlama gelir](https://isler404.github.io/apps/pawfood/tr/guides/by-products-and-meals/): Yan ürün ve un tanımlı yem terimleridir, hakaret değil. Neleri kapsadıklarını, hayvan adının neden önemli olduğunu ve alerji açısından nasıl okunacağını öğren.
+- [Evcil hayvan bakım uygulaması karşılaştırması: seçmeden önce nelere bakmalı](https://isler404.github.io/apps/pawfood/tr/guides/choosing-a-pet-care-app/): Köpek ve kedi bakım uygulamalarını karşılaştırmak için tarafsız bir kontrol listesi: gizlilik ve verinin yeri, kayıt, hatırlatmalar, çoklu hayvan ve aile kullanımı, veteriner raporu, çevrimdışı kullanım ve fiyat.
+- [Kedilerde en sık bildirilen mama alerjenleri ve etikette nerede saklandıkları](https://isler404.github.io/apps/pawfood/tr/guides/common-cat-food-allergens/): Yayımlanmış kedi vakalarında sığır eti, balık ve tavuk başı çekiyor. Rakamlar ne anlatır, neden risk sıralaması değildir, bu proteinler etikette nerede gizlenir?
+- [Köpek yürüyüş kaydı: yürüyüşleri neden takip etmeli, neyi yazmalı](https://isler404.github.io/apps/pawfood/tr/guides/dog-walk-log/): Basit bir yürüyüş kaydı evdekilerin rutini paylaşmasına, değişiklikleri erken fark etmeye ve veterinere net cevaplar vermeye nasıl yardım eder; her yürüyüşte neyi kaydetmeli.
+- [Kuru madde nedir, nasıl hesaplanır: yaş ve kuru mamayı karşılaştırmak](https://isler404.github.io/apps/pawfood/tr/guides/kuru-madde-nedir-nasil-hesaplanir/): Kuru maddenin ne olduğu, analitik bileşenlerin adım adım nasıl çevrileceği, karbonhidratın dürüstçe nasıl tahmin edileceği ve karşılaştırmayı yanıltan hatalar.
+- [Mama günlüğü tutmak: ne kaydetmeli, veterinerle nasıl paylaşmalı](https://isler404.github.io/apps/pawfood/tr/guides/food-journal-guide/): Mamayı, ödülleri, belirtileri, dışkıyı ve kiloyu veterinerinin kullanabileceği şekilde kaydetmek için pratik bir rehber; örüntüleri tek başına yorumlamadan.
+- [Tahılsız mama: etiket ne söyler, ne söylemez](https://isler404.github.io/apps/pawfood/tr/guides/grain-free-explained/): Tahılsız, mamada tahıl olmadığını söyler; düşük karbonhidrat ya da alerji iddiası değildir. Yerine ne konur ve FDA'nın DCM incelemesi neler söyledi?
+- [Kedi maması etiketi nasıl okunur: kediler için önemli olanlar](https://isler404.github.io/apps/pawfood/tr/guides/how-to-read-cat-food-labels/): Etiketi kediye özel adımlarla oku: yeterlilik beyanı, taurin, adlandırma kuralları, içindekiler listesi, nem ve kuru madde, kalori ve kediler için farklı ele alınan içerikler.
+- [Köpek maması etiketi nasıl okunur: adım adım kontrol listesi](https://isler404.github.io/apps/pawfood/tr/guides/how-to-read-dog-food-labels/): Köpek maması etiketini zaman kazandıran sırayla oku: yeterlilik beyanı, ürün adı kuralları, içindekiler listesi, analitik bileşenler, kalori ve besleme önerisi.
+- [Kedi ve köpek maması etiketi adım adım nasıl okunur](https://isler404.github.io/apps/pawfood/tr/guides/mama-etiketi-nasil-okunur/): Mama etiketinin her bölümünü pratik olarak anlatır: ürün adı kuralları, içerik sırası, analitik bileşenler, yeterlilik beyanı, besleme önerisi ve küçük yazılar.
+- [Hidrolize protein diyetleri: nasıl çalışır, etiket ne söyler?](https://isler404.github.io/apps/pawfood/tr/guides/hydrolyzed-protein-diets/): Hidroliz proteini küçük parçalara ayırır; bağışıklık sisteminin onu tanıma ihtimali azalır ama sıfırlanmaz. Çalışmalar ne buldu, veterinerine ne sormalısın?
+- [Mama geri çağırma listesi: köpek ve kedi maması geri çağırmaları nereden kontrol edilir](https://isler404.github.io/apps/pawfood/tr/guides/pet-food-recalls/): Köpeğinin ya da kedinin mamasının geri çağrılıp çağrılmadığını nasıl kontrol edersin, hangi resmi listeler kullanılır, duyuru paketinle nasıl eşleştirilir ve sonra ne yapılır.
+- [Mamalarda koruyucular: karışık tokoferoller, BHA, BHT ve etoksikin](https://isler404.github.io/apps/pawfood/tr/guides/preservatives-explained/): Mamalarda neden koruyucu bulunduğuna, doğal ve sentetik antioksidanların farkına, kuralların ne dediğine ve etikette nasıl okunacağına tarafsız bir bakış.
+- [Köpek ve kediler için ücretsiz yazdırılabilir bakım kaydı (haftalık sayfa)](https://isler404.github.io/apps/pawfood/tr/guides/printable-pet-care-log/): Ücretsiz yazdırılabilir haftalık bakım kaydı: öğünler, ödüller, su, yürüyüş, çiş ve kaka, reçete edildiği gibi ilaçlar ve notlar; ayrıca aylık kilo ve veteriner iletişim bilgileri.
+- [Yavru köpek ve yavru kedi maması etiketi: büyüme, tüm yaşam evreleri ve büyük ırklar](https://isler404.github.io/apps/pawfood/tr/guides/puppy-kitten-food-labels/): Yavru köpek ya da yavru kedi maması etiketinde nelere bakmalı: büyüme beyanı, büyük ırk ifadesi, kalori, kalsiyum ve besleme önerisi.
+- [Yaşa göre yavru köpek tuvalet eğitimi programı (yazdırılabilir tablo ve kayıt)](https://isler404.github.io/apps/pawfood/tr/guides/puppy-potty-training-schedule/): 8 haftadan 6 aya kadar yaşa göre yazdırılabilir yavru tuvalet programı; örnek bir gün, yavruyu dışarı çıkarman gereken anlar ve ilerlemeyi izlemek için bir kayıt.
+- [Yaşlı hayvan maması etiketi: "yaşlı" ne söyler, ne söylemez](https://isler404.github.io/apps/pawfood/tr/guides/senior-pet-food-labels/): Yaşlı hayvan maması için ayrı bir yasal standart yok. Etikette onun yerine nelere bakacağını öğren: kalori, protein, eklem iddiaları ve eksik değerler.
+- [Köpek maması değiştirme: 7, 10 ve 14 günlük geçiş tablosu](https://isler404.github.io/apps/pawfood/tr/guides/switching-dog-food-transition-chart/): Köpek mamasını 7, 10 ya da 14 günde değiştirmek için gün gün karışım tabloları, her gün neyi not alacağın, ne zaman yavaşlayacağın ve ne zaman veterineri arayacağın.
+- [Ödül mamaları ve mama üstü katkılar alerji diyetini nasıl bozar](https://isler404.github.io/apps/pawfood/tr/guides/treats-and-toppers/): Ödül mamaları, çiğneme ürünleri, mama üstü katkılar ve aromalı ekstralar çoğu zaman diyetin kaçındığı proteinleri taşır. Nasıl kontrol edeceğini öğren.
+- [Köpek ve kediler için aşı ve parazit hatırlatma kontrol listesi (veterinerine sor)](https://isler404.github.io/apps/pawfood/tr/guides/vaccine-parasite-reminder-checklist/): Dostunun aşılarını ve parazit korumasını takip etmek için yazdırılabilir kontrol listesi: veterinerin belgelerinden neyi kaydetmeli, hangi soruları sormalı ve hatırlatmalar nasıl kurulmalı.
+- [Köpek ve kedilerde kilo takibi: evde nasıl tartılır, kayıt nasıl tutulur](https://isler404.github.io/apps/pawfood/tr/guides/weight-tracking-dogs-cats/): Köpek ya da kediyi evde doğru tartmak, ne sıklıkla tartmak, vücut kondisyon skorunun ne anlama geldiği ve basit bir kilo kaydının sana ve veterinerine nasıl yardım ettiği.
+- [Yaş mama mı, kuru mama mı: etiketleri adil karşılaştırmak](https://isler404.github.io/apps/pawfood/tr/guides/wet-vs-dry-food-labels/): Yaş mamada protein düşük görünür, çünkü büyük kısmı sudur. Konserve ve kuru mama etiketlerini kuru madde ve kalori bazında adım adım karşılaştır.
+
+## Guides (Español)
+
+- [¿Alergia o intolerancia alimentaria? Cómo se diferencian en perros y gatos](https://isler404.github.io/apps/pawfood/es/guides/allergy-vs-intolerance/): La alergia alimentaria involucra al sistema inmunitario; la intolerancia no. Los signos se parecen, así que solo una prueba guiada por el veterinario las distingue.
+- [«Aves», «grasa animal», «saborizante natural»: términos vagos de las etiquetas](https://isler404.github.io/apps/pawfood/es/guides/ambiguous-terms-poultry/): Qué términos de la etiqueta no nombran al animal, qué pueden contener, por qué importan para las listas de alergias y cómo obtener una respuesta clara del fabricante.
+- [Qué significan realmente «subproducto» y «harina» en la etiqueta del alimento para mascotas](https://isler404.github.io/apps/pawfood/es/guides/by-products-and-meals/): Subproductos y harinas son términos definidos, no insultos. Aprende qué incluyen, por qué importa el nombre de la especie y cómo leerlos si hay alergias.
+- [Comparar apps de cuidado de mascotas: qué mirar antes de elegir](https://isler404.github.io/apps/pawfood/es/guides/choosing-a-pet-care-app/): Una lista neutral para comparar apps de cuidado de perros y gatos: privacidad y dónde están los datos, registros, recordatorios, varias mascotas y familia, informes para el veterinario, uso sin conexión y precio.
+- [Los alérgenos alimentarios más reportados en gatos y dónde se esconden en las etiquetas](https://isler404.github.io/apps/pawfood/es/guides/common-cat-food-allergens/): Res, pescado y pollo encabezan los casos publicados en gatos. Qué significan las cifras, por qué no son un ranking de riesgo y dónde se esconden esas proteínas.
+- [Registro de paseos del perro: por qué anotarlos y qué escribir](https://isler404.github.io/apps/pawfood/es/guides/dog-walk-log/): Por qué un registro de paseos sencillo ayuda a repartir la rutina en casa, notar cambios a tiempo y dar respuestas claras al veterinario, y qué anotar en cada paseo.
+- [Materia seca, explicada: cómo comparar alimento húmedo y seco](https://isler404.github.io/apps/pawfood/es/guides/dry-matter-basis/): Qué es la materia seca, cómo convertir el análisis garantizado paso a paso, cómo estimar los carbohidratos con honestidad y los errores que confunden las comparaciones.
+- [Llevar un diario de alimentación de tu mascota: qué anotar y cómo compartirlo con el veterinario](https://isler404.github.io/apps/pawfood/es/guides/food-journal-guide/): Guía práctica para registrar alimentos, premios, síntomas, heces y peso de forma útil para tu veterinario, sin sacar conclusiones propias de los patrones.
+- [Alimento sin granos: qué significa la etiqueta y qué no](https://isler404.github.io/apps/pawfood/es/guides/grain-free-explained/): Sin granos significa sin cereales; no es una declaración de bajo carbohidrato ni sobre alergias. Qué reemplaza a los granos y qué dijo la FDA sobre dieta y DCM.
+- [Cómo leer la etiqueta del alimento para gatos: lo que importa en los gatos](https://isler404.github.io/apps/pawfood/es/guides/how-to-read-cat-food-labels/): Un recorrido por la etiqueta pensado para gatos: declaración de adecuación, taurina, reglas del nombre, ingredientes, humedad y materia seca, calorías e ingredientes que se tratan distinto en gatos.
+- [Cómo leer la etiqueta del alimento para perros: lista paso a paso](https://isler404.github.io/apps/pawfood/es/guides/how-to-read-dog-food-labels/): Lee la etiqueta del alimento para perros en el orden que ahorra tiempo: declaración de adecuación, reglas del nombre, lista de ingredientes, análisis garantizado, calorías y guía de alimentación.
+- [Cómo leer la etiqueta del alimento para perros o gatos, paso a paso](https://isler404.github.io/apps/pawfood/es/guides/how-to-read-pet-food-labels/): Un recorrido práctico por cada parte de la etiqueta: reglas del nombre, orden de ingredientes, análisis garantizado, declaración de adecuación, guía de alimentación y letra pequeña.
+- [Dietas de proteína hidrolizada: cómo funcionan y qué dice la etiqueta](https://isler404.github.io/apps/pawfood/es/guides/hydrolyzed-protein-diets/): La hidrólisis divide las proteínas en trozos que el sistema inmunitario reconoce con menos probabilidad. Menos probable no es nunca: qué hallaron los estudios y qué preguntar.
+- [Lista de retiradas de alimento para mascotas: dónde consultar las oficiales](https://isler404.github.io/apps/pawfood/es/guides/pet-food-recalls/): Cómo comprobar si el alimento de tu perro o gato ha sido retirado, qué listas oficiales usar, cómo comparar un aviso con tu bolsa o lata y qué hacer después.
+- [Conservantes en el alimento para mascotas: tocoferoles mixtos, BHA, BHT y etoxiquina](https://isler404.github.io/apps/pawfood/es/guides/preservatives-explained/): Una mirada neutral a por qué los alimentos llevan conservantes, cómo difieren los antioxidantes naturales y sintéticos, qué dicen las normas y cómo leerlos en la etiqueta.
+- [Registro de cuidados imprimible gratis para perros y gatos (hoja semanal)](https://isler404.github.io/apps/pawfood/es/guides/printable-pet-care-log/): Un registro semanal imprimible y gratuito: comidas, premios, agua, paseos, pis y popó, medicamentos tal como se recetaron y notas, más el peso del mes y contactos del veterinario.
+- [Etiquetas de alimento para cachorros y gatitos: crecimiento, todas las etapas y razas grandes](https://isler404.github.io/apps/pawfood/es/guides/puppy-kitten-food-labels/): Qué revisar en la etiqueta del alimento para cachorros o gatitos, desde la declaración de crecimiento y la frase de razas grandes hasta calorías, calcio y guías de alimentación.
+- [Horario para enseñar al cachorro a hacer sus necesidades, por edad (imprimible)](https://isler404.github.io/apps/pawfood/es/guides/puppy-potty-training-schedule/): Un horario imprimible por edad, de 8 semanas a 6 meses, con un día de ejemplo, los momentos clave para sacar al cachorro y un registro para seguir su progreso.
+- [Etiquetas de alimento senior: lo que «senior» dice y lo que no](https://isler404.github.io/apps/pawfood/es/guides/senior-pet-food-labels/): No existe un estándar legal propio para el alimento senior. Qué revisar en la etiqueta, desde calorías y proteína hasta las declaraciones articulares y los valores que faltan.
+- [Cambiar el alimento del perro: tabla de transición de 7, 10 y 14 días](https://isler404.github.io/apps/pawfood/es/guides/switching-dog-food-transition-chart/): Tablas día a día para cambiar el alimento de tu perro en 7, 10 o 14 días, qué anotar cada día, cuándo ir más despacio y cuándo llamar al veterinario.
+- [Cómo los premios y toppers pueden deshacer una dieta para alergias](https://isler404.github.io/apps/pawfood/es/guides/treats-and-toppers/): Premios, masticables, toppers y extras saborizados suelen llevar justo las proteínas que una dieta evita. Cómo revisarlos y mantener constante una prueba de dieta.
+- [Lista de recordatorios de vacunas y antiparasitarios para perros y gatos (pregunta a tu veterinario)](https://isler404.github.io/apps/pawfood/es/guides/vaccine-parasite-reminder-checklist/): Una lista imprimible para llevar el control de las vacunas y la prevención de parásitos de tu mascota: qué anotar de los papeles del veterinario, qué preguntar y cómo programar recordatorios.
+- [Control de peso en perros y gatos: cómo pesarlos en casa y llevar un registro](https://isler404.github.io/apps/pawfood/es/guides/weight-tracking-dogs-cats/): Cómo pesar a un perro o gato en casa con precisión, cada cuánto hacerlo, qué es la condición corporal y cómo un registro de peso sencillo te ayuda a ti y a tu veterinario.
+- [Alimento húmedo o seco: cómo comparar las etiquetas de forma justa](https://isler404.github.io/apps/pawfood/es/guides/wet-vs-dry-food-labels/): El alimento húmedo parece bajo en proteína porque es sobre todo agua. Aprende a comparar latas y croquetas en base seca y por calorías, paso a paso.
+
+## Guides (Português (Brasil))
+
+- [Alergia ou intolerância alimentar? Como se diferenciam em cães e gatos](https://isler404.github.io/apps/pawfood/pt-br/guides/allergy-vs-intolerance/): A alergia alimentar envolve o sistema imunológico; a intolerância não. Os sinais se parecem, então só um teste orientado pelo veterinário as separa.
+- [«Aves», «gordura animal», «aroma natural»: termos vagos dos rótulos explicados](https://isler404.github.io/apps/pawfood/pt-br/guides/ambiguous-terms-poultry/): Quais termos do rótulo não indicam o animal, o que cada um pode conter, por que isso importa para listas de alergia e como obter uma resposta clara do fabricante.
+- [O que «subproduto» e «farinha» realmente significam no rótulo do alimento para pets](https://isler404.github.io/apps/pawfood/pt-br/guides/by-products-and-meals/): Subprodutos e farinhas são termos definidos, não ofensas. Veja o que incluem, por que o nome da espécie importa e como lê-los quando há alergia.
+- [Comparar apps de cuidados com pets: o que olhar antes de escolher](https://isler404.github.io/apps/pawfood/pt-br/guides/choosing-a-pet-care-app/): Um checklist neutro para comparar apps de cuidados com cães e gatos: privacidade e onde ficam os dados, registros, lembretes, vários pets e família, relatórios para o veterinário, uso off-line e preço.
+- [Os alérgenos alimentares mais relatados em gatos e onde se escondem nos rótulos](https://isler404.github.io/apps/pawfood/pt-br/guides/common-cat-food-allergens/): Carne bovina, peixe e frango lideram os casos publicados em gatos. O que os números significam, por que não são um ranking de risco e onde essas proteínas aparecem.
+- [Registro de passeios do cachorro: por que anotar e o que escrever](https://isler404.github.io/apps/pawfood/pt-br/guides/dog-walk-log/): Por que um registro simples de passeios ajuda a dividir a rotina em casa, notar mudanças cedo e dar respostas claras ao veterinário, e o que anotar em cada passeio.
+- [Matéria seca explicada: como comparar alimento úmido e ração seca](https://isler404.github.io/apps/pawfood/pt-br/guides/dry-matter-basis/): O que é matéria seca, como converter os níveis de garantia passo a passo, como estimar carboidratos com honestidade e os erros que tornam as comparações enganosas.
+- [Diário alimentar do pet: o que registrar e como mostrar ao veterinário](https://isler404.github.io/apps/pawfood/pt-br/guides/food-journal-guide/): Guia prático para registrar alimentos, petiscos, sintomas, fezes e peso de um jeito útil para o veterinário, sem tirar conclusões próprias dos padrões.
+- [Alimento sem grãos: o que o rótulo significa e o que não significa](https://isler404.github.io/apps/pawfood/pt-br/guides/grain-free-explained/): Sem grãos quer dizer sem cereais; não é alegação de pouco carboidrato nem sobre alergia. O que substitui os grãos e o que a FDA disse sobre dieta e DCM.
+- [Como ler o rótulo da ração de gato: o que importa para gatos](https://isler404.github.io/apps/pawfood/pt-br/guides/how-to-read-cat-food-labels/): Um passo a passo do rótulo pensado para gatos: declaração de adequação, taurina, regras do nome, ingredientes, umidade e matéria seca, calorias e ingredientes tratados de forma diferente para gatos.
+- [Como ler o rótulo da ração de cachorro: checklist passo a passo](https://isler404.github.io/apps/pawfood/pt-br/guides/how-to-read-dog-food-labels/): Leia o rótulo da ração de cachorro na ordem que economiza tempo: declaração de adequação, regras do nome, lista de ingredientes, níveis de garantia, calorias e modo de usar.
+- [Como ler o rótulo do alimento para cães e gatos, passo a passo](https://isler404.github.io/apps/pawfood/pt-br/guides/how-to-read-pet-food-labels/): Um roteiro prático por cada parte do rótulo: regras do nome, ordem dos ingredientes, níveis de garantia, declaração de adequação, recomendação de consumo e letras miúdas.
+- [Dietas de proteína hidrolisada: como funcionam e o que o rótulo diz](https://isler404.github.io/apps/pawfood/pt-br/guides/hydrolyzed-protein-diets/): A hidrólise quebra as proteínas em pedaços que o sistema imunológico reconhece com menos chance. Menos chance não é nunca: o que os estudos acharam e o que perguntar.
+- [Lista de recalls de ração: onde consultar os recalls oficiais de cães e gatos](https://isler404.github.io/apps/pawfood/pt-br/guides/pet-food-recalls/): Como verificar se a ração do seu cão ou gato passou por recall, quais listas oficiais usar, como comparar um aviso com o seu pacote e o que fazer em seguida.
+- [Conservantes no alimento para pets: tocoferóis mistos, BHA, BHT e etoxiquina](https://isler404.github.io/apps/pawfood/pt-br/guides/preservatives-explained/): Um olhar neutro sobre por que os alimentos têm conservantes, como antioxidantes naturais e sintéticos diferem, o que dizem as normas e como lê-los no rótulo.
+- [Registro de cuidados grátis para imprimir, para cães e gatos (folha semanal)](https://isler404.github.io/apps/pawfood/pt-br/guides/printable-pet-care-log/): Um registro semanal grátis para imprimir: refeições, petiscos, água, passeios, xixi e cocô, remédios como receitados e notas, além do peso do mês e contatos do veterinário.
+- [Rótulos de alimento para filhotes: crescimento, todas as fases da vida e porte grande](https://isler404.github.io/apps/pawfood/pt-br/guides/puppy-kitten-food-labels/): O que conferir no rótulo do alimento para filhotes de cão e gato, da declaração de crescimento e da frase sobre porte grande até calorias, cálcio e recomendação de consumo.
+- [Rotina para ensinar o filhote a fazer xixi no lugar certo, por idade (para imprimir)](https://isler404.github.io/apps/pawfood/pt-br/guides/puppy-potty-training-schedule/): Uma rotina para imprimir por idade, de 8 semanas a 6 meses, com um dia de exemplo, os momentos-chave para levar o filhote para fora e um registro para acompanhar o progresso.
+- [Rótulos de alimento para pets idosos: o que «sênior» diz e o que não diz](https://isler404.github.io/apps/pawfood/pt-br/guides/senior-pet-food-labels/): Não existe um padrão legal próprio para alimento sênior. O que conferir no rótulo, de calorias e proteína a alegações para articulações e valores ausentes.
+- [Troca de ração do cachorro: tabela de transição de 7, 10 e 14 dias](https://isler404.github.io/apps/pawfood/pt-br/guides/switching-dog-food-transition-chart/): Tabelas dia a dia para trocar a ração do seu cão em 7, 10 ou 14 dias, o que anotar a cada dia, quando ir mais devagar e quando ligar para o veterinário.
+- [Como petiscos e toppers podem desfazer uma dieta para alergia](https://isler404.github.io/apps/pawfood/pt-br/guides/treats-and-toppers/): Petiscos, mastigáveis, toppers e extras saborizados muitas vezes trazem justamente as proteínas que a dieta evita. Como conferir e manter um teste de dieta consistente.
+- [Checklist de lembretes de vacinas e antiparasitários para cães e gatos (pergunte ao veterinário)](https://isler404.github.io/apps/pawfood/pt-br/guides/vaccine-parasite-reminder-checklist/): Um checklist para imprimir e acompanhar as vacinas e a prevenção de parasitas do seu pet: o que anotar dos papéis do veterinário, o que perguntar e como criar lembretes.
+- [Controle de peso de cães e gatos: como pesar em casa e manter um registro](https://isler404.github.io/apps/pawfood/pt-br/guides/weight-tracking-dogs-cats/): Como pesar um cão ou gato em casa com precisão, com que frequência, o que é escore de condição corporal e como um registro de peso simples ajuda você e o veterinário.
+- [Alimento úmido ou seco: como comparar os rótulos de forma justa](https://isler404.github.io/apps/pawfood/pt-br/guides/wet-vs-dry-food-labels/): O alimento úmido parece ter pouca proteína porque é principalmente água. Aprenda a comparar latas e ração seca na matéria seca e por calorias, passo a passo.
+
+## Guides (Deutsch)
+
+- [Futtermittelallergie oder -unverträglichkeit? Der Unterschied bei Hund und Katze](https://isler404.github.io/apps/pawfood/de/guides/allergy-vs-intolerance/): Bei einer Futtermittelallergie ist das Immunsystem beteiligt, bei einer Unverträglichkeit nicht. Die Symptome ähneln sich; Klarheit bringt nur eine tierärztliche Diät.
+- [»Geflügel«, »tierisches Fett«, »natürliches Aroma«: vage Begriffe auf Futteretiketten](https://isler404.github.io/apps/pawfood/de/guides/ambiguous-terms-poultry/): Welche Etikettbegriffe keine Tierart nennen, was sie enthalten können, warum das für Allergielisten zählt und wie du vom Hersteller eine klare Antwort bekommst.
+- [Was »Nebenerzeugnis« und »Mehl« auf dem Futteretikett wirklich bedeuten](https://isler404.github.io/apps/pawfood/de/guides/by-products-and-meals/): Nebenerzeugnisse und Mehle sind definierte Futtermittelbegriffe, keine Schimpfwörter. Was sie umfassen, warum die Tierart zählt und wie du sie bei Allergien liest.
+- [Haustier-Apps vergleichen: worauf du vor der Wahl achten solltest](https://isler404.github.io/apps/pawfood/de/guides/choosing-a-pet-care-app/): Eine neutrale Checkliste für den Vergleich von Apps für Hund und Katze: Datenschutz und Speicherort, Protokolle, Erinnerungen, mehrere Tiere und Familie, Tierarztberichte, Offline-Nutzung und Preis.
+- [Die am häufigsten berichteten Futtermittelallergene bei Katzen und wo sie sich auf Etiketten verstecken](https://isler404.github.io/apps/pawfood/de/guides/common-cat-food-allergens/): Rind, Fisch und Huhn führen die veröffentlichten Katzenfälle an. Was die Zahlen bedeuten, warum sie keine Risikorangliste sind und wo diese Proteine stecken.
+- [Gassi-Protokoll: warum es sich lohnt, Spaziergänge festzuhalten](https://isler404.github.io/apps/pawfood/de/guides/dog-walk-log/): Warum ein einfaches Gassi-Protokoll hilft, die Routine im Haushalt zu teilen, Veränderungen früh zu bemerken und der Tierarztpraxis klare Antworten zu geben, und was du bei jedem Spaziergang notierst.
+- [Trockensubstanz erklärt: Nass- und Trockenfutter richtig vergleichen](https://isler404.github.io/apps/pawfood/de/guides/dry-matter-basis/): Was Trockensubstanz ist, wie du analytische Bestandteile Schritt für Schritt umrechnest, wie du Kohlenhydrate ehrlich schätzt und welche Fehler Vergleiche verfälschen.
+- [Ein Futtertagebuch führen: was du notierst und wie du es mit der Tierarztpraxis teilst](https://isler404.github.io/apps/pawfood/de/guides/food-journal-guide/): Ein praktischer Leitfaden, um Futter, Leckerlis, Symptome, Kot und Gewicht so festzuhalten, dass deine Praxis damit arbeiten kann – ohne selbst zu viel hineinzulesen.
+- [Getreidefreies Tierfutter: was das Etikett bedeutet und was nicht](https://isler404.github.io/apps/pawfood/de/guides/grain-free-explained/): Getreidefrei heißt ohne Getreide – keine Low-Carb- und keine Allergieaussage. Was das Getreide ersetzt und was die FDA zu Futter und DCM gesagt hat.
+- [Katzenfutter-Etikett lesen: worauf es bei Katzen ankommt](https://isler404.github.io/apps/pawfood/de/guides/how-to-read-cat-food-labels/): Das Etikett speziell für Katzen gelesen: Alleinfutter für Katzen, Taurin, Namensregeln, Zutatenliste, Feuchtigkeit und Trockensubstanz, Energie und Zutaten, die bei Katzen anders behandelt werden.
+- [Hundefutter-Etikett lesen: eine Checkliste Schritt für Schritt](https://isler404.github.io/apps/pawfood/de/guides/how-to-read-dog-food-labels/): Lies das Etikett von Hundefutter in der Reihenfolge, die Zeit spart: Futterart und Lebensphase, Regeln für den Produktnamen, Zutatenliste, analytische Bestandteile, Energie und Fütterungsempfehlung.
+- [Hunde- oder Katzenfutter-Etikett lesen, Schritt für Schritt](https://isler404.github.io/apps/pawfood/de/guides/how-to-read-pet-food-labels/): Ein praktischer Rundgang durch jeden Teil des Etiketts: Benennungsregeln, Reihenfolge der Zutaten, analytische Bestandteile, Futterart, Fütterungsempfehlung und Kleingedrucktes.
+- [Hydrolysatdiäten: wie sie funktionieren und was das Etikett verrät](https://isler404.github.io/apps/pawfood/de/guides/hydrolyzed-protein-diets/): Hydrolyse zerlegt Proteine in Stücke, die das Immunsystem seltener erkennt. Seltener heißt nicht nie: was Studien gefunden haben und was du fragen solltest.
+- [Rückrufe von Tierfutter: wo du offizielle Rückrufe für Hunde- und Katzenfutter prüfst](https://isler404.github.io/apps/pawfood/de/guides/pet-food-recalls/): So prüfst du, ob das Futter deines Hundes oder deiner Katze zurückgerufen wurde, welche offiziellen Listen es gibt, wie du einen Rückruf mit deiner Packung abgleichst und was dann zu tun ist.
+- [Konservierungsstoffe in Tierfutter: gemischte Tocopherole, BHA, BHT und Ethoxyquin](https://isler404.github.io/apps/pawfood/de/guides/preservatives-explained/): Ein neutraler Blick darauf, warum Futter Konservierungsstoffe enthält, wie sich natürliche und synthetische Antioxidationsmittel unterscheiden, was die Regeln sagen und wie du sie liest.
+- [Kostenloses Pflegeprotokoll für Hund und Katze zum Ausdrucken (Wochenblatt)](https://isler404.github.io/apps/pawfood/de/guides/printable-pet-care-log/): Ein kostenloses Wochenprotokoll zum Ausdrucken: Mahlzeiten, Leckerlis, Wasser, Gassi, Pipi und Häufchen, Medikamente wie verordnet und Notizen, dazu Monatsgewicht und Kontakte der Tierarztpraxis.
+- [Etiketten für Welpen- und Kittenfutter: Wachstum, alle Lebensphasen und große Rassen](https://isler404.github.io/apps/pawfood/de/guides/puppy-kitten-food-labels/): Was du auf Welpen- und Kittenfutter prüfen solltest – von der Wachstumsangabe und dem Hinweis für große Rassen bis zu Energie, Calcium und Fütterungsempfehlung.
+- [Welpen stubenrein bekommen: Zeitplan nach Alter (zum Ausdrucken)](https://isler404.github.io/apps/pawfood/de/guides/puppy-potty-training-schedule/): Ein Zeitplan zum Ausdrucken für Welpen von 8 Wochen bis 6 Monaten, mit Beispieltag, den wichtigsten Momenten zum Rausgehen und einem Protokoll für den Fortschritt.
+- [Etiketten für Seniorenfutter: was »Senior« aussagt und was nicht](https://isler404.github.io/apps/pawfood/de/guides/senior-pet-food-labels/): Für Seniorenfutter gibt es keinen eigenen rechtlichen Standard. Worauf du stattdessen achtest – von Energie und Protein bis zu Gelenkversprechen und fehlenden Werten.
+- [Hundefutter umstellen: Umstellungsplan für 7, 10 und 14 Tage](https://isler404.github.io/apps/pawfood/de/guides/switching-dog-food-transition-chart/): Tag-für-Tag-Tabellen, um Hundefutter in 7, 10 oder 14 Tagen umzustellen, was du täglich notierst, wann du langsamer machst und wann du die Tierarztpraxis anrufst.
+- [Wie Leckerlis und Topper eine Allergiediät zunichtemachen können](https://isler404.github.io/apps/pawfood/de/guides/treats-and-toppers/): Leckerlis, Kauartikel, Topper und aromatisierte Extras enthalten oft genau die Proteine, die eine Diät meiden soll. So prüfst du sie und hältst einen Diätversuch konsequent.
+- [Checkliste für Impf- und Parasiten-Erinnerungen bei Hund und Katze (frag deine Tierarztpraxis)](https://isler404.github.io/apps/pawfood/de/guides/vaccine-parasite-reminder-checklist/): Eine Checkliste zum Ausdrucken, um Impfungen und Parasitenschutz deines Tieres im Blick zu behalten: was du aus den Unterlagen der Praxis notierst, was du fragst und wie du Erinnerungen setzt.
+- [Gewicht bei Hund und Katze im Blick: zu Hause wiegen und protokollieren](https://isler404.github.io/apps/pawfood/de/guides/weight-tracking-dogs-cats/): Wie du Hund oder Katze zu Hause genau wiegst, wie oft, was der Body Condition Score bedeutet und wie ein einfaches Gewichtsprotokoll dir und deiner Tierarztpraxis hilft.
+- [Nass- oder Trockenfutter: Etiketten fair vergleichen](https://isler404.github.io/apps/pawfood/de/guides/wet-vs-dry-food-labels/): Nassfutter wirkt proteinarm, weil es überwiegend Wasser ist. So vergleichst du Dose und Trockenfutter Schritt für Schritt in der Trockensubstanz und nach Energie.
+
+## Guides (Français)
+
+- [Allergie ou intolérance alimentaire ? Les différences chez le chien et le chat](https://isler404.github.io/apps/pawfood/fr/guides/allergy-vs-intolerance/): L'allergie alimentaire fait intervenir le système immunitaire, pas l'intolérance. Les signes se ressemblent : seul un régime encadré par le vétérinaire les distingue.
+- [« Volaille », « graisse animale », « arôme naturel » : les termes vagues des étiquettes](https://isler404.github.io/apps/pawfood/fr/guides/ambiguous-terms-poultry/): Quels termes d'étiquette ne nomment pas l'animal, ce qu'ils peuvent contenir, pourquoi c'est important en cas d'allergie et comment obtenir une réponse claire du fabricant.
+- [Ce que « sous-produit » et « farine » veulent vraiment dire sur une étiquette d'aliment pour animaux](https://isler404.github.io/apps/pawfood/fr/guides/by-products-and-meals/): Sous-produits et farines sont des termes définis, pas des insultes. Ce qu'ils recouvrent, pourquoi le nom de l'espèce compte et comment les lire en cas d'allergie.
+- [Comparer les apps de soins pour animaux : quoi regarder avant de choisir](https://isler404.github.io/apps/pawfood/fr/guides/choosing-a-pet-care-app/): Une liste neutre pour comparer les apps de soins pour chiens et chats : confidentialité et lieu des données, suivi, rappels, plusieurs animaux et famille, rapports pour le vétérinaire, hors connexion et prix.
+- [Les allergènes alimentaires les plus rapportés chez le chat et où ils se cachent sur les étiquettes](https://isler404.github.io/apps/pawfood/fr/guides/common-cat-food-allergens/): Bœuf, poisson et poulet dominent les cas publiés chez le chat. Ce que valent ces chiffres, pourquoi ce n'est pas un classement de risque et où trouver ces protéines.
+- [Carnet de promenades du chien : pourquoi suivre les sorties et quoi noter](https://isler404.github.io/apps/pawfood/fr/guides/dog-walk-log/): Pourquoi un simple carnet de promenades aide à partager la routine à la maison, à repérer tôt les changements et à donner des réponses claires au vétérinaire, et quoi noter à chaque sortie.
+- [La matière sèche expliquée : comparer pâtées et croquettes](https://isler404.github.io/apps/pawfood/fr/guides/dry-matter-basis/): Ce qu'est la matière sèche, comment convertir les constituants analytiques pas à pas, comment estimer honnêtement les glucides et les erreurs qui faussent les comparaisons.
+- [Tenir un journal alimentaire pour son animal : quoi noter et comment le partager avec le vétérinaire](https://isler404.github.io/apps/pawfood/fr/guides/food-journal-guide/): Un guide pratique pour consigner aliments, friandises, symptômes, selles et poids de façon utile à votre vétérinaire, sans surinterpréter vous-même les tendances.
+- [Aliments sans céréales : ce que dit l'étiquette, et ce qu'elle ne dit pas](https://isler404.github.io/apps/pawfood/fr/guides/grain-free-explained/): Sans céréales ne veut dire ni pauvre en glucides ni adapté aux allergies. Ce qui remplace les céréales et ce qu'a dit la FDA sur alimentation et CMD.
+- [Lire l'étiquette d'un aliment pour chat : ce qui compte pour les chats](https://isler404.github.io/apps/pawfood/fr/guides/how-to-read-cat-food-labels/): L'étiquette lue du point de vue du chat : aliment complet pour chats, taurine, règles du nom, ingrédients, humidité et matière sèche, énergie et ingrédients traités différemment chez le chat.
+- [Lire l'étiquette d'un aliment pour chien : la liste pas à pas](https://isler404.github.io/apps/pawfood/fr/guides/how-to-read-dog-food-labels/): Lisez l'étiquette d'un aliment pour chien dans l'ordre qui fait gagner du temps : type d'aliment et stade de vie, règles du nom, ingrédients, constituants analytiques, énergie et recommandations.
+- [Lire l'étiquette d'un aliment pour chien ou chat, étape par étape](https://isler404.github.io/apps/pawfood/fr/guides/how-to-read-pet-food-labels/): Un parcours pratique de chaque partie de l'étiquette : règles de dénomination, ordre des ingrédients, constituants analytiques, type d'aliment, rationnement et petits caractères.
+- [Régimes à protéines hydrolysées : comment ils fonctionnent et ce que dit l'étiquette](https://isler404.github.io/apps/pawfood/fr/guides/hydrolyzed-protein-diets/): L'hydrolyse découpe les protéines en fragments que le système immunitaire reconnaît moins souvent. Moins souvent n'est pas jamais : ce qu'ont trouvé les études et quoi demander.
+- [Rappels d'aliments pour animaux : où consulter les rappels officiels pour chiens et chats](https://isler404.github.io/apps/pawfood/fr/guides/pet-food-recalls/): Comment vérifier si l'aliment de votre chien ou de votre chat fait l'objet d'un rappel, quelles listes officielles consulter, comment comparer un avis à votre paquet et que faire ensuite.
+- [Les conservateurs des aliments pour animaux : tocophérols mélangés, BHA, BHT et éthoxyquine](https://isler404.github.io/apps/pawfood/fr/guides/preservatives-explained/): Un regard neutre sur la raison d'être des conservateurs, la différence entre antioxydants naturels et de synthèse, ce que dit la réglementation et comment les lire sur l'étiquette.
+- [Carnet de soins gratuit à imprimer pour chien et chat (fiche hebdomadaire)](https://isler404.github.io/apps/pawfood/fr/guides/printable-pet-care-log/): Une fiche hebdomadaire gratuite à imprimer : repas, friandises, eau, promenades, pipi et selles, médicaments tels que prescrits et notes, plus le poids du mois et les contacts du vétérinaire.
+- [Étiquettes des aliments pour chiots et chatons : croissance, tous stades de vie et grandes races](https://isler404.github.io/apps/pawfood/fr/guides/puppy-kitten-food-labels/): Ce qu'il faut vérifier sur l'étiquette d'un aliment pour chiot ou chaton, de la mention de croissance et des grandes races à l'énergie, au calcium et au rationnement.
+- [Apprendre la propreté au chiot : planning par âge (à imprimer)](https://isler404.github.io/apps/pawfood/fr/guides/puppy-potty-training-schedule/): Un planning de propreté à imprimer, de 8 semaines à 6 mois, avec une journée type, les moments clés pour sortir le chiot et un carnet pour suivre ses progrès.
+- [Étiquettes des aliments senior : ce que « senior » dit, et ce qu'il ne dit pas](https://isler404.github.io/apps/pawfood/fr/guides/senior-pet-food-labels/): Il n'existe pas de norme légale propre aux aliments senior. Ce qu'il faut vérifier à la place, de l'énergie et des protéines aux allégations articulaires et aux valeurs absentes.
+- [Changer l'alimentation de son chien : tableau de transition sur 7, 10 et 14 jours](https://isler404.github.io/apps/pawfood/fr/guides/switching-dog-food-transition-chart/): Des tableaux jour par jour pour changer l'aliment de votre chien en 7, 10 ou 14 jours, ce qu'il faut noter chaque jour, quand ralentir et quand appeler le vétérinaire.
+- [Comment friandises et toppers peuvent défaire un régime anti-allergie](https://isler404.github.io/apps/pawfood/fr/guides/treats-and-toppers/): Friandises, objets à mâcher, toppers et extras aromatisés contiennent souvent les protéines mêmes que le régime évite. Comment les vérifier et garder un essai alimentaire cohérent.
+- [Liste de rappels vaccins et antiparasitaires pour chiens et chats (demandez à votre vétérinaire)](https://isler404.github.io/apps/pawfood/fr/guides/vaccine-parasite-reminder-checklist/): Une liste à imprimer pour suivre les vaccins et la protection antiparasitaire de votre animal : quoi noter des documents du vétérinaire, quelles questions poser et comment programmer les rappels.
+- [Suivre le poids du chien et du chat : peser à la maison et tenir un carnet](https://isler404.github.io/apps/pawfood/fr/guides/weight-tracking-dogs-cats/): Comment peser précisément un chien ou un chat à la maison, à quelle fréquence, ce qu'est la note d'état corporel et comment un simple carnet de poids vous aide, vous et votre vétérinaire.
+- [Pâtée ou croquettes : comparer les étiquettes équitablement](https://isler404.github.io/apps/pawfood/fr/guides/wet-vs-dry-food-labels/): La pâtée semble pauvre en protéines parce qu'elle est surtout composée d'eau. Apprenez à comparer boîtes et croquettes sur matière sèche et selon l'énergie, pas à pas.
+
+## Questions and answers (English)
+
+### Can a blood, hair or saliva test diagnose food allergies in dogs and cats?
+https://isler404.github.io/apps/pawfood/questions/blood-tests-for-pet-food-allergies/
+
+Not reliably. Blood tests for food allergy proved inaccurate in reviews, and hair and saliva tests are unproven. A vet-led elimination diet is the standard.
+
+### Can a dog with a chicken allergy react to hydrolyzed chicken?
+https://isler404.github.io/apps/pawfood/questions/hydrolyzed-chicken-and-chicken-allergy/
+
+Some can. Hydrolysis makes chicken protein less likely to be recognized, but how far it is broken down matters; studies found reactions to partial hydrolysates.
+
+### Can I give treats during an elimination diet?
+https://isler404.github.io/apps/pawfood/questions/treats-during-elimination-diet/
+
+Only treats your vet approves, usually made from the trial diet itself. Ordinary treats, chews and flavored medicines can undo the trial.
+
+### Can pet food contain ingredients that aren't on the label?
+https://isler404.github.io/apps/pawfood/questions/undeclared-ingredients-in-pet-food/
+
+Yes. Studies testing pet foods found undeclared animal or plant ingredients in many products, including some sold for elimination diets.
+
+### Does 'natural flavor' in pet food contain chicken?
+https://isler404.github.io/apps/pawfood/questions/does-natural-flavor-contain-chicken/
+
+It can. 'Natural flavor' doesn't name its source, and in pet food it is often made from animal tissue such as chicken. Ask the manufacturer.
+
+### Does a chicken allergy mean my dog can't have eggs?
+https://isler404.github.io/apps/pawfood/questions/chicken-allergy-and-eggs/
+
+Not necessarily. Egg and chicken meat contain different proteins, and evidence on overlap in dogs and cats is limited. Your vet decides whether eggs fit.
+
+### Does the first ingredient tell me what pet food is mostly made of?
+https://isler404.github.io/apps/pawfood/questions/does-first-ingredient-matter/
+
+Only partly. Ingredients are listed by weight before cooking, so water-heavy fresh meat can come first even if dry ingredients supply more nutrients.
+
+### How can I keep track of my dog's or cat's vaccines on iPhone?
+https://isler404.github.io/apps/pawfood/questions/app-to-track-pet-vaccines/
+
+Pawfood keeps each vaccine with the date given, the valid-until date your vet wrote, the clinic and a photo of the certificate, and reminds you before it runs out.
+
+### How do I calculate the carbohydrates in pet food?
+https://isler404.github.io/apps/pawfood/questions/how-to-calculate-carbs-in-pet-food/
+
+Subtract protein, fat, fiber, moisture and ash from 100. It only works when all five are on the label, and the result is an estimate.
+
+### How do I know if my cat food has fish in it?
+https://isler404.github.io/apps/pawfood/questions/how-to-tell-if-cat-food-contains-fish/
+
+Read the whole ingredient list, not the front of the pack. Fish hides in oils, digests, broths and vague terms like 'ocean fish' or 'animal digest'.
+
+### How do I read a cat food label?
+https://isler404.github.io/apps/pawfood/questions/how-to-read-a-cat-food-label/
+
+Check the adequacy statement first, then the ingredient list, the guaranteed analysis and the calories. The product name is the least reliable part.
+
+### How do I switch my dog to a new food?
+https://isler404.github.io/apps/pawfood/questions/how-to-switch-dog-food/
+
+Mix the new food into the old one gradually over several days, increasing the new share step by step, and note how your dog's stool and appetite respond.
+
+### How long should a food elimination trial last?
+https://isler404.github.io/apps/pawfood/questions/how-long-should-an-elimination-diet-last/
+
+A review found that at least 8 weeks are needed to catch more than 90% of food-allergic dogs and cats. Your vet sets the length for your pet.
+
+### If my dog is allergic to chicken, can it have turkey or duck?
+https://isler404.github.io/apps/pawfood/questions/chicken-allergy-turkey-duck/
+
+Maybe not. Birds share similar proteins, and lab studies found most chicken-sensitized dogs also recognized turkey and duck. Ask your vet before trying.
+
+### Is brewers rice bad for dogs and cats?
+https://isler404.github.io/apps/pawfood/questions/is-brewers-rice-bad/
+
+No. Brewers rice is small broken pieces of rice kernels left from milling, a digestible carbohydrate source. It's a by-product, not a quality warning.
+
+### Is chicken fat okay for a dog with a chicken allergy?
+https://isler404.github.io/apps/pawfood/questions/is-chicken-fat-ok-for-dogs-with-chicken-allergy/
+
+Chicken fat carries far less protein than chicken meat, but not none. Whether a chicken-allergic dog can have it is a decision for your vet.
+
+### Is grain-free food better for dogs with allergies?
+https://isler404.github.io/apps/pawfood/questions/is-grain-free-better-for-allergies/
+
+Not automatically. Most reported dog food allergies involve animal proteins, not grains. Grain-free only helps if a grain is what your dog reacts to.
+
+### Is there a pet care app for a home with several dogs and cats?
+https://isler404.github.io/apps/pawfood/questions/pet-care-app-for-multiple-pets/
+
+Pawfood keeps a separate profile and log for every pet, lets one entry or walk cover several pets at once, and works without an account.
+
+### Is there an app to remind me to give my dog or cat medication?
+https://isler404.github.io/apps/pawfood/questions/app-for-pet-medication-reminders/
+
+Yes. Pawfood saves each medicine exactly as your vet prescribed it, reminds you at the times you set, logs each dose with one tap and keeps the history.
+
+### Is there an app to scan dog food ingredients for allergies?
+https://isler404.github.io/apps/pawfood/questions/app-to-scan-pet-food-ingredients-for-allergies/
+
+Yes. Pawfood is an iPhone app that scans dog and cat food labels and checks each ingredient against your pet's allergens and avoid list.
+
+### Is there an app to track puppy potty training?
+https://isler404.github.io/apps/pawfood/questions/app-to-track-puppy-potty-training/
+
+Yes. Pawfood logs every pee, poop and accident with the time, marks them during walks, and shows the pattern so you can plan potty breaks.
+
+### What app can I use to log my dog's walks?
+https://isler404.github.io/apps/pawfood/questions/app-to-log-dog-walks/
+
+Pawfood times each walk, can record distance, route and steps if you allow it, marks pee and poop on the way, and works from Apple Watch without your phone.
+
+### What are BHA, BHT and ethoxyquin in pet food?
+https://isler404.github.io/apps/pawfood/questions/bha-bht-ethoxyquin-in-pet-food/
+
+Synthetic antioxidants that keep fats from going rancid. BHA and BHT are permitted within limits; the EU no longer authorizes ethoxyquin in feed.
+
+### What are meat by-products in pet food?
+https://isler404.github.io/apps/pawfood/questions/what-are-meat-by-products/
+
+Meat by-products are clean animal parts other than muscle meat, such as organs, from mammals. The species isn't named, and the US term excludes poultry.
+
+### What are mixed tocopherols in pet food?
+https://isler404.github.io/apps/pawfood/questions/what-are-mixed-tocopherols/
+
+Mixed tocopherols are forms of vitamin E used as a natural preservative to slow fats going rancid. They usually come from vegetable oils, often soy.
+
+### What are the most common cat food allergens?
+https://isler404.github.io/apps/pawfood/questions/most-common-cat-food-allergens/
+
+In published studies, beef, fish and chicken were the most often reported food allergen sources in cats, followed by wheat. Not a risk ranking for your cat.
+
+### What are the most common dog food allergens?
+https://isler404.github.io/apps/pawfood/questions/most-common-dog-food-allergens/
+
+In published studies, beef, dairy, chicken and wheat were the most often reported food allergen sources in dogs. That isn't a ranking of risk for your dog.
+
+### What does 'complete and balanced' mean on pet food?
+https://isler404.github.io/apps/pawfood/questions/what-does-complete-and-balanced-mean/
+
+It means the food is designed to be the only diet for a stated life stage: it has all required nutrients (complete) in the right ratios (balanced).
+
+### What does 'crude protein' mean on dog food?
+https://isler404.github.io/apps/pawfood/questions/what-does-crude-protein-mean/
+
+Crude protein is total protein estimated from nitrogen content. 'Crude' refers to the lab method, not quality, and it includes plant and animal protein.
+
+### What does 'for intermittent or supplemental feeding only' mean?
+https://isler404.github.io/apps/pawfood/questions/intermittent-or-supplemental-feeding/
+
+The product isn't nutritionally complete, so it isn't meant as the main diet. Seen on treats, toppers and some wet foods; EU: 'complementary feed'.
+
+### What does 'limited ingredient' mean on pet food?
+https://isler404.github.io/apps/pawfood/questions/what-does-limited-ingredient-mean/
+
+It's a marketing term for a recipe with fewer ingredients, often one main protein. It has no set legal definition and isn't a medical claim.
+
+### What does 'meat and animal derivatives' mean on pet food?
+https://isler404.github.io/apps/pawfood/questions/what-are-meat-and-animal-derivatives/
+
+It's an EU category name covering meat, organs and by-products of farmed land animals. Unless the label names a species, you can't tell which animals.
+
+### What does 'poultry meal' mean on dog food?
+https://isler404.github.io/apps/pawfood/questions/what-does-poultry-meal-mean/
+
+Poultry meal is rendered, dried poultry tissue. 'Poultry' doesn't name the bird, so it may be chicken, turkey, duck or a mix.
+
+### What does the guaranteed analysis on pet food mean?
+https://isler404.github.io/apps/pawfood/questions/what-is-guaranteed-analysis/
+
+It lists minimum crude protein and fat and maximum fiber and moisture, as fed. They're limits, not exact amounts, and need converting to compare foods.
+
+### What is a novel protein diet?
+https://isler404.github.io/apps/pawfood/questions/what-is-a-novel-protein-diet/
+
+A novel protein diet uses a protein your pet has never eaten before, such as rabbit, venison or kangaroo, usually for a vet-led elimination trial.
+
+### What is animal digest in pet food?
+https://isler404.github.io/apps/pawfood/questions/what-is-animal-digest/
+
+Animal digest is animal tissue broken down by enzymes or heat into a liquid or powder flavor coating. The species is often not stated.
+
+### What is dry matter basis and how do I calculate it?
+https://isler404.github.io/apps/pawfood/questions/what-is-dry-matter-basis/
+
+Dry matter basis means a nutrient value with the water removed. Divide the label value by (100 − moisture) and multiply by 100.
+
+### What is pea protein and why is it in dog food?
+https://isler404.github.io/apps/pawfood/questions/what-is-pea-protein-in-dog-food/
+
+Pea protein is concentrated protein from peas. It raises the food's protein level at lower cost. It counts as plant protein, not meat.
+
+### What is taurine and why do cats need it?
+https://isler404.github.io/apps/pawfood/questions/why-do-cats-need-taurine/
+
+Taurine is an amino acid cats can't make in sufficient amounts, so it must come from food. Low taurine has been linked to heart and eye disease in cats.
+
+### What signs are reported in dogs and cats with food allergies?
+https://isler404.github.io/apps/pawfood/questions/signs-of-food-allergy-in-dogs-and-cats/
+
+Mostly itching (ears, paws, belly or face), recurring skin and ear infections, and sometimes vomiting or diarrhea. Your vet works out the reason.
+
+### What's the difference between 'beef', 'beef dinner', 'with beef' and 'beef flavor'?
+https://isler404.github.io/apps/pawfood/questions/beef-dinner-with-beef-beef-flavor/
+
+US naming rules tie the name to the amount: 'Beef' needs 95% beef (excluding water), 'Beef Dinner' 25%, 'with Beef' 3%, 'Beef Flavor' only a detectable amount.
+
+### What's the difference between chicken and chicken meal in pet food?
+https://isler404.github.io/apps/pawfood/questions/chicken-meal-vs-chicken/
+
+Chicken is fresh or frozen meat that is mostly water. Chicken meal is the same tissue rendered and dried, so it's a concentrated protein source.
+
+### Where do I find the calories on a pet food label?
+https://isler404.github.io/apps/pawfood/questions/where-are-calories-on-pet-food-label/
+
+Look for the calorie statement, usually 'kcal ME/kg' plus kcal per cup or can, near the guaranteed analysis. EU labels may show kcal per 100 g.
+
+### Why does wet food show less protein than dry food?
+https://isler404.github.io/apps/pawfood/questions/why-wet-food-has-less-protein/
+
+Because wet food is mostly water and label percentages include the water. Remove it (dry matter basis) and wet food often has as much protein or more.
+
+### Why isn't propylene glycol allowed in cat food?
+https://isler404.github.io/apps/pawfood/questions/propylene-glycol-in-cat-food/
+
+A US FDA regulation bars propylene glycol in or on cat food. In cats it has been associated with red blood cell changes. It's still used in some dog treats.
+
+## Allergen families
+
+- [Barley on pet food labels — pearled barley, malt, barley grass and brewers yeast](https://isler404.github.io/apps/pawfood/allergies/barley/): How barley appears on cat and dog food labels, why malt and brewers yeast deserve a look, and how Pawfood flags barley and unclear grain terms.
+- [Beef allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/beef/): Beef allergy in dogs and cats: every label name for beef and veal, vague meat terms, tallow and gelatin, chews and a label checklist.
+- [Bison allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/bison/): Bison allergy or avoidance in dogs and cats: KB label names for bison, why bison recipes may hold other meats, and a label checklist.
+- [Chicken allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/chicken/): Chicken allergy in dogs and cats: every label name for chicken, vague terms like poultry, fat and hydrolyzed forms, and a label checklist.
+- [Corn (maize) on pet food labels — names, by-products and what to check](https://isler404.github.io/apps/pawfood/allergies/corn/): Corn appears on pet food labels as meal, gluten meal, bran, starch, oil and more. See every name, the unclear terms and how Pawfood flags them.
+- [Dairy allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/dairy/): Dairy allergy in dogs and cats: every label name for milk, whey, casein, cheese and yogurt, lactose, goat milk and a label checklist.
+- [Duck allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/duck/): Duck allergy in dogs and cats: every label name for duck, duck fat in other recipes, vague poultry terms and a label checklist.
+- [Egg allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/egg/): Egg allergy in dogs and cats: every label name for egg, yolk, egg white and dried egg, eggshell membrane, lecithin and a label checklist.
+- [Fish allergy in dogs and cats: salmon, whitefish, tuna and more on the label](https://isler404.github.io/apps/pawfood/allergies/fish/): Fish allergy in dogs and cats: KB names for salmon, whitefish, tuna, sardine and other fish, fish oil, vague seafood terms and a checklist.
+- [Gluten grains on pet food labels — wheat, barley, rye and unclear terms](https://isler404.github.io/apps/pawfood/allergies/gluten/): Which pet food ingredients count as gluten grains (wheat, barley, rye), which are only possible matches, and why oats and starches need a closer look.
+- [Goat allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/goat/): Goat meat allergy or avoidance in dogs and cats: KB label names for goat, why goat milk is listed under dairy, vague terms and a checklist.
+- [Horse allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/horse/): Horse meat allergy or avoidance in dogs and cats: KB label names for horse, vague meat terms on EU labels, and a label checklist.
+- [Insect protein allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/insect/): Insect protein allergy or avoidance in dogs and cats: KB names for black soldier fly larvae, mealworm and cricket, and a label checklist.
+- [Kangaroo allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/kangaroo/): Kangaroo allergy or avoidance in dogs and cats: KB label names for kangaroo, why novel-protein recipes still need checking, and a checklist.
+- [Lamb and mutton allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/lamb/): Lamb allergy in dogs and cats: every label name for lamb and mutton, vague meat terms, lamb fat, chews and a label checklist.
+- [Oats on pet food labels — oatmeal, oat bran, oat fiber and cat grass](https://isler404.github.io/apps/pawfood/allergies/oat/): How oats appear on cat and dog food labels, what oat fiber and cat grass are, why oats and gluten are linked, and how Pawfood flags them.
+- [Peas on pet food labels — pea protein, starch, fiber and split names](https://isler404.github.io/apps/pawfood/allergies/pea/): Peas appear on pet food labels as whole peas, pea protein, starch and fiber, often several times in one list. See every name and how Pawfood flags them.
+- [Pork allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/pork/): Pork allergy in dogs and cats: every label name for pork and wild boar, gelatin and plasma, pig ears and skins, vague terms and a checklist.
+- [Potato on pet food labels — dried potato, starch, protein and fiber](https://isler404.github.io/apps/pawfood/allergies/potato/): How potato appears on cat and dog food labels, from dried potato to potato starch and protein, which terms are unclear, and how Pawfood flags them.
+- [Poultry allergy in dogs and cats: chicken, turkey, duck and other birds on the label](https://isler404.github.io/apps/pawfood/allergies/poultry/): Avoiding all poultry for a dog or cat? Every KB name for chicken, turkey, duck, goose, quail and generic poultry, plus vague terms and a label checklist.
+- [Rabbit allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/rabbit/): Rabbit allergy or avoidance in dogs and cats: KB label names for rabbit, rabbit ears, vague meat terms and a label checklist.
+- [Rice on pet food labels — brown, brewers, flour, protein and bran](https://isler404.github.io/apps/pawfood/allergies/rice/): Rice shows up on pet food labels as brown or brewers rice, flour, bran, protein and starch. See every name, the unclear terms and how Pawfood flags them.
+- [Shellfish allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/shellfish/): Shellfish allergy or avoidance in dogs and cats: KB names for krill, shrimp, crab, squid and mussels, glucosamine, omega-3 and a checklist.
+- [Soy on pet food labels — meal, isolate, oil, lecithin and hidden sources](https://isler404.github.io/apps/pawfood/allergies/soy/): Soy appears on pet food labels as soybean meal, protein isolate, oil, lecithin and more. See every name, the unclear terms and why some minerals are flagged.
+- [Turkey allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/turkey/): Turkey allergy in dogs and cats: every label name for turkey, why poultry and meat wordings are uncertain, and a label checklist with treat tips.
+- [Venison (deer, elk, reindeer) allergy in dogs and cats: what to check on the label](https://isler404.github.io/apps/pawfood/allergies/venison/): Venison allergy or avoidance in dogs and cats: KB names for deer, elk and reindeer, antler chews, vague meat terms and a label checklist.
+- [Wheat on pet food labels — names, forms and what to check](https://isler404.github.io/apps/pawfood/allergies/wheat/): How wheat shows up on cat and dog food labels, from flour and gluten to bran and starch, plus unclear terms worth a closer look.
+
+## Ingredients (English)
+
+### Chicken and other poultry
+
+- [Chicken](https://isler404.github.io/apps/pawfood/ingredients/chicken/): Chicken meat or flesh, which carries chicken protein. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken meal](https://isler404.github.io/apps/pawfood/ingredients/chicken-meal/): Rendered and dried chicken tissue concentrated into a protein meal. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken by-product meal](https://isler404.github.io/apps/pawfood/ingredients/chicken-by-product-meal/): Rendered meal from chicken parts other than muscle meat, such as organs and frames. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken by-products](https://isler404.github.io/apps/pawfood/ingredients/chicken-by-products/): Non-muscle chicken parts such as organs, used fresh or frozen. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken fat](https://isler404.github.io/apps/pawfood/ingredients/chicken-fat/): Rendered chicken fat; mostly lipid, with lower but not zero protein content. Family: Chicken, Poultry (any). Protein carryover: reduced.
+- [Hydrolyzed chicken protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-chicken-protein/): Chicken protein broken down into smaller peptides; the degree of hydrolysis varies by product. Family: Chicken, Poultry (any). Protein carryover: reduced.
+- [Hydrolyzed chicken liver](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-chicken-liver/): Chicken liver broken down by hydrolysis, often used as a palatability enhancer. Family: Chicken, Poultry (any). Protein carryover: reduced.
+- [Chicken liver](https://isler404.github.io/apps/pawfood/ingredients/chicken-liver/): Chicken liver, an organ meat that carries chicken protein. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken broth](https://isler404.github.io/apps/pawfood/ingredients/chicken-broth/): Liquid made by simmering chicken, which contains soluble chicken protein. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Chicken digest](https://isler404.github.io/apps/pawfood/ingredients/chicken-digest/): Chicken tissue broken down by enzymes or heat, commonly used as a palatability enhancer. Family: Chicken, Poultry (any). Protein carryover: high.
+- [Natural chicken flavor](https://isler404.github.io/apps/pawfood/ingredients/natural-chicken-flavor/): Flavouring derived from chicken, which may contain small amounts of chicken protein. Family: Chicken, Poultry (any). Protein carryover: reduced.
+- [Turkey](https://isler404.github.io/apps/pawfood/ingredients/turkey/): Turkey meat or flesh, which carries turkey protein. Family: Turkey, Poultry (any). Protein carryover: high.
+- [Turkey meal](https://isler404.github.io/apps/pawfood/ingredients/turkey-meal/): Rendered and dried turkey tissue concentrated into a protein meal. Family: Turkey, Poultry (any). Protein carryover: high.
+- [Duck](https://isler404.github.io/apps/pawfood/ingredients/duck/): Duck meat or flesh, which carries duck protein. Family: Duck, Poultry (any). Protein carryover: high.
+- [Poultry](https://isler404.github.io/apps/pawfood/ingredients/poultry/): Poultry meat or flesh, which carries poultry protein; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: high.
+- [Poultry meal](https://isler404.github.io/apps/pawfood/ingredients/poultry-meal/): Rendered and dried poultry tissue concentrated into a protein meal; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: high.
+- [Poultry by-product meal](https://isler404.github.io/apps/pawfood/ingredients/poultry-by-product-meal/): Rendered meal from poultry parts other than muscle meat, such as organs and frames; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: high.
+- [Poultry fat](https://isler404.github.io/apps/pawfood/ingredients/poultry-fat/): Rendered poultry fat; mostly lipid, with lower but not zero protein content; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: reduced.
+- [Hydrolyzed poultry protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-poultry-protein/): Poultry protein broken down into smaller peptides; the degree of hydrolysis varies by product; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: reduced.
+- [Poultry digest](https://isler404.github.io/apps/pawfood/ingredients/poultry-digest/): Poultry tissue broken down by enzymes or heat, commonly used as a palatability enhancer; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: high.
+- [Natural poultry flavor](https://isler404.github.io/apps/pawfood/ingredients/natural-poultry-flavor/): Flavouring derived from poultry, which may contain small amounts of poultry protein; the exact species is not stated on the label. Family: Poultry (any). Could be: Chicken, Turkey, Duck, Goose, Quail, Pheasant, Guinea fowl. Protein carryover: reduced.
+
+### Beef, lamb, pork and other meats
+
+- [Beef](https://isler404.github.io/apps/pawfood/ingredients/beef/): Beef meat or flesh, which carries beef protein. Family: Beef. Protein carryover: high.
+- [Beef meal](https://isler404.github.io/apps/pawfood/ingredients/beef-meal/): Rendered and dried beef tissue concentrated into a protein meal. Family: Beef. Protein carryover: high.
+- [Beef fat](https://isler404.github.io/apps/pawfood/ingredients/beef-fat/): Rendered beef fat; mostly lipid, with lower but not zero protein content. Family: Beef. Protein carryover: reduced.
+- [Beef liver](https://isler404.github.io/apps/pawfood/ingredients/beef-liver/): Beef liver, an organ meat that carries beef protein. Family: Beef. Protein carryover: high.
+- [Bison](https://isler404.github.io/apps/pawfood/ingredients/bison/): Bison meat or flesh, which carries bison protein. Family: Bison. Protein carryover: high.
+- [Lamb](https://isler404.github.io/apps/pawfood/ingredients/lamb/): Lamb meat or flesh, which carries lamb protein. Family: Lamb / sheep. Protein carryover: high.
+- [Lamb meal](https://isler404.github.io/apps/pawfood/ingredients/lamb-meal/): Rendered and dried lamb tissue concentrated into a protein meal. Family: Lamb / sheep. Protein carryover: high.
+- [Lamb fat](https://isler404.github.io/apps/pawfood/ingredients/lamb-fat/): Rendered lamb fat; mostly lipid, with lower but not zero protein content. Family: Lamb / sheep. Protein carryover: reduced.
+- [Venison](https://isler404.github.io/apps/pawfood/ingredients/venison/): Venison meat or flesh, which carries venison protein. Family: Venison (deer). Protein carryover: high.
+- [Pork](https://isler404.github.io/apps/pawfood/ingredients/pork/): Pork meat or flesh, which carries pork protein. Family: Pork. Protein carryover: high.
+- [Pork meal](https://isler404.github.io/apps/pawfood/ingredients/pork-meal/): Rendered and dried pork tissue concentrated into a protein meal. Family: Pork. Protein carryover: high.
+- [Rabbit](https://isler404.github.io/apps/pawfood/ingredients/rabbit/): Rabbit meat or flesh, which carries rabbit protein. Family: Rabbit. Protein carryover: high.
+- [Kangaroo](https://isler404.github.io/apps/pawfood/ingredients/kangaroo/): Kangaroo meat or flesh, which carries kangaroo protein. Family: Kangaroo. Protein carryover: high.
+
+### Fish and seafood
+
+- [Fish](https://isler404.github.io/apps/pawfood/ingredients/fish/): Fish meat or flesh, which carries fish protein; the exact species is not stated on the label. Family: Fish (any). Could be: Salmon, Trout, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Haddock, Hake, Whiting, Flatfish (plaice, sole, flounder), Hoki, Tilapia, Catfish, Tuna, Mackerel, Sardine / pilchard, Herring, Anchovy, Menhaden, Sprat, Capelin. Protein carryover: high.
+- [Fish meal](https://isler404.github.io/apps/pawfood/ingredients/fish-meal/): Rendered and dried fish tissue concentrated into a protein meal; the exact species is not stated on the label. Family: Fish (any). Could be: Salmon, Trout, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Haddock, Hake, Whiting, Flatfish (plaice, sole, flounder), Hoki, Tilapia, Catfish, Tuna, Mackerel, Sardine / pilchard, Herring, Anchovy, Menhaden, Sprat, Capelin. Protein carryover: high.
+- [Fish oil](https://isler404.github.io/apps/pawfood/ingredients/fish-oil/): Oil extracted from fish; mostly lipid, with lower but not zero protein content; the exact species is not stated on the label. Family: Fish (any). Could be: Salmon, Trout, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Haddock, Hake, Whiting, Flatfish (plaice, sole, flounder), Hoki, Tilapia, Catfish, Tuna, Mackerel, Sardine / pilchard, Herring, Anchovy, Menhaden, Sprat, Capelin. Protein carryover: reduced.
+- [Hydrolyzed fish protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-fish-protein/): Fish protein broken down into smaller peptides; the degree of hydrolysis varies by product; the exact species is not stated on the label. Family: Fish (any). Could be: Salmon, Trout, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Haddock, Hake, Whiting, Flatfish (plaice, sole, flounder), Hoki, Tilapia, Catfish, Tuna, Mackerel, Sardine / pilchard, Herring, Anchovy, Menhaden, Sprat, Capelin. Protein carryover: reduced.
+- [Fish by-products](https://isler404.github.io/apps/pawfood/ingredients/fish-by-products/): Non-muscle fish parts from species that are not stated. Family: Fish (any). Could be: Salmon, Tuna, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Herring, Sardine / pilchard, Anchovy, Mackerel. Protein carryover: high.
+- [Ocean fish](https://isler404.github.io/apps/pawfood/ingredients/ocean-fish/): Fish from the sea whose species is not stated. Family: Fish (any). Could be: Salmon, Tuna, Whitefish (white-fleshed fish), Cod, Pollock / saithe, Herring, Sardine / pilchard, Anchovy, Mackerel, Menhaden. Protein carryover: high.
+- [Salmon](https://isler404.github.io/apps/pawfood/ingredients/salmon/): Salmon meat or flesh, which carries salmon protein. Family: Salmon, Fish (any). Protein carryover: high.
+- [Salmon meal](https://isler404.github.io/apps/pawfood/ingredients/salmon-meal/): Rendered and dried salmon tissue concentrated into a protein meal. Family: Salmon, Fish (any). Protein carryover: high.
+- [Salmon oil](https://isler404.github.io/apps/pawfood/ingredients/salmon-oil/): Oil extracted from salmon; mostly lipid, with lower but not zero protein content. Family: Salmon, Fish (any). Protein carryover: reduced.
+- [Hydrolyzed salmon protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-salmon-protein/): Salmon protein broken down into smaller peptides; the degree of hydrolysis varies by product. Family: Salmon, Fish (any). Protein carryover: reduced.
+- [Tuna](https://isler404.github.io/apps/pawfood/ingredients/tuna/): Tuna meat or flesh, which carries tuna protein. Family: Tuna, Fish (any). Protein carryover: high.
+- [Whitefish](https://isler404.github.io/apps/pawfood/ingredients/whitefish/): Whitefish meat or flesh, which carries whitefish protein. Family: Whitefish (white-fleshed fish), Fish (any). Could be: Cod, Pollock / saithe, Haddock, Hake, Whiting, Flatfish (plaice, sole, flounder), Hoki, Tilapia, Catfish. Protein carryover: high.
+- [Menhaden meal](https://isler404.github.io/apps/pawfood/ingredients/menhaden-meal/): Rendered and dried menhaden tissue concentrated into a protein meal. Family: Menhaden, Fish (any). Protein carryover: high.
+- [Cod liver oil](https://isler404.github.io/apps/pawfood/ingredients/cod-liver-oil/): Oil from cod liver containing vitamins A and D and omega-3 fatty acids; protein content is low but not zero. Family: Cod, Whitefish (white-fleshed fish), Fish (any). Protein carryover: reduced.
+- [Krill oil](https://isler404.github.io/apps/pawfood/ingredients/krill-oil/): Oil extracted from krill; mostly lipid, with lower but not zero protein content. Family: Shellfish (crustaceans, molluscs). Protein carryover: reduced.
+- [Green-lipped mussel](https://isler404.github.io/apps/pawfood/ingredients/green-lipped-mussel/): Dried New Zealand green-lipped mussel, a source of omega-3 fatty acids and glycosaminoglycans that carries shellfish protein. Family: Shellfish (crustaceans, molluscs). Protein carryover: high.
+
+### Unnamed animal sources
+
+- [Meat](https://isler404.github.io/apps/pawfood/ingredients/meat/): Non-specific meat from one or more animal species that the label does not name. Family: none. Could be: Beef, Pork, Lamb / sheep, Chicken, Turkey, Duck, Goat, Venison (deer), Rabbit, Horse, Poultry (any). Protein carryover: high.
+- [Meat and animal derivatives](https://isler404.github.io/apps/pawfood/ingredients/meat-and-animal-derivatives/): EU category term for meat and animal by-products whose species are not named unless declared, for example "of which chicken 4%". Family: none. Could be: Beef, Pork, Lamb / sheep, Chicken, Turkey, Duck, Goat, Venison (deer), Rabbit, Horse, Poultry (any). Protein carryover: high.
+- [Meat meal](https://isler404.github.io/apps/pawfood/ingredients/meat-meal/): Rendered meal from mammal tissue whose species is not stated; AAFCO excludes poultry from this term. Family: none. Could be: Beef, Pork, Lamb / sheep, Goat, Horse, Venison (deer). Protein carryover: high.
+- [Meat by-products](https://isler404.github.io/apps/pawfood/ingredients/meat-by-products/): Non-muscle mammal parts such as organs from species that are not stated; AAFCO excludes poultry from this term. Family: none. Could be: Beef, Pork, Lamb / sheep, Goat, Venison (deer). Protein carryover: high.
+- [Meat by-product meal](https://isler404.github.io/apps/pawfood/ingredients/meat-by-product-meal/): Rendered meal from animal parts other than muscle meat, from species that are not stated. Family: none. Could be: Beef, Pork, Lamb / sheep, Goat, Venison (deer), Poultry (any), Chicken. Protein carryover: high.
+- [Animal protein](https://isler404.github.io/apps/pawfood/ingredients/animal-protein/): Non-specific animal protein whose source species is not stated. Family: none. Could be: Beef, Pork, Lamb / sheep, Chicken, Turkey, Duck, Poultry (any), Fish (any), Egg, Dairy (milk). Protein carryover: high.
+- [Hydrolyzed animal protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-animal-protein/): Animal protein broken into smaller peptides whose source species is not stated. Family: none. Could be: Beef, Pork, Chicken, Poultry (any), Fish (any). Protein carryover: reduced.
+- [Animal fat](https://isler404.github.io/apps/pawfood/ingredients/animal-fat/): Rendered fat from animal species that are not stated; mostly lipid, with lower but not zero protein content. Family: none. Could be: Beef, Pork, Lamb / sheep, Chicken, Poultry (any), Fish (any). Protein carryover: reduced.
+- [Tallow](https://isler404.github.io/apps/pawfood/ingredients/tallow/): Rendered fat usually from cattle or sheep; species is not always stated. Family: none. Could be: Beef, Lamb / sheep, Goat. Protein carryover: reduced.
+- [Animal digest](https://isler404.github.io/apps/pawfood/ingredients/animal-digest/): Animal tissue broken down by enzymes or heat and used for palatability; source species is often not stated. Family: none. Could be: Beef, Pork, Chicken, Poultry (any), Fish (any), Lamb / sheep. Protein carryover: high.
+- [Liver](https://isler404.github.io/apps/pawfood/ingredients/liver/): Liver whose source species is not stated on the label. Family: none. Could be: Beef, Pork, Lamb / sheep, Chicken, Turkey, Poultry (any). Protein carryover: high.
+- [Animal plasma](https://isler404.github.io/apps/pawfood/ingredients/animal-plasma/): Dried blood plasma whose source species is not stated. Family: none. Could be: Pork, Beef, Chicken, Poultry (any). Protein carryover: high.
+- [Blood meal](https://isler404.github.io/apps/pawfood/ingredients/blood-meal/): Dried blood whose source species is often not stated. Family: none. Could be: Pork, Beef, Chicken, Poultry (any). Protein carryover: high.
+- [Gelatin](https://isler404.github.io/apps/pawfood/ingredients/gelatin/): Processed collagen used for texture; source species is often not stated. Family: none. Could be: Beef, Pork, Fish (any), Chicken. Protein carryover: reduced.
+- [Collagen](https://isler404.github.io/apps/pawfood/ingredients/collagen/): Collagen protein, often hydrolyzed; source species is often not stated. Family: none. Could be: Beef, Pork, Fish (any), Chicken. Protein carryover: reduced.
+- [Bone broth](https://isler404.github.io/apps/pawfood/ingredients/bone-broth/): Liquid made by simmering bones whose species is not stated. Family: none. Could be: Beef, Chicken, Pork, Turkey, Poultry (any). Protein carryover: high.
+- [Broth](https://isler404.github.io/apps/pawfood/ingredients/broth/): Cooking liquid from animal tissue whose species is not stated. Family: none. Could be: Beef, Chicken, Pork, Turkey, Fish (any), Poultry (any). Protein carryover: high.
+- [Bone meal](https://isler404.github.io/apps/pawfood/ingredients/bone-meal/): Ground bone used mainly as a calcium and phosphorus source; species is often not stated. Family: none. Could be: Beef, Pork, Chicken, Poultry (any). Protein carryover: reduced.
+
+### Egg, dairy and insects
+
+- [Egg](https://isler404.github.io/apps/pawfood/ingredients/egg/): Whole hen's egg, which carries egg white and yolk proteins. Family: Egg. Protein carryover: high.
+- [Dried egg product](https://isler404.github.io/apps/pawfood/ingredients/dried-egg-product/): Dried whole egg or egg parts, which carries egg proteins. Family: Egg. Protein carryover: high.
+- [Eggshell membrane](https://isler404.github.io/apps/pawfood/ingredients/eggshell-membrane/): The inner membrane of the eggshell, a source of collagen and glucosamine that may carry egg protein. Family: Egg. Protein carryover: reduced.
+- [Milk](https://isler404.github.io/apps/pawfood/ingredients/milk/): Cow's milk, which carries milk proteins such as casein and whey proteins. Family: Dairy (milk). Protein carryover: high.
+- [Whey](https://isler404.github.io/apps/pawfood/ingredients/whey/): The liquid part of milk left after cheesemaking, which carries whey proteins. Family: Dairy (milk). Protein carryover: high.
+- [Casein](https://isler404.github.io/apps/pawfood/ingredients/casein/): The main protein of milk, sometimes added as caseinate. Family: Dairy (milk). Protein carryover: high.
+- [Cheese](https://isler404.github.io/apps/pawfood/ingredients/cheese/): Cheese made from milk, which carries milk proteins. Family: Dairy (milk). Protein carryover: high.
+- [Lactose](https://isler404.github.io/apps/pawfood/ingredients/lactose/): Milk sugar; purified lactose carries little milk protein, but traces are possible. Family: none. Could be: Dairy (milk). Protein carryover: minimal.
+- [Black soldier fly larvae meal](https://isler404.github.io/apps/pawfood/ingredients/black-soldier-fly-larvae-meal/): Dried and ground black soldier fly larvae, an insect protein meal. Family: Insect protein. Protein carryover: high.
+
+### Grains
+
+- [Wheat](https://isler404.github.io/apps/pawfood/ingredients/wheat/): Wheat grain, which carries wheat proteins including gluten. Family: Wheat, Gluten grains (wheat, barley, rye), Cereal grains (any). Protein carryover: high.
+- [Wheat flour](https://isler404.github.io/apps/pawfood/ingredients/wheat-flour/): Milled wheat, which carries wheat proteins including gluten. Family: Wheat, Gluten grains (wheat, barley, rye), Cereal grains (any). Protein carryover: high.
+- [Wheat gluten](https://isler404.github.io/apps/pawfood/ingredients/wheat-gluten/): Concentrated wheat protein (gluten). Family: Wheat, Gluten grains (wheat, barley, rye), Cereal grains (any). Protein carryover: high.
+- [Corn](https://isler404.github.io/apps/pawfood/ingredients/corn/): Corn (maize) grain, which carries corn proteins. Family: Corn (maize), Cereal grains (any). Protein carryover: high.
+- [Corn meal](https://isler404.github.io/apps/pawfood/ingredients/corn-meal/): Ground corn, which carries corn proteins. Family: Corn (maize), Cereal grains (any). Protein carryover: high.
+- [Corn gluten meal](https://isler404.github.io/apps/pawfood/ingredients/corn-gluten-meal/): Concentrated corn protein left after starch extraction; corn "gluten" is not wheat gluten. Family: Corn (maize), Cereal grains (any). Protein carryover: high.
+- [Rice](https://isler404.github.io/apps/pawfood/ingredients/rice/): Rice grain, which carries rice proteins. Family: Rice, Cereal grains (any). Protein carryover: high.
+- [Brewers rice](https://isler404.github.io/apps/pawfood/ingredients/brewers-rice/): Broken rice fragments left from rice milling. Family: Rice, Cereal grains (any). Protein carryover: high.
+- [Brown rice](https://isler404.github.io/apps/pawfood/ingredients/brown-rice/): Whole-grain rice with the bran layer, which carries rice proteins. Family: Rice, Cereal grains (any). Protein carryover: high.
+- [Rice bran](https://isler404.github.io/apps/pawfood/ingredients/rice-bran/): Outer layer of the rice grain, used for fiber and fat. Family: Rice, Cereal grains (any). Protein carryover: high.
+- [Barley](https://isler404.github.io/apps/pawfood/ingredients/barley/): Barley grain, which carries barley proteins including gluten-type proteins. Family: Barley, Gluten grains (wheat, barley, rye), Cereal grains (any). Protein carryover: high.
+- [Oats](https://isler404.github.io/apps/pawfood/ingredients/oats/): Oat grain; oats may be cross-contaminated with gluten grains unless certified. Family: Oats, Cereal grains (any). Could be: Gluten grains (wheat, barley, rye). Protein carryover: high.
+- [Sorghum](https://isler404.github.io/apps/pawfood/ingredients/sorghum/): Sorghum grain, a gluten-free cereal. Family: Sorghum, Cereal grains (any). Protein carryover: high.
+- [Cereals](https://isler404.github.io/apps/pawfood/ingredients/cereals/): Non-specific cereal grains; the label does not say which grains are used. Family: Cereal grains (any). Could be: Wheat, Corn (maize), Rice, Barley, Oats, Rye, Sorghum, Millet, Gluten grains (wheat, barley, rye). Protein carryover: high.
+
+### Legumes, potatoes and other starches
+
+- [Peas](https://isler404.github.io/apps/pawfood/ingredients/peas/): Peas, a pulse that carries pea proteins. Family: Pea, Legumes / pulses (any). Protein carryover: high.
+- [Pea protein](https://isler404.github.io/apps/pawfood/ingredients/pea-protein/): Concentrated pea protein. Family: Pea, Legumes / pulses (any). Protein carryover: high.
+- [Pea starch](https://isler404.github.io/apps/pawfood/ingredients/pea-starch/): Starch extracted from peas; some pea protein can remain. Family: Pea, Legumes / pulses (any). Protein carryover: reduced.
+- [Pea fiber](https://isler404.github.io/apps/pawfood/ingredients/pea-fiber/): Fiber from pea hulls; some pea protein can remain. Family: Pea, Legumes / pulses (any). Protein carryover: reduced.
+- [Lentils](https://isler404.github.io/apps/pawfood/ingredients/lentils/): Lentils, a pulse that carries lentil proteins. Family: Lentil, Legumes / pulses (any). Protein carryover: high.
+- [Chickpeas](https://isler404.github.io/apps/pawfood/ingredients/chickpeas/): Chickpeas, a pulse that carries chickpea proteins. Family: Chickpea, Legumes / pulses (any). Protein carryover: high.
+- [Soybean meal](https://isler404.github.io/apps/pawfood/ingredients/soybean-meal/): Ground soybeans left after oil extraction, a concentrated soy protein source. Family: Soy, Legumes / pulses (any). Protein carryover: high.
+- [Soy protein isolate](https://isler404.github.io/apps/pawfood/ingredients/soy-protein-isolate/): Concentrated soy protein. Family: Soy, Legumes / pulses (any). Protein carryover: high.
+- [Hydrolyzed soy protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-soy-protein/): Soy protein broken down into smaller peptides; used in some veterinary hydrolyzed diets. Family: Soy, Legumes / pulses (any). Protein carryover: reduced.
+- [Potato](https://isler404.github.io/apps/pawfood/ingredients/potato/): Potato, used as a carbohydrate source. Family: Potato. Protein carryover: high.
+- [Sweet potato](https://isler404.github.io/apps/pawfood/ingredients/sweet-potato/): Sweet potato, used as a carbohydrate and fiber source. Family: Sweet potato. Protein carryover: high.
+- [Tapioca](https://isler404.github.io/apps/pawfood/ingredients/tapioca/): Starch from cassava root; protein content is low. Family: Tapioca / cassava. Protein carryover: minimal.
+- [Alfalfa](https://isler404.github.io/apps/pawfood/ingredients/alfalfa/): Dried alfalfa (lucerne) leaves and stems, a legume forage used for fiber and nutrients. Family: none. Could be: Legumes / pulses (any). Protein carryover: reduced.
+
+### Plant oils and fibers
+
+- [Sunflower oil](https://isler404.github.io/apps/pawfood/ingredients/sunflower-oil/): Oil pressed from sunflower seeds, a source of omega-6 linoleic acid. Family: none. Protein carryover: minimal.
+- [Canola oil](https://isler404.github.io/apps/pawfood/ingredients/canola-oil/): Oil from canola (low-erucic rapeseed), a source of omega-6 and omega-3 fatty acids. Family: none. Protein carryover: minimal.
+- [Flaxseed](https://isler404.github.io/apps/pawfood/ingredients/flaxseed/): Flaxseed, a source of fiber and omega-3 alpha-linolenic acid. Family: Flaxseed (linseed). Protein carryover: high.
+- [Vegetable oil](https://isler404.github.io/apps/pawfood/ingredients/vegetable-oil/): Plant oil whose source plant is not stated; refined oils carry very little protein. Family: none. Could be: Soy, Corn (maize), Peanut, Coconut, Flaxseed (linseed). Protein carryover: minimal.
+- [Algal oil](https://isler404.github.io/apps/pawfood/ingredients/algal-oil/): Oil from microalgae, a source of DHA omega-3. Family: none. Protein carryover: minimal.
+- [Powdered cellulose](https://isler404.github.io/apps/pawfood/ingredients/powdered-cellulose/): Purified plant cellulose used as insoluble fiber. Family: none. Protein carryover: minimal.
+- [Beet pulp](https://isler404.github.io/apps/pawfood/ingredients/beet-pulp/): Fiber left after sugar extraction from sugar beets. Family: none. Protein carryover: minimal.
+- [Fructooligosaccharides](https://isler404.github.io/apps/pawfood/ingredients/fructooligosaccharides/): Short-chain fructose fibers used as a prebiotic. Family: none. Protein carryover: minimal.
+- [Psyllium husk](https://isler404.github.io/apps/pawfood/ingredients/psyllium/): Husk of psyllium seeds, a soluble fiber. Family: none. Protein carryover: minimal.
+
+### Amino acids and supplements
+
+- [Taurine](https://isler404.github.io/apps/pawfood/ingredients/taurine/): An amino sulfonic acid that is essential in the diet of cats. Family: none. Protein carryover: minimal.
+- [DL-methionine](https://isler404.github.io/apps/pawfood/ingredients/dl-methionine/): A source of the essential amino acid methionine. Family: none. Protein carryover: minimal.
+- [L-carnitine](https://isler404.github.io/apps/pawfood/ingredients/l-carnitine/): A nutrient involved in fat metabolism, added as a supplement. Family: none. Protein carryover: minimal.
+- [Glucosamine](https://isler404.github.io/apps/pawfood/ingredients/glucosamine/): A joint supplement usually made from shellfish shells or by fermentation; the source is rarely stated. Family: none. Could be: Shellfish (crustaceans, molluscs). Protein carryover: minimal.
+- [Chondroitin sulfate](https://isler404.github.io/apps/pawfood/ingredients/chondroitin-sulfate/): A joint supplement extracted from animal cartilage whose species is rarely stated. Family: none. Could be: Beef, Pork, Chicken, Poultry (any), Fish (any). Protein carryover: reduced.
+- [Choline chloride](https://isler404.github.io/apps/pawfood/ingredients/choline-chloride/): A source of choline, an essential nutrient. Family: none. Protein carryover: minimal.
+- [Menadione nicotinamide bisulfite](https://isler404.github.io/apps/pawfood/ingredients/menadione-nicotinamide-bisulfite/): A synthetic source of vitamin K activity. Family: none. Protein carryover: minimal.
+- [Alpha-lipoic acid](https://isler404.github.io/apps/pawfood/ingredients/alpha-lipoic-acid/): An antioxidant used in some supplements and foods. Family: none. Protein carryover: minimal.
+- [Brewers dried yeast](https://isler404.github.io/apps/pawfood/ingredients/brewers-dried-yeast/): Dried yeast from brewing, a source of protein and B vitamins; may carry traces of barley. Family: Yeast. Could be: Barley. Protein carryover: high.
+- [Yeast extract](https://isler404.github.io/apps/pawfood/ingredients/yeast-extract/): Soluble yeast contents used for flavour and nutrients. Family: Yeast. Protein carryover: reduced.
+- [Dried fermentation products](https://isler404.github.io/apps/pawfood/ingredients/dried-fermentation-products/): Dried microbial fermentation products whose organisms or media are not stated. Family: none. Could be: Yeast, Dairy (milk). Protein carryover: minimal.
+- [Yucca schidigera extract](https://isler404.github.io/apps/pawfood/ingredients/yucca-extract/): Extract of the Yucca schidigera plant, used to reduce stool odour. Family: none. Protein carryover: minimal.
+
+### Preservatives and antioxidants
+
+- [Mixed tocopherols](https://isler404.github.io/apps/pawfood/ingredients/mixed-tocopherols/): Natural vitamin E compounds used to keep fats from going rancid, often from vegetable oils. Family: none. Protein carryover: minimal.
+- [Rosemary extract](https://isler404.github.io/apps/pawfood/ingredients/rosemary-extract/): Rosemary extract used as a natural antioxidant. Family: none. Protein carryover: minimal.
+- [Citric acid](https://isler404.github.io/apps/pawfood/ingredients/citric-acid/): An acid used to preserve fats and adjust acidity. Family: none. Protein carryover: minimal.
+- [BHA](https://isler404.github.io/apps/pawfood/ingredients/bha/): Butylated hydroxyanisole, a synthetic antioxidant preservative. Family: none. Protein carryover: minimal.
+- [BHT](https://isler404.github.io/apps/pawfood/ingredients/bht/): Butylated hydroxytoluene, a synthetic antioxidant preservative. Family: none. Protein carryover: minimal.
+- [Ethoxyquin](https://isler404.github.io/apps/pawfood/ingredients/ethoxyquin/): A synthetic antioxidant preservative, also used in fish meal. Family: none. Protein carryover: minimal.
+- [TBHQ](https://isler404.github.io/apps/pawfood/ingredients/tbhq/): Tertiary butylhydroquinone, a synthetic antioxidant preservative. Family: none. Protein carryover: minimal.
+- [Potassium sorbate](https://isler404.github.io/apps/pawfood/ingredients/potassium-sorbate/): A mould inhibitor used in moist foods and treats. Family: none. Protein carryover: minimal.
+- [Sodium benzoate](https://isler404.github.io/apps/pawfood/ingredients/sodium-benzoate/): Benzoic acid or its salt, a preservative to which cats are sensitive. Family: none. Protein carryover: minimal.
+- [Propylene glycol](https://isler404.github.io/apps/pawfood/ingredients/propylene-glycol/): A humectant used in some semi-moist dog foods and treats. Family: none. Protein carryover: minimal.
+
+### Flavors, colors and thickeners
+
+- [Natural flavor](https://isler404.github.io/apps/pawfood/ingredients/natural-flavor/): Non-specific flavouring that may be derived from animal or plant sources. Family: none. Could be: Chicken, Turkey, Duck, Poultry (any), Beef, Pork, Lamb / sheep, Fish (any), Salmon, Tuna, Dairy (milk), Egg, Yeast, Wheat, Soy, Corn (maize). Protein carryover: unknown.
+- [Hydrolyzed vegetable protein](https://isler404.github.io/apps/pawfood/ingredients/hydrolyzed-vegetable-protein/): Plant protein broken down into a savory flavouring; the plant is not always stated. Family: none. Could be: Soy, Wheat, Corn (maize), Pea. Protein carryover: reduced.
+- [Carrageenan](https://isler404.github.io/apps/pawfood/ingredients/carrageenan/): A thickener extracted from red seaweed, common in wet foods. Family: none. Protein carryover: minimal.
+- [Guar gum](https://isler404.github.io/apps/pawfood/ingredients/guar-gum/): A thickener from guar beans. Family: none. Protein carryover: minimal.
+- [Caramel color](https://isler404.github.io/apps/pawfood/ingredients/caramel-color/): Caramelized sugar used as a brown colour. Family: none. Protein carryover: minimal.
+- [Titanium dioxide](https://isler404.github.io/apps/pawfood/ingredients/titanium-dioxide/): A white mineral pigment used as a colour. Family: none. Protein carryover: minimal.
+- [Red 40](https://isler404.github.io/apps/pawfood/ingredients/red-40/): A synthetic red food dye. Family: none. Protein carryover: minimal.
+
+### Plants with species notes
+
+- [Garlic](https://isler404.github.io/apps/pawfood/ingredients/garlic/): Garlic or garlic powder, an Allium plant. Family: none. Protein carryover: minimal.
+- [Onion](https://isler404.github.io/apps/pawfood/ingredients/onion/): Onion or onion powder, an Allium vegetable. Family: none. Protein carryover: minimal.
+- [Grapes](https://isler404.github.io/apps/pawfood/ingredients/grapes/): Grapes or grape by-products. Family: none. Protein carryover: minimal.
+- [Cocoa](https://isler404.github.io/apps/pawfood/ingredients/cocoa/): Cocoa or chocolate, which contains theobromine and caffeine. Family: none. Protein carryover: minimal.
+- [Hops](https://isler404.github.io/apps/pawfood/ingredients/hops/): Hop flowers, used in brewing. Family: none. Protein carryover: minimal.
+- [Macadamia nuts](https://isler404.github.io/apps/pawfood/ingredients/macadamia-nuts/): Macadamia nuts, a tree nut. Family: Tree nuts. Protein carryover: high.
+- [Xylitol](https://isler404.github.io/apps/pawfood/ingredients/xylitol/): A sugar alcohol sweetener. Family: none. Protein carryover: minimal.
+- [Pumpkin](https://isler404.github.io/apps/pawfood/ingredients/pumpkin/): Pumpkin or winter squash, used as a vegetable and fiber source. Family: none. Protein carryover: minimal.
+
