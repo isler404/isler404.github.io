@@ -1412,4 +1412,3 @@ A US FDA regulation bars propylene glycol in or on cat food. In cats it has been
 - [Macadamia nuts](https://isler404.github.io/apps/pawfood/ingredients/macadamia-nuts/): Macadamia nuts, a tree nut. Family: Tree nuts. Protein carryover: high.
 - [Xylitol](https://isler404.github.io/apps/pawfood/ingredients/xylitol/): A sugar alcohol sweetener. Family: none. Protein carryover: minimal.
 - [Pumpkin](https://isler404.github.io/apps/pawfood/ingredients/pumpkin/): Pumpkin or winter squash, used as a vegetable and fiber source. Family: none. Protein carryover: minimal.
-
