@@ -1412,3 +1412,34 @@ A US FDA regulation bars propylene glycol in or on cat food. In cats it has been
 - [Macadamia nuts](https://isler404.github.io/apps/pawfood/ingredients/macadamia-nuts/): Macadamia nuts, a tree nut. Family: Tree nuts. Protein carryover: high.
 - [Xylitol](https://isler404.github.io/apps/pawfood/ingredients/xylitol/): A sugar alcohol sweetener. Family: none. Protein carryover: minimal.
 - [Pumpkin](https://isler404.github.io/apps/pawfood/ingredients/pumpkin/): Pumpkin or winter squash, used as a vegetable and fiber source. Family: none. Protein carryover: minimal.
+
+# Paper Notes
+
+> Paper Notes is a paper-style notebook for iPhone and iPad. Write and draw with Apple Pencil, annotate PDFs, record lectures that stay in sync with your handwriting, and keep a daily journal.
+
+Key facts: iOS, iPadOS app, App Store https://apps.apple.com/app/id6833860134. Free: up to 10 notes and 3 pages per note. Paper Notes Pro (Pro Monthly, Pro Yearly with a 3-day free trial, or Pro Lifetime, a one-time purchase with no subscription) unlocks audio recording, transcription, PDF import, AI summaries and flashcards, unlimited notes and pages, and more journal photos. No account. Notes stay on your device; handwriting reading, transcription and AI run on the device. Lock notes with Face ID, Touch ID or your passcode. Deleted notes stay in Trash for 30 days. Current version 2.2. Languages: English and Turkish.
+
+- Home page: https://isler404.github.io/apps/paper-notes/ (Türkçe: https://isler404.github.io/apps/paper-notes/tr/)
+- Privacy policy: https://isler404.github.io/paper-notes-privacy/
+
+## Features
+
+- Endless pages and pen toolbar: Grid or blank pages grow as you write; zoom from 30% to 400%. Pen, fineliner, highlighter, eraser and lasso with colors.
+- Meetings: Recording timer, notes panel and action items you can tick off.
+- Write and draw: Lined, grid, dotted, Cornell or music paper in five colors. Hold a rough line, circle or rectangle to turn it into a clean shape.
+- PDFs and pages: Open PDFs and highlight, write and draw on any page. Insert, duplicate, reorder or delete pages; share as PDF.
+- Audio synced to ink: Record lectures or meetings while you write, then tap anything you wrote to hear that moment.
+- On-device transcription: Transcribe recordings on the device and search your typed text, handwriting and transcripts.
+- Study tools: Summarize a note or turn it into flashcards with on-device Apple Intelligence (on supported devices).
+- Daily journal: A few lines a day with mood, photos and handwriting, a streak, a calendar and entries from this day in past years.
+
+## Questions and answers
+
+- Can I hear what was said when I wrote something? Yes. Record while you write, then tap any handwriting to play the recording from that moment.
+- Does transcription or AI send my notes to a server? No. Handwriting reading, transcription and Apple Intelligence summaries run on the device.
+- Can I annotate PDFs? Yes. Open a PDF and highlight, write and draw on any page, then share it as a PDF with your ink. PDF import is part of Pro.
+- Does it work without Apple Pencil? Yes. Turn on finger drawing: one finger draws and two fingers scroll.
+- Is there a one-time purchase instead of a subscription? Yes. Pro Lifetime unlocks every Pro feature with a single purchase. Monthly and yearly subscriptions are also available.
+- Does Paper Notes need an account or internet connection? No. There is no account. Writing, handwriting search, transcription and AI summaries all work on the device.
+- Which languages does the app support? English and Turkish. It follows your device language.
+- Is it good for taking lecture notes on iPad? Yes. Write with Apple Pencil while recording; later tap any word you wrote to hear the lecture from that moment, and search the transcript.
