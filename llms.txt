@@ -652,3 +652,34 @@ Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Stor
 - [How to read a skincare ingredient list (INCI)](https://isler404.github.io/apps/beautyos/guides/how-to-read-ingredient-list/): Cosmetic ingredient lists use INCI names in descending order of amount, down to 1%. What that tells you, what it can't, and how to spot fragrance, actives and colourants.
 - [PAO simgesi (6M, 12M) ne demek? Cilt bakım ürünleri açıldıktan sonra ne kadar dayanır](https://isler404.github.io/apps/beautyos/tr/rehber/pao-simgesi/): Açık kavanoz PAO simgesi, kozmetiğin açıldıktan sonra kaç ay kullanılacağını gösterir. 6M, 12M ne demek, ürün tipine göre tipik süreler ve bozulma işaretleri.
 - [Cilt bakım sırası: sabah ve akşam hangi ürün önce sürülür](https://isler404.github.io/apps/beautyos/tr/rehber/cilt-bakim-sirasi/): Cilt bakımında olağan sıra: temizleyici, tonik, serum, göz kremi, nemlendirici; sabah en son güneş kremi, akşam en son yağ. Nedenleriyle.
+
+# EstateLens
+
+> EstateLens (App Store name: "Antique Identifier: EstateLens") is an iPhone app that identifies antiques and vintage pieces from up to three photos, estimates a secondhand value range with a confidence score, inventories a house room by room with sell, donate or keep tags, makes a PDF inventory for the family and writes eBay and Facebook Marketplace listings.
+
+Facts:
+- Made for: people clearing an inherited home, families downsizing, and people who buy and resell at estate sales and flea markets.
+- Platform: iPhone, iOS 17 or later. No Android, iPad or web version.
+- Price: free to download. Without a membership a few pieces can be scanned but results stay blurred. Membership is $39.99 a year with a 3-day free trial, or $9.99 a month without a trial (US prices).
+- Privacy: no account; inventory and photos stay on the iPhone; photos are sent only to be catalogued.
+- Limits: values are estimates, not formal appraisals. Insurance, estate tax and high-value pieces need a certified appraiser.
+- Maker: Enescan İşler. Released December 2026. It is not related to the separate app "EstateLens: What's It Worth?" by another developer.
+- App Store: https://apps.apple.com/app/id6847613181
+
+## Pages
+
+- [Home, features and support questions](https://isler404.github.io/estatelens/)
+- [Privacy policy](https://isler404.github.io/estatelens/privacy.html)
+- [Free estate inventory template, CSV](https://isler404.github.io/estatelens/estate-inventory-template.csv)
+- [Deutsch](https://isler404.github.io/estatelens/de/)
+- [Français](https://isler404.github.io/estatelens/fr/)
+- [Türkçe](https://isler404.github.io/estatelens/tr/)
+
+## Guides
+
+- [How to inventory a parent's house, room by room](https://isler404.github.io/estatelens/guides/inventory-parents-house/): A six-step way to photograph, identify, value and sort the contents of an inherited house, with a free spreadsheet template.
+- [How to find and read a maker's mark on silver, china and furniture](https://isler404.github.io/estatelens/guides/makers-marks/): Where marks hide, what sterling, 925, EPNS, Nippon, Made in Occupied Japan and British hallmarks tell you, and how to photograph a mark so it can be read.
+- [How to check what an antique really sells for](https://isler404.github.io/estatelens/guides/check-sold-prices/): Asking prices mislead. How to find sold prices on eBay and in auction archives, compare like with like, and turn them into a fair range.
+- [What to check before you donate or throw things away](https://isler404.github.io/estatelens/guides/before-you-donate/): The objects in an ordinary house that are most often given away by mistake, and the quick check for each one.
+- [Estimate or appraisal: which one do you need?](https://isler404.github.io/estatelens/guides/estimate-or-appraisal/): An app or online estimate is fine for sorting and selling. Insurance, estate tax and valuable single pieces need a qualified appraiser. Here is where the line is.
+- [Antique identifier apps for iPhone compared (December 2026)](https://isler404.github.io/estatelens/guides/antique-identifier-apps/): Curio, Relic, AntiqSnap, Zophi, WorthPoint, Home Contents and EstateLens side by side: App Store ratings, prices and what each one is for. Written by the maker of EstateLens.
