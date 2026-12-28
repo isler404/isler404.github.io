@@ -1060,6 +1060,11 @@ https://isler404.github.io/apps/pawfood/questions/pet-care-app-for-multiple-pets
 
 Pawfood keeps a separate profile and log for every pet, lets one entry or walk cover several pets at once, and works without an account.
 
+### Is there an app for a family to look after a dog or cat together?
+https://isler404.github.io/apps/pawfood/questions/app-to-share-pet-care-with-family/
+
+Yes. With Pawfood each person logs meals, walks and medicine on their own iPhone, everyone sees who did it, and people you invite join free.
+
 ### Is there an app to remind me to give my dog or cat medication?
 https://isler404.github.io/apps/pawfood/questions/app-for-pet-medication-reminders/
 
