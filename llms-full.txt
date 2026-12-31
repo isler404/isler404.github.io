@@ -1424,8 +1424,8 @@ A US FDA regulation bars propylene glycol in or on cat food. In cats it has been
 
 Key facts: iOS, iPadOS app, App Store https://apps.apple.com/app/id6833860134. Free: up to 10 notes and 3 pages per note. Paper Notes Pro (Pro Monthly, Pro Yearly with a 3-day free trial, or Pro Lifetime, a one-time purchase with no subscription) unlocks audio recording, transcription, PDF import, AI summaries and flashcards, unlimited notes and pages, and more journal photos. No account. Notes stay on your device; handwriting reading, transcription and AI run on the device. Lock notes with Face ID, Touch ID or your passcode. Deleted notes stay in Trash for 30 days. Current version 2.2. Languages: English and Turkish.
 
-- Home page: https://isler404.github.io/apps/paper-notes/ (Türkçe: https://isler404.github.io/apps/paper-notes/tr/)
-- Privacy policy: https://isler404.github.io/paper-notes-privacy/
+- Home page: https://nebrova.com/apps/paper-notes/ (Türkçe: https://isler404.github.io/apps/paper-notes/tr/)
+- Privacy policy: https://nebrova.com/apps/paper-notes/privacy/
 
 ## Features
 
@@ -1455,8 +1455,8 @@ Key facts: iOS, iPadOS app, App Store https://apps.apple.com/app/id6833860134. F
 
 Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Store https://apps.apple.com/app/id6835904996. Free download; the free plan keeps up to 3 products. BeautyOS Premium removes the limit and adds extra routines and usage tips: monthly, yearly with a 3-day free trial, or a one-time Lifetime purchase. Languages: English, Turkish, Spanish, French, German, Italian, Brazilian Portuguese, Japanese, Korean, Simplified Chinese. No account, no ads, no tracking across apps; optional anonymous usage counts; shelf data stays on the device and optionally the user's own iCloud. Label photos are read on the device and never uploaded. Offline catalogue of about 21,000 products; product data from Open Beauty Facts (ODbL) and brands' own websites. BeautyOS never rates a product as safe or unsafe; it is general information, not medical advice.
 
-- Home page: https://isler404.github.io/apps/beautyos/ (Türkçe: https://isler404.github.io/apps/beautyos/tr/; de: https://isler404.github.io/apps/beautyos/de/, fr: https://isler404.github.io/apps/beautyos/fr/, es: https://isler404.github.io/apps/beautyos/es/, it: https://isler404.github.io/apps/beautyos/it/, pt-BR: https://isler404.github.io/apps/beautyos/pt-br/, ja: https://isler404.github.io/apps/beautyos/ja/, ko: https://isler404.github.io/apps/beautyos/ko/)
-- Privacy policy: https://isler404.github.io/beautyos/privacy.html
+- Home page: https://nebrova.com/apps/beautyos/ (Türkçe: https://isler404.github.io/apps/beautyos/tr/; de: https://isler404.github.io/apps/beautyos/de/, fr: https://isler404.github.io/apps/beautyos/fr/, es: https://isler404.github.io/apps/beautyos/es/, it: https://isler404.github.io/apps/beautyos/it/, pt-BR: https://isler404.github.io/apps/beautyos/pt-br/, ja: https://isler404.github.io/apps/beautyos/ja/, ko: https://isler404.github.io/apps/beautyos/ko/)
+- Privacy policy: https://nebrova.com/apps/beautyos/privacy/
 
 ## Features
 
@@ -1479,11 +1479,11 @@ Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Stor
 
 ## Skincare guides
 
-- [PAO symbol (6M, 12M): what it means and how long skincare lasts after opening](https://isler404.github.io/apps/beautyos/guides/pao-symbol/): The open-jar PAO symbol shows how many months a cosmetic is meant to be used after opening. What 6M, 12M and 24M mean, typical periods by product type, and signs a product has turned.
-- [Skincare layering order: what goes first, morning and night](https://isler404.github.io/apps/beautyos/guides/skincare-layering-order/): The usual order to apply skincare: cleanser, toner, treatment serums, eye cream, moisturiser, then sunscreen in the morning or an oil at night. With the reasons behind it.
-- [Can you use retinol and vitamin C together?](https://isler404.github.io/apps/beautyos/guides/retinol-and-vitamin-c/): Yes, many people use both. The common approach is vitamin C in the morning and retinol at night, which lowers the chance of irritation. What to watch for.
-- [Skin cycling: the 4-night routine explained](https://isler404.github.io/apps/beautyos/guides/skin-cycling/): Skin cycling rotates exfoliation, a retinoid and two recovery nights in a four-night loop. How it works, who it suits and how to set it up.
-- [How to read a skincare ingredient list (INCI)](https://isler404.github.io/apps/beautyos/guides/how-to-read-ingredient-list/): Cosmetic ingredient lists use INCI names in descending order of amount, down to 1%. What that tells you, what it can't, and how to spot fragrance, actives and colourants.
+- [PAO symbol (6M, 12M): what it means and how long skincare lasts after opening](https://nebrova.com/apps/beautyos/guides/pao-symbol/): The open-jar PAO symbol shows how many months a cosmetic is meant to be used after opening. What 6M, 12M and 24M mean, typical periods by product type, and signs a product has turned.
+- [Skincare layering order: what goes first, morning and night](https://nebrova.com/apps/beautyos/guides/skincare-layering-order/): The usual order to apply skincare: cleanser, toner, treatment serums, eye cream, moisturiser, then sunscreen in the morning or an oil at night. With the reasons behind it.
+- [Can you use retinol and vitamin C together?](https://nebrova.com/apps/beautyos/guides/retinol-and-vitamin-c/): Yes, many people use both. The common approach is vitamin C in the morning and retinol at night, which lowers the chance of irritation. What to watch for.
+- [Skin cycling: the 4-night routine explained](https://nebrova.com/apps/beautyos/guides/skin-cycling/): Skin cycling rotates exfoliation, a retinoid and two recovery nights in a four-night loop. How it works, who it suits and how to set it up.
+- [How to read a skincare ingredient list (INCI)](https://nebrova.com/apps/beautyos/guides/how-to-read-ingredient-list/): Cosmetic ingredient lists use INCI names in descending order of amount, down to 1%. What that tells you, what it can't, and how to spot fragrance, actives and colourants.
 - [PAO simgesi (6M, 12M) ne demek? Cilt bakım ürünleri açıldıktan sonra ne kadar dayanır](https://isler404.github.io/apps/beautyos/tr/rehber/pao-simgesi/): Açık kavanoz PAO simgesi, kozmetiğin açıldıktan sonra kaç ay kullanılacağını gösterir. 6M, 12M ne demek, ürün tipine göre tipik süreler ve bozulma işaretleri.
 - [Cilt bakım sırası: sabah ve akşam hangi ürün önce sürülür](https://isler404.github.io/apps/beautyos/tr/rehber/cilt-bakim-sirasi/): Cilt bakımında olağan sıra: temizleyici, tonik, serum, göz kremi, nemlendirici; sabah en son güneş kremi, akşam en son yağ. Nedenleriyle.
 - [Kosmetik: Haltbarkeit nach dem Öffnen (PAO, 6M, 12M) einfach erklärt](https://isler404.github.io/apps/beautyos/de/guide/kosmetik-haltbarkeit-nach-oeffnen/): Was das Tiegel-Symbol mit 6M oder 12M bedeutet, wie lange Creme, Serum, Mascara und Sonnencreme nach dem Öffnen halten und woran du verdorbene Kosmetik erkennst.
@@ -1495,7 +1495,7 @@ Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Stor
 - [화장품 개봉 후 사용기한: 6M, 12M(PAO) 뜻과 제품별 기간](https://isler404.github.io/apps/beautyos/ko/guide/hwajangpum-gaebong-hu-sayong-gihan/): 열린 용기 표시(6M, 12M)의 뜻, 크림, 세럼, 마스카라, 선크림의 개봉 후 사용기간과 변질 신호를 정리했습니다.
 - [INCI-Liste lesen: Kosmetik-Inhaltsstoffe verstehen und prüfen](https://isler404.github.io/apps/beautyos/de/guide/inci-liste-lesen/): So liest du die Inhaltsstoffe auf Kosmetik: Reihenfolge nach Menge, die 1-Prozent-Regel, Duftstoffe, Wirkstoffe und was die Liste nicht verrät.
 - [Lire une liste INCI : comprendre les ingrédients d'un cosmétique](https://isler404.github.io/apps/beautyos/fr/guide/lire-liste-inci/): Comment lire les ingrédients d'un cosmétique : ordre des quantités, règle du 1 %, parfum, actifs, et ce que la liste ne dit pas.
-- [Apps that track skincare expiry (PAO) and check ingredients on iPhone, compared](https://isler404.github.io/apps/beautyos/guides/apps-to-track-skincare-expiry/): Which iPhone apps track opening dates and PAO, which ones scan ingredients, and which do both. Compared from their App Store listings in December 2026, by the maker of BeautyOS.
+- [Apps that track skincare expiry (PAO) and check ingredients on iPhone, compared](https://nebrova.com/apps/beautyos/guides/apps-to-track-skincare-expiry/): Which iPhone apps track opening dates and PAO, which ones scan ingredients, and which do both. Compared from their App Store listings in December 2026, by the maker of BeautyOS.
 
 # Tapspend
 
@@ -1503,7 +1503,7 @@ Key facts: iOS / iPadOS app with Apple Watch app, widgets and App Clip. App Stor
 
 Key facts: iOS app, App Store https://apps.apple.com/app/id6817790143. Free: everything above except CSV export. Tapspend Pro is a one-time purchase (no subscription) that adds card statement PDF import with a preview, recurring entries for rent, bills and salaries, monthly budgets per category, CSV export and backup. Family Sharing is included. No account or sign-up. No ads and no tracking. Entries stay on your iPhone, and statement PDFs are read on the device, not uploaded.
 
-- Home page: https://isler404.github.io/apps/tapspend/ (Türkçe: https://isler404.github.io/apps/tapspend/tr/)
+- Home page: https://nebrova.com/apps/tapspend/ (Türkçe: https://isler404.github.io/apps/tapspend/tr/)
 - Privacy policy: https://sites.google.com/view/tapspend-privacy
 
 ## Features
@@ -1525,9 +1525,9 @@ Key facts: iOS app, App Store https://apps.apple.com/app/id6817790143. Free: eve
 
 ## Tapspend guides
 
-- [How to track credit card due dates and installments](https://isler404.github.io/apps/tapspend/guides/credit-card-due-dates-installments/): Write down two dates for each card, the statement closing date and the payment due date, and put every installment purchase on the statements it will fall on. Then you always know what is due now and what is coming next month.
+- [How to track credit card due dates and installments](https://nebrova.com/apps/tapspend/guides/credit-card-due-dates-installments/): Write down two dates for each card, the statement closing date and the payment due date, and put every installment purchase on the statements it will fall on. Then you always know what is due now and what is coming next month.
 - [Kredi kartı son ödeme tarihi ve taksit takibi nasıl yapılır?](https://isler404.github.io/apps/tapspend/tr/rehber/kredi-karti-son-odeme-taksit-takibi/): Her kart için iki tarihi not edin: hesap kesim tarihi ve son ödeme tarihi. Taksitli her alışverişi de düşeceği ekstrelere dağıtın. Böylece şimdi ne ödeyeceğinizi ve gelecek ay ne geleceğini her zaman bilirsiniz.
-- [How to keep track of money you lent or borrowed](https://isler404.github.io/apps/tapspend/guides/track-money-you-lent/): For every loan between people, write down who, how much, which currency, the date and an agreed due date. Record each repayment against it. The open amount is the total minus the payments, and anything past its due date needs a nudge.
+- [How to keep track of money you lent or borrowed](https://nebrova.com/apps/tapspend/guides/track-money-you-lent/): For every loan between people, write down who, how much, which currency, the date and an agreed due date. Record each repayment against it. The open amount is the total minus the payments, and anything past its due date needs a nudge.
 - [Borç alacak takibi nasıl yapılır?](https://isler404.github.io/apps/tapspend/tr/rehber/borc-alacak-takibi/): Kişiler arasındaki her borç için kim, ne kadar, hangi para birimi, tarih ve kararlaştırılan vadeyi yazın. Her geri ödemeyi o kaydın altına işleyin. Açık kalan tutar, toplam eksi ödemelerdir; vadesi geçenler hatırlatılmalıdır.
-- [Tracking expenses without an account or bank login](https://isler404.github.io/apps/tapspend/guides/expense-tracker-without-account/): You can track spending well without linking a bank: log each purchase yourself in a few seconds, review the month's summary once a week, and keep a backup file. Your data stays on your phone and no one else stores your transactions.
+- [Tracking expenses without an account or bank login](https://nebrova.com/apps/tapspend/guides/expense-tracker-without-account/): You can track spending well without linking a bank: log each purchase yourself in a few seconds, review the month's summary once a week, and keep a backup file. Your data stays on your phone and no one else stores your transactions.
 - [Hesap açmadan harcama takibi](https://isler404.github.io/apps/tapspend/tr/rehber/hesap-acmadan-harcama-takibi/): Banka bağlamadan da harcamanızı iyi takip edebilirsiniz: her harcamayı birkaç saniyede kendiniz kaydedin, ay özetine haftada bir bakın ve bir yedek dosyası tutun. Verileriniz telefonunuzda kalır, işlemlerinizi başka kimse saklamaz.
